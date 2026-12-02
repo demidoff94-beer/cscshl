@@ -1,72 +1,184 @@
 [
   {
+    "title": "AZR: \"The talent is obviously there and the mentality can be there sometimes\" ",
+    "img": "/img/static/flags/30x20/AU.gif",
+    "date": "2026-12-01",
+    "comments": "25 comments",
+    "link": "/news/46125/azr-the-talent-is-obviously-there-and-the-mentality-can-be-there-sometimes"
+  },
+  {
+    "title": "B1ad3: \"Nowadays mentality and mindset is one of the most crucial aspects in the game because all teams are equal in a lot of stuff\" ",
+    "img": "/img/static/flags/30x20/UA.gif",
+    "date": "2026-12-01",
+    "comments": "31 comments",
+    "link": "/news/46131/b1ad3-nowadays-mentality-and-mindset-is-one-of-the-most-crucial-aspects-in-the-game-because-all-teams-are-equal-in-a-lot-of-stuff"
+  },
+  {
+    "title": "Visualized: Every team at PGL Major Singapore Stage 3 ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-01",
+    "comments": "30 comments",
+    "link": "/news/46119/visualized-every-team-at-pgl-major-singapore-stage-3"
+  },
+  {
+    "title": "KOI sign Iberian Soul ",
+    "img": "/img/static/flags/30x20/ES.gif",
+    "date": "2026-12-01",
+    "comments": "73 comments",
+    "link": "/news/46133/koi-sign-iberian-soul"
+  },
+  {
+    "title": "On the ground at PGL Major Singapore Stage 2 ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-01",
+    "comments": "159 comments",
+    "link": "/news/46080/on-the-ground-at-pgl-major-singapore-stage-2"
+  },
+  {
+    "title": "CCT announce expanded circuit for 2027 ",
+    "img": "/img/static/flags/30x20/WORLD.gif",
+    "date": "2026-12-01",
+    "comments": "43 comments",
+    "link": "/news/46127/cct-announce-expanded-circuit-for-2027"
+  },
+  {
+    "title": "poiii on facing top teams: \"We did damage in the beginning with one week of practice, so hopefully we can do even more this time\" ",
+    "img": "/img/static/flags/30x20/SE.gif",
+    "date": "2026-12-01",
+    "comments": "23 comments",
+    "link": "/news/46126/poiii-on-facing-top-teams-we-did-damage-in-the-beginning-with-one-week-of-practice-so-hopefully-we-can-do-even-more-this-time"
+  },
+  {
+    "title": "nqz: \"We truly hope that we can stick together because we have such a special group here\" ",
+    "img": "/img/static/flags/30x20/BR.gif",
+    "date": "2026-12-01",
+    "comments": "30 comments",
+    "link": "/news/46121/nqz-we-truly-hope-that-we-can-stick-together-because-we-have-such-a-special-group-here"
+  },
+  {
+    "title": "Singapore Stage 3 Fantasy to deliver 50% more season points ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-01",
+    "comments": "7 comments",
+    "link": "/news/46132/singapore-stage-3-fantasy-to-deliver-50-more-season-points"
+  },
+  {
+    "title": "13 Singapore Major teams write letter to Valve over Major revenue system: \"We believe the current model is not sustainable\" ",
+    "img": "/img/static/flags/30x20/WORLD.gif",
+    "date": "2026-12-01",
+    "comments": "286 comments",
+    "link": "/news/46110/13-singapore-major-teams-write-letter-to-valve-over-major-revenue-system-we-believe-the-current-model-is-not-sustainable"
+  },
+  {
+    "title": "Europe secures 20 invites for Buenos Aires Major ",
+    "img": "/img/static/flags/30x20/WORLD.gif",
+    "date": "2026-12-01",
+    "comments": "80 comments",
+    "link": "/news/46130/europe-secures-20-invites-for-buenos-aires-major"
+  },
+  {
+    "title": "PGL Major Singapore Stage 3 opening round matchups set ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-01",
+    "comments": "33 comments",
+    "link": "/news/46128/pgl-major-singapore-stage-3-opening-round-matchups-set"
+  },
+  {
+    "title": "NAVI rally from map pick loss to win Stage 2 decider against The MongolZ ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-01",
+    "comments": "40 comments",
+    "link": "/news/46129/navi-rally-from-map-pick-loss-to-win-stage-2-decider-against-the-mongolz"
+  },
+  {
+    "title": "100T move on to Stage 3 at FlyQuest's expense ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-01",
+    "comments": "55 comments",
+    "link": "/news/46124/100t-move-on-to-stage-3-at-flyquests-expense"
+  },
+  {
+    "title": "100 Thieves' record winning streak on Dust2 comes to an end ",
+    "img": "/img/static/flags/30x20/EU.gif",
+    "date": "2026-12-01",
+    "comments": "38 comments",
+    "link": "/news/46123/100-thieves-record-winning-streak-on-dust2-comes-to-an-end"
+  },
+  {
+    "title": "Short news: Week 47 ",
+    "img": "/img/static/flags/30x20/WORLD.gif",
+    "date": "2026-12-01",
+    "comments": "29 comments",
+    "link": "/news/46117/short-news-week-47"
+  },
+  {
+    "title": "Sources: OG set to release team ",
+    "img": "/img/static/flags/30x20/EU.gif",
+    "date": "2026-12-01",
+    "comments": "66 comments",
+    "link": "/news/46122/sources-og-set-to-release-team"
+  },
+  {
+    "title": "Nemiga come back from 0-7 to secure Stage 3 spot over MIBR ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-01",
+    "comments": "20 comments",
+    "link": "/news/46120/nemiga-come-back-from-0-7-to-secure-stage-3-spot-over-mibr"
+  },
+  {
     "title": "sjuush: \"We always felt like we had the level of the tier-one teams\" ",
     "img": "/img/static/flags/30x20/DK.gif",
     "date": "2026-11-30",
-    "comments": "21 comments",
+    "comments": "29 comments",
     "link": "/news/46115/sjuush-we-always-felt-like-we-had-the-level-of-the-tier-one-teams"
   },
   {
     "title": "Jame: \"We still haven't fully formed our vision of how we should play\" ",
     "img": "/img/static/flags/30x20/RU.gif",
     "date": "2026-11-30",
-    "comments": "35 comments",
+    "comments": "45 comments",
     "link": "/news/46113/jame-we-still-havent-fully-formed-our-vision-of-how-we-should-play"
   },
   {
     "title": "siuhy: \"Now I'm able to lead the team in a way where I know that I can be very effective\" ",
     "img": "/img/static/flags/30x20/PL.gif",
     "date": "2026-11-30",
-    "comments": "46 comments",
+    "comments": "63 comments",
     "link": "/news/46112/siuhy-now-im-able-to-lead-the-team-in-a-way-where-i-know-that-i-can-be-very-effective"
-  },
-  {
-    "title": "On the ground at PGL Major Singapore Stage 2 ",
-    "img": "/img/static/flags/30x20/SG.gif",
-    "date": "2026-11-30",
-    "comments": "129 comments",
-    "link": "/news/46080/on-the-ground-at-pgl-major-singapore-stage-2"
   },
   {
     "title": "MisteM: \"We know we can play with the top dogs\" ",
     "img": "/img/static/flags/30x20/ZA.gif",
     "date": "2026-11-30",
-    "comments": "21 comments",
+    "comments": "27 comments",
     "link": "/news/46108/mistem-we-know-we-can-play-with-the-top-dogs"
   },
   {
     "title": "syph0: \"We don't have pressure at the Major like we didn't have pressure at PGL Masters\" ",
     "img": "/img/static/flags/30x20/KZ.gif",
     "date": "2026-11-30",
-    "comments": "15 comments",
+    "comments": "16 comments",
     "link": "/news/46105/syph0-we-dont-have-pressure-at-the-major-like-we-didnt-have-pressure-at-pgl-masters"
   },
   {
     "title": "FalleN to continue playing after 2026 ",
     "img": "/img/static/flags/30x20/BR.gif",
     "date": "2026-11-30",
-    "comments": "415 comments",
+    "comments": "499 comments",
     "link": "/news/46118/fallen-to-continue-playing-after-2026"
   },
   {
     "title": "JT: \"We have higher aspirations\" ",
     "img": "/img/static/flags/30x20/ZA.gif",
     "date": "2026-11-30",
-    "comments": "21 comments",
+    "comments": "32 comments",
     "link": "/news/46104/jt-we-have-higher-aspirations"
-  },
-  {
-    "title": "Short news: Week 47 ",
-    "img": "/img/static/flags/30x20/WORLD.gif",
-    "date": "2026-11-30",
-    "comments": "13 comments",
-    "link": "/news/46117/short-news-week-47"
   },
   {
     "title": "PGL Major Stage 2 round 5 matchups set ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-11-30",
-    "comments": "21 comments",
+    "comments": "22 comments",
     "link": "/news/46114/pgl-major-stage-2-round-5-matchups-set"
   },
   {
@@ -80,21 +192,21 @@
     "title": "100 Thieves advance to final day of Stage 2 at expense of PV ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-11-30",
-    "comments": "24 comments",
+    "comments": "33 comments",
     "link": "/news/46111/100-thieves-advance-to-final-day-of-stage-2-at-expense-of-pv"
   },
   {
     "title": "Astralis beat The MongolZ for Stage 3 spot ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-11-30",
-    "comments": "25 comments",
+    "comments": "26 comments",
     "link": "/news/46109/astralis-beat-the-mongolz-for-stage-3-spot"
   },
   {
     "title": "FlyQuest squeeze past Eternal Fire into 2-2 pool ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-11-30",
-    "comments": "23 comments",
+    "comments": "24 comments",
     "link": "/news/46107/flyquest-squeeze-past-eternal-fire-into-2-2-pool"
   },
   {
@@ -108,7 +220,7 @@
     "title": "MIBR defeat Liquid to stay alive in Singapore ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-11-30",
-    "comments": "25 comments",
+    "comments": "26 comments",
     "link": "/news/46103/mibr-defeat-liquid-to-stay-alive-in-singapore"
   },
   {
@@ -129,7 +241,7 @@
     "title": "Short news: Week 46 ",
     "img": "/img/static/flags/30x20/WORLD.gif",
     "date": "2026-11-29",
-    "comments": "183 comments",
+    "comments": "184 comments",
     "link": "/news/46029/short-news-week-46"
   },
   {
@@ -164,14 +276,14 @@
     "title": "Best highlights from PGL Major Singapore Stage 2 ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-11-29",
-    "comments": "57 comments",
+    "comments": "91 comments",
     "link": "/news/46079/best-highlights-from-pgl-major-singapore-stage-2"
   },
   {
     "title": "FUT defeat Astralis 2-0 to reach Stage 3 ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-11-29",
-    "comments": "12 comments",
+    "comments": "14 comments",
     "link": "/news/46098/fut-defeat-astralis-2-0-to-reach-stage-3"
   },
   {
@@ -227,7 +339,7 @@
     "title": "HLTV Awards: Women's categories paused for upcoming edition ",
     "img": "/img/static/flags/30x20/WORLD.gif",
     "date": "2026-11-28",
-    "comments": "92 comments",
+    "comments": "93 comments",
     "link": "/news/46075/hltv-awards-womens-categories-paused-for-upcoming-edition"
   },
   {
@@ -283,7 +395,7 @@
     "title": "Visualized: Every team at PGL Major Singapore Stage 2 ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-11-27",
-    "comments": "26 comments",
+    "comments": "27 comments",
     "link": "/news/46069/visualized-every-team-at-pgl-major-singapore-stage-2"
   },
   {
@@ -332,7 +444,7 @@
     "title": "HexT: \"In tier two, salaries are going to be lower until they change, if they change, Major revenue\" ",
     "img": "/img/static/flags/30x20/CA.gif",
     "date": "2026-11-27",
-    "comments": "42 comments",
+    "comments": "45 comments",
     "link": "/news/46073/hext-in-tier-two-salaries-are-going-to-be-lower-until-they-change-if-they-change-major-revenue"
   },
   {
@@ -360,7 +472,7 @@
     "title": "L1haNg joins TYLOO on trial ",
     "img": "/img/static/flags/30x20/CN.gif",
     "date": "2026-11-27",
-    "comments": "41 comments",
+    "comments": "42 comments",
     "link": "/news/46066/l1hang-joins-tyloo-on-trial"
   },
   {
@@ -451,7 +563,7 @@
     "title": "Media: NiKo to take over as Falcons' in-game leader and karrigan set to be benched after Singapore ",
     "img": "/img/static/flags/30x20/EU.gif",
     "date": "2026-11-25",
-    "comments": "653 comments",
+    "comments": "654 comments",
     "link": "/news/46056/media-niko-to-take-over-as-falcons-in-game-leader-and-karrigan-set-to-be-benched-after-singapore"
   },
   {
@@ -472,7 +584,7 @@
     "title": "Chinggis Warriors condemn BC.Game to 0-3 exit in Singapore ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-11-25",
-    "comments": "214 comments",
+    "comments": "215 comments",
     "link": "/news/46053/chinggis-warriors-condemn-bcgame-to-0-3-exit-in-singapore"
   },
   {
@@ -801,7 +913,7 @@
     "title": "Cast your vote for the Major MVP medal design ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-11-17",
-    "comments": "226 comments",
+    "comments": "227 comments",
     "link": "/news/46001/cast-your-vote-for-the-major-mvp-medal-design"
   },
   {
