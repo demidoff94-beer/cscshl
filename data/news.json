@@ -1,65 +1,170 @@
 [
   {
+    "title": "G2 outlast Legacy to go within a win from playoffs ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-04",
+    "comments": "8 comments",
+    "link": "/news/46167/g2-outlast-legacy-to-go-within-a-win-from-playoffs"
+  },
+  {
+    "title": "MOUZ edge past Nemiga to reach 2-1 pool ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-04",
+    "comments": "10 comments",
+    "link": "/news/46168/mouz-edge-past-nemiga-to-reach-2-1-pool"
+  },
+  {
+    "title": "paiN complete roster with KSCERATO's Bold Prediction gtw ",
+    "img": "/img/static/flags/30x20/BR.gif",
+    "date": "2026-12-03",
+    "comments": "69 comments",
+    "link": "/news/46166/pain-complete-roster-with-ksceratos-bold-prediction-gtw"
+  },
+  {
+    "title": "nafany: \"When it was 2021 or 2022, making the Major was like a Happy New Year, but now it's like regular holidays\" ",
+    "img": "/img/static/flags/30x20/RU.gif",
+    "date": "2026-12-03",
+    "comments": "45 comments",
+    "link": "/news/46159/nafany-when-it-was-2021-or-2022-making-the-major-was-like-a-happy-new-year-but-now-its-like-regular-holidays"
+  },
+  {
+    "title": "On the ground at PGL Major Singapore Stage 3 ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-03",
+    "comments": "169 comments",
+    "link": "/news/46135/on-the-ground-at-pgl-major-singapore-stage-3"
+  },
+  {
+    "title": "ropz: \"To close out the season with a Major win would make everything else kind of meaningless, even if we had these bad results now\" ",
+    "img": "/img/static/flags/30x20/EE.gif",
+    "date": "2026-12-03",
+    "comments": "43 comments",
+    "link": "/news/46161/ropz-to-close-out-the-season-with-a-major-win-would-make-everything-else-kind-of-meaningless-even-if-we-had-these-bad-results-now"
+  },
+  {
+    "title": "latto on ksloks: \"We are trying to put him in more fights so he gets more confidence in his style\" ",
+    "img": "/img/static/flags/30x20/BR.gif",
+    "date": "2026-12-03",
+    "comments": "12 comments",
+    "link": "/news/46158/latto-on-ksloks-we-are-trying-to-put-him-in-more-fights-so-he-gets-more-confidence-in-his-style"
+  },
+  {
+    "title": "xertioN: \"Yesterday wasn't a good showcase of how we want to play, today was a step forward\" ",
+    "img": "/img/static/flags/30x20/IL.gif",
+    "date": "2026-12-03",
+    "comments": "41 comments",
+    "link": "/news/46154/xertion-yesterday-wasnt-a-good-showcase-of-how-we-want-to-play-today-was-a-step-forward"
+  },
+  {
+    "title": "NIP send Aurora to 0-2 pool ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-03",
+    "comments": "52 comments",
+    "link": "/news/46165/nip-send-aurora-to-0-2-pool"
+  },
+  {
+    "title": "G2 discontinues Ares academy project ",
+    "img": "/img/static/flags/30x20/EU.gif",
+    "date": "2026-12-03",
+    "comments": "96 comments",
+    "link": "/news/46164/g2-discontinues-ares-academy-project"
+  },
+  {
+    "title": "Short news: Week 47 ",
+    "img": "/img/static/flags/30x20/WORLD.gif",
+    "date": "2026-12-03",
+    "comments": "83 comments",
+    "link": "/news/46117/short-news-week-47"
+  },
+  {
+    "title": "fr3nd leaves Wildcard as loan expires ",
+    "img": "/img/static/flags/30x20/PL.gif",
+    "date": "2026-12-03",
+    "comments": "40 comments",
+    "link": "/news/46163/fr3nd-leaves-wildcard-as-loan-expires"
+  },
+  {
+    "title": "FURIA beat NAVI after 21-2 run to enter 2-0 pool in Singapore ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-03",
+    "comments": "57 comments",
+    "link": "/news/46162/furia-beat-navi-after-21-2-run-to-enter-2-0-pool-in-singapore"
+  },
+  {
+    "title": "Vitality win OT twice in 2-0 victory over Astralis to reach 1-1 pool ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-03",
+    "comments": "25 comments",
+    "link": "/news/46160/vitality-win-ot-twice-in-2-0-victory-over-astralis-to-reach-1-1-pool"
+  },
+  {
+    "title": "m0NESY show not enough as 1win upset Falcons to move into 2-0 pool ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-03",
+    "comments": "57 comments",
+    "link": "/news/46157/m0nesy-show-not-enough-as-1win-upset-falcons-to-move-into-2-0-pool"
+  },
+  {
+    "title": "Legacy beat BB to move into 1-1 pool ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-03",
+    "comments": "17 comments",
+    "link": "/news/46156/legacy-beat-bb-to-move-into-1-1-pool"
+  },
+  {
+    "title": "FUT march into 2-0 pool over G2 ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-03",
+    "comments": "25 comments",
+    "link": "/news/46155/fut-march-into-2-0-pool-over-g2"
+  },
+  {
     "title": "MOUZ beat 100 Thieves to send them to 0-2 pool ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-03",
-    "comments": "9 comments",
+    "comments": "15 comments",
     "link": "/news/46153/mouz-beat-100-thieves-to-send-them-to-0-2-pool"
   },
   {
     "title": "Spirit survive Nemiga scare in Singapore ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-03",
-    "comments": "8 comments",
+    "comments": "13 comments",
     "link": "/news/46152/spirit-survive-nemiga-scare-in-singapore"
   },
   {
     "title": "paiN bench Tatu ",
     "img": "/img/static/flags/30x20/BR.gif",
     "date": "2026-12-02",
-    "comments": "75 comments",
+    "comments": "83 comments",
     "link": "/news/46151/pain-bench-tatu"
   },
   {
     "title": "FalleN on not retiring: \"It doesn't change much, because everything we [were doing] was pretending that I wouldn't retire\" ",
     "img": "/img/static/flags/30x20/BR.gif",
     "date": "2026-12-02",
-    "comments": "66 comments",
+    "comments": "89 comments",
     "link": "/news/46149/fallen-on-not-retiring-it-doesnt-change-much-because-everything-we-were-doing-was-pretending-that-i-wouldnt-retire"
   },
   {
     "title": "xfl0ud on SunPayus: \"The team is young, he's an unc, but we are finding the middle way\" ",
     "img": "/img/static/flags/30x20/TR.gif",
     "date": "2026-12-02",
-    "comments": "46 comments",
+    "comments": "50 comments",
     "link": "/news/46142/xfl0ud-on-sunpayus-the-team-is-young-hes-an-unc-but-we-are-finding-the-middle-way"
-  },
-  {
-    "title": "Short news: Week 47 ",
-    "img": "/img/static/flags/30x20/WORLD.gif",
-    "date": "2026-12-02",
-    "comments": "63 comments",
-    "link": "/news/46117/short-news-week-47"
-  },
-  {
-    "title": "On the ground at PGL Major Singapore Stage 3 ",
-    "img": "/img/static/flags/30x20/SG.gif",
-    "date": "2026-12-02",
-    "comments": "118 comments",
-    "link": "/news/46135/on-the-ground-at-pgl-major-singapore-stage-3"
   },
   {
     "title": "NiKo: \"The season was a complete waste, so we just want to give it our all for this Major\" ",
     "img": "/img/static/flags/30x20/BA.gif",
     "date": "2026-12-02",
-    "comments": "62 comments",
+    "comments": "64 comments",
     "link": "/news/46139/niko-the-season-was-a-complete-waste-so-we-just-want-to-give-it-our-all-for-this-major"
   },
   {
     "title": "ENCE brand sold to Swedish ownership ",
     "img": "/img/static/flags/30x20/SE.gif",
     "date": "2026-12-02",
-    "comments": "101 comments",
+    "comments": "110 comments",
     "link": "/news/46150/ence-brand-sold-to-swedish-ownership"
   },
   {
@@ -73,7 +178,7 @@
     "title": "FURIA to face NAVI as round 2 matches are set ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-02",
-    "comments": "32 comments",
+    "comments": "33 comments",
     "link": "/news/46147/furia-to-face-navi-as-round-2-matches-are-set"
   },
   {
@@ -94,21 +199,21 @@
     "title": "ESL announces 2029 circuit dates ",
     "img": "/img/static/flags/30x20/WORLD.gif",
     "date": "2026-12-02",
-    "comments": "40 comments",
+    "comments": "41 comments",
     "link": "/news/46145/esl-announces-2029-circuit-dates"
   },
   {
     "title": "G2 stun Vitality in opening round of Stage 3 ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-02",
-    "comments": "41 comments",
+    "comments": "43 comments",
     "link": "/news/46143/g2-stun-vitality-in-opening-round-of-stage-3"
   },
   {
     "title": "FUT stun MOUZ to stay unbeaten in Singapore ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-02",
-    "comments": "55 comments",
+    "comments": "56 comments",
     "link": "/news/46140/fut-stun-mouz-to-stay-unbeaten-in-singapore"
   },
   {
@@ -143,7 +248,7 @@
     "title": "Best highlights from PGL Major Singapore Stage 3 ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-02",
-    "comments": "25 comments",
+    "comments": "44 comments",
     "link": "/news/46134/best-highlights-from-pgl-major-singapore-stage-3"
   },
   {
@@ -171,7 +276,7 @@
     "title": "KOI sign Iberian Soul ",
     "img": "/img/static/flags/30x20/ES.gif",
     "date": "2026-12-01",
-    "comments": "80 comments",
+    "comments": "81 comments",
     "link": "/news/46133/koi-sign-iberian-soul"
   },
   {
@@ -213,7 +318,7 @@
     "title": "13 Singapore Major teams write letter to Valve over Major revenue system: \"We believe the current model is not sustainable\" ",
     "img": "/img/static/flags/30x20/WORLD.gif",
     "date": "2026-12-01",
-    "comments": "309 comments",
+    "comments": "314 comments",
     "link": "/news/46110/13-singapore-major-teams-write-letter-to-valve-over-major-revenue-system-we-believe-the-current-model-is-not-sustainable"
   },
   {
