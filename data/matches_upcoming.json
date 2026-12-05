@@ -1,350 +1,5 @@
 [
   {
-    "hour": "09:00",
-    "date": "2026-12-05",
-    "link": "/matches/2400782/1win-vs-mouz-pgl-major-singapore-2026",
-    "meta": "bo3",
-    "event": "PGL Major Singapore 2026",
-    "team1": {
-      "name": "1win",
-      "logo": "https://img-cdn.hltv.org/teamlogo/zbmzI2IMFNwHUvTO4EHaTZ.png?ixlib=java-2.1.0&w=50&s=fd29838f5b22b76075de4c80c2e04c0b"
-    },
-    "team2": {
-      "name": "MOUZ",
-      "logo": "https://img-cdn.hltv.org/teamlogo/IejtXpquZnE8KqYPB1LNKw.svg?ixlib=java-2.1.0&s=7fd33b8def053fbfd8fdbb58e3bdcd3c"
-    }
-  },
-  {
-    "hour": "09:30",
-    "date": "2026-12-05",
-    "link": "/matches/2400783/natus-vincere-vs-betboom-pgl-major-singapore-2026",
-    "meta": "bo3",
-    "event": "PGL Major Singapore 2026",
-    "team1": {
-      "name": "Natus Vincere",
-      "logo": "https://img-cdn.hltv.org/teamlogo/9iMirAi7ArBLNU8p3kqUTZ.svg?ixlib=java-2.1.0&s=4dd8635be16122656093ae9884675d0c"
-    },
-    "team2": {
-      "name": "BETBOOM",
-      "logo": "https://img-cdn.hltv.org/teamlogo/G4ZrdB0-q41USPd_z27IQA.png?ixlib=java-2.1.0&w=50&s=9c15ddf70f9c66399d4a47e0d8e93511"
-    }
-  },
-  {
-    "hour": "10:00",
-    "date": "2026-12-05",
-    "link": "/matches/2400690/genone-vs-leo-cct-2026-europe-series-15",
-    "meta": "bo3",
-    "event": "CCT 2026 Europe Series 15",
-    "team1": {
-      "name": "GenOne",
-      "logo": "https://img-cdn.hltv.org/teamlogo/DlMJrDmPA7qofO3HhP7Tbe.png?ixlib=java-2.1.0&w=50&s=5dedfb534782d2c3e00a5d476fc8fba9"
-    },
-    "team2": {
-      "name": "Leo",
-      "logo": "https://img-cdn.hltv.org/teamlogo/8W-UeGbtwFEzEz0RiPxxLS.png?ixlib=java-2.1.0&w=50&s=8e4a2a65e1aed01c87c1f317a81366ce"
-    }
-  },
-  {
-    "hour": "10:00",
-    "date": "2026-12-05",
-    "link": "/matches/2400838/baks-vs-mouz-nxt-cct-2026-europe-series-16",
-    "meta": "bo3",
-    "event": "CCT 2026 Europe Series 16",
-    "team1": {
-      "name": "BAKS",
-      "logo": "https://img-cdn.hltv.org/teamlogo/addrkF7msTiD-HdGMcCXbZ.png?ixlib=java-2.1.0&w=50&s=77c6157e0f8f6c0cc067dba37eb1110c"
-    },
-    "team2": {
-      "name": "MOUZ NXT",
-      "logo": "https://img-cdn.hltv.org/teamlogo/RfR1zmFJ0eP08VmFb6UOu3.png?ixlib=java-2.1.0&w=50&s=051cbffad4d1c25468d83abee6f4fe23"
-    }
-  },
-  {
-    "hour": "10:00",
-    "date": "2026-12-05",
-    "link": "/matches/2400925/lilmix-vs-coinstep-svenska-elitserien-fall-2026-finals",
-    "meta": "bo3",
-    "event": "Svenska Elitserien Fall 2026 Finals",
-    "team1": {
-      "name": "Lilmix",
-      "logo": "https://img-cdn.hltv.org/teamlogo/PivV1r_I1_8u2BoxMyd4zH.svg?ixlib=java-2.1.0&s=b11d58720f2279be14920d45887bb9dd"
-    },
-    "team2": {
-      "name": "Coinstep",
-      "logo": "https://img-cdn.hltv.org/teamlogo/R3vuCCUnixEI6lnofRPwk9.png?ixlib=java-2.1.0&w=50&s=e3751a951850142096c137c67d82c67a"
-    }
-  },
-  {
-    "hour": "10:00",
-    "date": "2026-12-05",
-    "link": "/matches/2400926/xept-vs-minkens-finest-svenska-elitserien-fall-2026-finals",
-    "meta": "bo3",
-    "event": "Svenska Elitserien Fall 2026 Finals",
-    "team1": {
-      "name": "XEPT",
-      "logo": "/dynamic-svg/teamplaceholder?letter=X"
-    },
-    "team2": {
-      "name": "Minkens finest",
-      "logo": "https://img-cdn.hltv.org/teamlogo/epjB0NWIdICEE4V5iOSjGl.png?ixlib=java-2.1.0&w=50&s=3227b4c3049201b2213f396e69c3d8f5"
-    }
-  },
-  {
-    "hour": "10:00",
-    "date": "2026-12-05",
-    "link": "/matches/2401077/spectre-vs-azuolas-european-pro-league-series-11",
-    "meta": "bo3",
-    "event": "European Pro League Series 11",
-    "team1": {
-      "name": "Spectre",
-      "logo": "/dynamic-svg/teamplaceholder?letter=S"
-    },
-    "team2": {
-      "name": "Azuolas",
-      "logo": "https://img-cdn.hltv.org/teamlogo/lDm1RZz0u9tr0BPIV6YiGX.png?ixlib=java-2.1.0&w=50&s=12976fe6ec2c3e0d1bfd785fcb438307"
-    }
-  },
-  {
-    "hour": "11:00",
-    "date": "2026-12-05",
-    "link": "/matches/2400943/animus-victoria-vs-kzg-esl-challenger-league-season-52-oceania-cup-4",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Oceania Cup 4",
-    "team1": {
-      "name": "Animus Victoria",
-      "logo": "https://img-cdn.hltv.org/teamlogo/6h_6NDIgvZLa3ul922JFGq.png?ixlib=java-2.1.0&w=50&s=9acb01fd10f0beec4cf7f8bb8a729dcb"
-    },
-    "team2": {
-      "name": "KZG",
-      "logo": "https://img-cdn.hltv.org/teamlogo/3nBRNC2hmyfFgIGv65EKyf.png?ixlib=java-2.1.0&w=50&s=2cdee82e3a2de23a951d812e580a3c12"
-    }
-  },
-  {
-    "hour": "12:00",
-    "date": "2026-12-05",
-    "link": "/matches/2400725/fnatic-vs-big-rog-journey-winter-2026",
-    "meta": "bo3",
-    "event": "ROG JOURNEY Winter 2026",
-    "team1": {
-      "name": "fnatic",
-      "logo": "https://img-cdn.hltv.org/teamlogo/dLtWEdSV58lIX1amAFggy0.svg?ixlib=java-2.1.0&s=f24d0a7b3ef24ed57184a51d35202b4e"
-    },
-    "team2": {
-      "name": "BIG",
-      "logo": "https://img-cdn.hltv.org/teamlogo/OgMRQA35hopXA8kDwMFHIY.svg?ixlib=java-2.1.0&s=ec7bc44165c7acf4224a22a1338ab7d7"
-    }
-  },
-  {
-    "hour": "12:00",
-    "date": "2026-12-05",
-    "link": "/matches/2400784/g2-vs-spirit-pgl-major-singapore-2026",
-    "meta": "bo3",
-    "event": "PGL Major Singapore 2026",
-    "team1": {
-      "name": "G2",
-      "logo": "https://img-cdn.hltv.org/teamlogo/zFLwAELOD15BjJSDMMNBWQ.png?ixlib=java-2.1.0&w=50&s=affb583e6716d8ee904826992255cc4b"
-    },
-    "team2": {
-      "name": "Spirit",
-      "logo": "https://img-cdn.hltv.org/teamlogo/syrtYYKR7sBRw3ZHy1YFX7.png?ixlib=java-2.1.0&w=50&s=40e66714687bec05ea422255b1c0099e"
-    }
-  },
-  {
-    "hour": "12:00",
-    "date": "2026-12-05",
-    "link": "/matches/2400785/aurora-vs-falcons-pgl-major-singapore-2026",
-    "meta": "bo3",
-    "event": "PGL Major Singapore 2026",
-    "team1": {
-      "name": "Aurora",
-      "logo": "https://img-cdn.hltv.org/teamlogo/yJzPNOeXlyiniNxanYJCrv.png?ixlib=java-2.1.0&w=50&s=2c08f70c2f2f8c2024a438ddcf19bbf1"
-    },
-    "team2": {
-      "name": "Falcons",
-      "logo": "https://img-cdn.hltv.org/teamlogo/4eJSkDQINNM6Tbs4WvLzkN.png?ixlib=java-2.1.0&w=50&s=d8c857ea47046f61eca695beab0d12ef"
-    }
-  },
-  {
-    "hour": "12:30",
-    "date": "2026-12-05",
-    "link": "/matches/2401078/lunacy-vs-tulpar-european-pro-league-series-11",
-    "meta": "bo3",
-    "event": "European Pro League Series 11",
-    "team1": {
-      "name": "Lunacy",
-      "logo": "https://img-cdn.hltv.org/teamlogo/fyMp_Z4JuU5p-fZUVPnKwx.png?ixlib=java-2.1.0&w=50&s=a553fde4cdaacb68c6d47bfb2c145e6c"
-    },
-    "team2": {
-      "name": "TulpaR",
-      "logo": "/dynamic-svg/teamplaceholder?letter=T"
-    }
-  },
-  {
-    "hour": "13:00",
-    "date": "2026-12-05",
-    "link": "/matches/2400691/luntiki-vs-forze-reload-cct-2026-europe-series-15",
-    "meta": "bo3",
-    "event": "CCT 2026 Europe Series 15",
-    "team1": {
-      "name": "LUNTIKI",
-      "logo": "https://img-cdn.hltv.org/teamlogo/aUp5QmDdi96K27zfJCeeCH.png?ixlib=java-2.1.0&w=50&s=35bc42a960260abef3c4768101e38cef"
-    },
-    "team2": {
-      "name": "FORZE Reload",
-      "logo": "https://img-cdn.hltv.org/teamlogo/YJnWBDwmRDJ9o2uOUrhNeQ.png?ixlib=java-2.1.0&w=50&s=83f5ce35b3f98833671987bc637c74b7"
-    }
-  },
-  {
-    "hour": "13:00",
-    "date": "2026-12-05",
-    "link": "/matches/2400927/lfo-10-vs-kappa-bar-svenska-elitserien-fall-2026-finals",
-    "meta": "bo3",
-    "event": "Svenska Elitserien Fall 2026 Finals",
-    "team1": {
-      "name": "LFO 10",
-      "logo": "/dynamic-svg/teamplaceholder?letter=L"
-    },
-    "team2": {
-      "name": "Kappa Bar",
-      "logo": "https://img-cdn.hltv.org/teamlogo/HSEv_hKGAFE9XZlNpLG0Yo.png?ixlib=java-2.1.0&w=50&s=0e69f08620cd616160f18fe40c4b7acc"
-    }
-  },
-  {
-    "hour": "15:00",
-    "date": "2026-12-05",
-    "link": "/matches/2400726/saw-vs-b8-rog-journey-winter-2026",
-    "meta": "bo3",
-    "event": "ROG JOURNEY Winter 2026",
-    "team1": {
-      "name": "SAW",
-      "logo": "https://img-cdn.hltv.org/teamlogo/9vOlYp2U_z0vXPb9aLK-4r.png?ixlib=java-2.1.0&w=50&s=22abd048c4d198e504696f27e8ff68d1"
-    },
-    "team2": {
-      "name": "B8",
-      "logo": "https://img-cdn.hltv.org/teamlogo/O6nRWTCjUzBAR4pcOcrpSG.png?ixlib=java-2.1.0&w=50&s=305dde82e764725dab7e626800328137"
-    }
-  },
-  {
-    "hour": "15:00",
-    "date": "2026-12-05",
-    "link": "/matches/2401021/the-grit-vs-nexvoid-esl-challenger-league-season-52-asia-pacific-cup-4",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
-    "team1": {
-      "name": "THE GRIT",
-      "logo": "/dynamic-svg/teamplaceholder?letter=T"
-    },
-    "team2": {
-      "name": "NEXVOID",
-      "logo": "https://img-cdn.hltv.org/teamlogo/dtGHo6Ay84XO2R3eQTiwgA.png?ixlib=java-2.1.0&w=50&s=9d3b53b8688ae30a8c4557fa8d6dab61"
-    }
-  },
-  {
-    "hour": "15:00",
-    "date": "2026-12-05",
-    "link": "/matches/2401022/ex-alter-ego-vs-taichanggu1-esl-challenger-league-season-52-asia-pacific-cup-4",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
-    "team1": {
-      "name": "ex-Alter Ego",
-      "logo": "/dynamic-svg/teamplaceholder?letter=e"
-    },
-    "team2": {
-      "name": "TaiChangGu1",
-      "logo": "/dynamic-svg/teamplaceholder?letter=T"
-    }
-  },
-  {
-    "hour": "15:00",
-    "date": "2026-12-05",
-    "link": "/matches/2401023/wxm-vs-the-huns-esl-challenger-league-season-52-asia-pacific-cup-4",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
-    "team1": {
-      "name": "WXM",
-      "logo": "https://img-cdn.hltv.org/teamlogo/VI0OcS7JDuS-lWRk5n8568.png?ixlib=java-2.1.0&w=50&s=f2d0063f4248058a0df400b145e98ec5"
-    },
-    "team2": {
-      "name": "The Huns",
-      "logo": "https://img-cdn.hltv.org/teamlogo/VgVw2z9BmJJ2knbbyXeDfc.png?ixlib=java-2.1.0&w=50&s=c1577bd514234eb3d106357de5ea6aa4"
-    }
-  },
-  {
-    "hour": "15:00",
-    "date": "2026-12-05",
-    "link": "/matches/2401024/nas-vs-blight-blue-esl-challenger-league-season-52-asia-pacific-cup-4",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
-    "team1": {
-      "name": "Nas",
-      "logo": "https://img-cdn.hltv.org/teamlogo/PRXpr-RndjjZdEPVYyDhzi.png?ixlib=java-2.1.0&w=50&s=192fce41d190a0a1fab09e15a2d4797b"
-    },
-    "team2": {
-      "name": "bLight blue",
-      "logo": "/dynamic-svg/teamplaceholder?letter=b"
-    }
-  },
-  {
-    "hour": "15:00",
-    "date": "2026-12-05",
-    "link": "/matches/2401059/private-vs-magic-esl-challenger-league-season-52-europe-cup-13",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Europe Cup 13",
-    "team1": {
-      "name": "PRIVATE",
-      "logo": "https://img-cdn.hltv.org/teamlogo/E4XvOCNjAJL-sabWZ4RH_v.png?ixlib=java-2.1.0&w=50&s=458b7774133cb4b6ee4933134111670c"
-    },
-    "team2": {
-      "name": "magic",
-      "logo": "https://img-cdn.hltv.org/teamlogo/KYi27Dm-DVyEUj0WIG5Bdx.png?ixlib=java-2.1.0&w=50&s=d490c0b14e24cbc6ddd70f0534ff3651"
-    }
-  },
-  {
-    "hour": "15:00",
-    "date": "2026-12-05",
-    "link": "/matches/2401060/inner-circle-academy-vs-johnny-speeds-esl-challenger-league-season-52-europe-cup-13",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Europe Cup 13",
-    "team1": {
-      "name": "Inner Circle Academy",
-      "logo": "https://img-cdn.hltv.org/teamlogo/xksn_MK8PKQ6ebZ0qXtXss.png?ixlib=java-2.1.0&w=50&s=0dc0a67c9e3dbe5f7e31f052b44d50f0"
-    },
-    "team2": {
-      "name": "Johnny Speeds",
-      "logo": "https://img-cdn.hltv.org/teamlogo/Qmj_vOYob6-N4w0-MkiQhT.png?ixlib=java-2.1.0&w=50&s=1ac8b274e801c8c4b265b4fc3ea1900c"
-    }
-  },
-  {
-    "hour": "16:00",
-    "date": "2026-12-05",
-    "link": "/matches/2400840/basement-boys-vs-spectre-cct-2026-europe-series-16",
-    "meta": "bo3",
-    "event": "CCT 2026 Europe Series 16",
-    "team1": {
-      "name": "BASEMENT BOYS",
-      "logo": "https://img-cdn.hltv.org/teamlogo/IAgnK7oXGijw4nomIKEVIw.png?ixlib=java-2.1.0&w=50&s=b4de8c1c642e9e648d878215fc8ac9ba"
-    },
-    "team2": {
-      "name": "Spectre",
-      "logo": "/dynamic-svg/teamplaceholder?letter=S"
-    }
-  },
-  {
-    "hour": "19:00",
-    "date": "2026-12-05",
-    "link": "/matches/2400841/forze-reload-vs-donstu-cct-2026-europe-series-16",
-    "meta": "bo3",
-    "event": "CCT 2026 Europe Series 16",
-    "team1": {
-      "name": "FORZE Reload",
-      "logo": "https://img-cdn.hltv.org/teamlogo/YJnWBDwmRDJ9o2uOUrhNeQ.png?ixlib=java-2.1.0&w=50&s=83f5ce35b3f98833671987bc637c74b7"
-    },
-    "team2": {
-      "name": "DONSTU",
-      "logo": "https://img-cdn.hltv.org/teamlogo/9ueb9xIjZJND19aXJ-02H-.png?ixlib=java-2.1.0&w=50&s=aafb584d0a8eee097f9129fe1b7602db"
-    }
-  },
-  {
     "hour": "23:00",
     "date": "2026-12-05",
     "link": "/matches/2400970/axorfy-vs-bestia-esl-challenger-league-season-52-south-america-cup-4",
@@ -495,6 +150,36 @@
     }
   },
   {
+    "hour": "07:00",
+    "date": "2026-12-06",
+    "link": "/matches/2400786/ninjas-in-pyjamas-vs-legacy-pgl-major-singapore-2026",
+    "meta": "bo3",
+    "event": "PGL Major Singapore 2026",
+    "team1": {
+      "name": "Ninjas in Pyjamas",
+      "logo": "https://img-cdn.hltv.org/teamlogo/-ttGATBV_P_HcZazxNNtIb.png?ixlib=java-2.1.0&w=50&s=ba94f7812d1f47183a83f3f34ab959eb"
+    },
+    "team2": {
+      "name": "Legacy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/RWbHH6RA8uGwJurGeLFvSr.png?ixlib=java-2.1.0&w=50&s=3d251032e156cab2f6df8c630ca29745"
+    }
+  },
+  {
+    "hour": "09:30",
+    "date": "2026-12-06",
+    "link": "/matches/2400787/natus-vincere-vs-aurora-pgl-major-singapore-2026",
+    "meta": "bo3",
+    "event": "PGL Major Singapore 2026",
+    "team1": {
+      "name": "Natus Vincere",
+      "logo": "https://img-cdn.hltv.org/teamlogo/9iMirAi7ArBLNU8p3kqUTZ.svg?ixlib=java-2.1.0&s=4dd8635be16122656093ae9884675d0c"
+    },
+    "team2": {
+      "name": "Aurora",
+      "logo": "https://img-cdn.hltv.org/teamlogo/yJzPNOeXlyiniNxanYJCrv.png?ixlib=java-2.1.0&w=50&s=2c08f70c2f2f8c2024a438ddcf19bbf1"
+    }
+  },
+  {
     "hour": "10:00",
     "date": "2026-12-06",
     "link": "/matches/2400842/nt-vs-lunacy-cct-2026-europe-series-16",
@@ -557,7 +242,7 @@
   {
     "hour": "11:00",
     "date": "2026-12-06",
-    "link": "/matches/2400946/staqued-vs-animus-victoria-kzg-winner-esl-challenger-league-season-52-oceania-cup-4",
+    "link": "/matches/2400946/staqued-vs-kzg-esl-challenger-league-season-52-oceania-cup-4",
     "meta": "bo3",
     "event": "ESL Challenger League Season 52 Oceania Cup 4",
     "team1": {
@@ -565,8 +250,8 @@
       "logo": "https://img-cdn.hltv.org/teamlogo/iz-mMr9wcYM-OukRQvpaxV.png?ixlib=java-2.1.0&w=50&s=c17d2208bd736bf6385e1c22ddccf4f3"
     },
     "team2": {
-      "name": null,
-      "logo": null
+      "name": "KZG",
+      "logo": "https://img-cdn.hltv.org/teamlogo/3nBRNC2hmyfFgIGv65EKyf.png?ixlib=java-2.1.0&w=50&s=2cdee82e3a2de23a951d812e580a3c12"
     }
   },
   {
@@ -582,6 +267,21 @@
     "team2": {
       "name": "Zylic",
       "logo": "/dynamic-svg/teamplaceholder?letter=Z"
+    }
+  },
+  {
+    "hour": "12:00",
+    "date": "2026-12-06",
+    "link": "/matches/2400788/mouz-vs-spirit-pgl-major-singapore-2026",
+    "meta": "bo3",
+    "event": "PGL Major Singapore 2026",
+    "team1": {
+      "name": "MOUZ",
+      "logo": "https://img-cdn.hltv.org/teamlogo/IejtXpquZnE8KqYPB1LNKw.svg?ixlib=java-2.1.0&s=7fd33b8def053fbfd8fdbb58e3bdcd3c"
+    },
+    "team2": {
+      "name": "Spirit",
+      "logo": "https://img-cdn.hltv.org/teamlogo/syrtYYKR7sBRw3ZHy1YFX7.png?ixlib=java-2.1.0&w=50&s=40e66714687bec05ea422255b1c0099e"
     }
   },
   {
@@ -630,6 +330,36 @@
     }
   },
   {
+    "hour": "15:00",
+    "date": "2026-12-06",
+    "link": "/matches/2401027/nexvoid-vs-ex-alter-ego-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "meta": "bo3",
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": {
+      "name": "NEXVOID",
+      "logo": "https://img-cdn.hltv.org/teamlogo/dtGHo6Ay84XO2R3eQTiwgA.png?ixlib=java-2.1.0&w=50&s=9d3b53b8688ae30a8c4557fa8d6dab61"
+    },
+    "team2": {
+      "name": "ex-Alter Ego",
+      "logo": "/dynamic-svg/teamplaceholder?letter=e"
+    }
+  },
+  {
+    "hour": "15:00",
+    "date": "2026-12-06",
+    "link": "/matches/2401028/wxm-vs-blight-blue-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "meta": "bo3",
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": {
+      "name": "WXM",
+      "logo": "https://img-cdn.hltv.org/teamlogo/VI0OcS7JDuS-lWRk5n8568.png?ixlib=java-2.1.0&w=50&s=f2d0063f4248058a0df400b145e98ec5"
+    },
+    "team2": {
+      "name": "bLight blue",
+      "logo": "/dynamic-svg/teamplaceholder?letter=b"
+    }
+  },
+  {
     "hour": "16:00",
     "date": "2026-12-06",
     "link": "/matches/2400844/phantom-vs-hype-tech-cct-2026-europe-series-16",
@@ -645,7 +375,7 @@
     }
   },
   {
-    "hour": "17:00",
+    "hour": "17:30",
     "date": "2026-12-06",
     "link": "/matches/2401072/fire-flux-vs-spirit-academy-green-esea-advanced-season-59-europe",
     "meta": "bo3",
@@ -822,6 +552,36 @@
     "team2": {
       "name": "B8 Academy",
       "logo": "https://img-cdn.hltv.org/teamlogo/2zjxUjZjyWOPcWuMRXi5Vf.png?invert=true&ixlib=java-2.1.0&sat=-100&w=50&s=a7acb335aabb31ef880b847bcc607947"
+    }
+  },
+  {
+    "hour": "10:00",
+    "date": "2026-12-09",
+    "link": "/matches/2401087/spectre-vs-tulpar-european-pro-league-series-11",
+    "meta": "bo3",
+    "event": "European Pro League Series 11",
+    "team1": {
+      "name": "Spectre",
+      "logo": "/dynamic-svg/teamplaceholder?letter=S"
+    },
+    "team2": {
+      "name": "TulpaR",
+      "logo": "/dynamic-svg/teamplaceholder?letter=T"
+    }
+  },
+  {
+    "hour": "10:00",
+    "date": "2026-12-09",
+    "link": "/matches/2401088/azuolas-vs-lunacy-european-pro-league-series-11",
+    "meta": "bo3",
+    "event": "European Pro League Series 11",
+    "team1": {
+      "name": "Azuolas",
+      "logo": "https://img-cdn.hltv.org/teamlogo/lDm1RZz0u9tr0BPIV6YiGX.png?ixlib=java-2.1.0&w=50&s=12976fe6ec2c3e0d1bfd785fcb438307"
+    },
+    "team2": {
+      "name": "Lunacy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/fyMp_Z4JuU5p-fZUVPnKwx.png?ixlib=java-2.1.0&w=50&s=a553fde4cdaacb68c6d47bfb2c145e6c"
     }
   },
   {
