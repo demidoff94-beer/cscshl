@@ -1,58 +1,100 @@
 [
   {
+    "title": "Valve releases December VRS ",
+    "img": "/img/static/flags/30x20/WORLD.gif",
+    "date": "2026-12-07",
+    "comments": "52 comments",
+    "link": "/news/46206/valve-releases-december-vrs"
+  },
+  {
+    "title": "daps parts ways with NRG ",
+    "img": "/img/static/flags/30x20/CA.gif",
+    "date": "2026-12-07",
+    "comments": "55 comments",
+    "link": "/news/46205/daps-parts-ways-with-nrg"
+  },
+  {
+    "title": "Xizt on Krimbo: \"He's been a leader for us since day one\" ",
+    "img": "/img/static/flags/30x20/SE.gif",
+    "date": "2026-12-07",
+    "comments": "38 comments",
+    "link": "/news/46193/xizt-on-krimbo-hes-been-a-leader-for-us-since-day-one"
+  },
+  {
+    "title": "Short news: Week 47 ",
+    "img": "/img/static/flags/30x20/WORLD.gif",
+    "date": "2026-12-07",
+    "comments": "260 comments",
+    "link": "/news/46117/short-news-week-47"
+  },
+  {
+    "title": "sycrone on MOUZ's season: \"I give it a 7.5/10\" ",
+    "img": "/img/static/flags/30x20/DK.gif",
+    "date": "2026-12-07",
+    "comments": "81 comments",
+    "link": "/news/46202/sycrone-on-mouzs-season-i-give-it-a-75-10"
+  },
+  {
+    "title": "On the ground at PGL Major Singapore Stage 3 ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-07",
+    "comments": "296 comments",
+    "link": "/news/46135/on-the-ground-at-pgl-major-singapore-stage-3"
+  },
+  {
+    "title": "Perfect World announce November 2028 event ",
+    "img": "/img/static/flags/30x20/CN.gif",
+    "date": "2026-12-07",
+    "comments": "32 comments",
+    "link": "/news/46203/perfect-world-announce-november-2028-event"
+  },
+  {
+    "title": "PGL Singapore announced for October 2027 ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-07",
+    "comments": "61 comments",
+    "link": "/news/46204/pgl-singapore-announced-for-october-2027"
+  },
+  {
     "title": "b1t: \"I'm glad that we managed to show good CS, we weren't over this long journey and we understood that our potential was much higher\" ",
     "img": "/img/static/flags/30x20/UA.gif",
     "date": "2026-12-06",
-    "comments": "86 comments",
+    "comments": "133 comments",
     "link": "/news/46197/b1t-im-glad-that-we-managed-to-show-good-cs-we-werent-over-this-long-journey-and-we-understood-that-our-potential-was-much-higher"
   },
   {
     "title": "Europe gains extra Stage 3 invite for Buenos Aires ",
     "img": "/img/static/flags/30x20/AR.gif",
     "date": "2026-12-06",
-    "comments": "76 comments",
+    "comments": "82 comments",
     "link": "/news/46201/europe-gains-extra-stage-3-invite-for-buenos-aires"
-  },
-  {
-    "title": "Short news: Week 47 ",
-    "img": "/img/static/flags/30x20/WORLD.gif",
-    "date": "2026-12-06",
-    "comments": "178 comments",
-    "link": "/news/46117/short-news-week-47"
   },
   {
     "title": "Media: kyousuke to be benched by Falcons ",
     "img": "/img/static/flags/30x20/RU.gif",
     "date": "2026-12-06",
-    "comments": "522 comments",
+    "comments": "587 comments",
     "link": "/news/46199/media-kyousuke-to-be-benched-by-falcons"
   },
   {
     "title": "Media: Legacy and NAVI target insani ",
     "img": "/img/static/flags/30x20/BR.gif",
     "date": "2026-12-06",
-    "comments": "192 comments",
+    "comments": "212 comments",
     "link": "/news/46200/media-legacy-and-navi-target-insani"
-  },
-  {
-    "title": "On the ground at PGL Major Singapore Stage 3 ",
-    "img": "/img/static/flags/30x20/SG.gif",
-    "date": "2026-12-06",
-    "comments": "296 comments",
-    "link": "/news/46135/on-the-ground-at-pgl-major-singapore-stage-3"
   },
   {
     "title": "PGL Major Singapore playoff bracket set ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-06",
-    "comments": "80 comments",
+    "comments": "87 comments",
     "link": "/news/46196/pgl-major-singapore-playoff-bracket-set"
   },
   {
     "title": "Spirit eliminate MOUZ as Major Stage 3 wraps up ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-06",
-    "comments": "111 comments",
+    "comments": "110 comments",
     "link": "/news/46198/spirit-eliminate-mouz-as-major-stage-3-wraps-up"
   },
   {
@@ -80,7 +122,7 @@
     "title": "BIG eclipse SAW to lift ROG JOURNEY Winter trophy ",
     "img": "/img/static/flags/30x20/SE.gif",
     "date": "2026-12-05",
-    "comments": "51 comments",
+    "comments": "52 comments",
     "link": "/news/46191/big-eclipse-saw-to-lift-rog-journey-winter-trophy"
   },
   {
@@ -108,7 +150,7 @@
     "title": "Aurora send Falcons packing in Singapore ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-05",
-    "comments": "183 comments",
+    "comments": "184 comments",
     "link": "/news/46189/aurora-send-falcons-packing-in-singapore"
   },
   {
@@ -150,7 +192,7 @@
     "title": "molodoy on FalleN's U-turn: \"He told us on the first day of the Major; everybody was shocked\" ",
     "img": "/img/static/flags/30x20/KZ.gif",
     "date": "2026-12-04",
-    "comments": "40 comments",
+    "comments": "42 comments",
     "link": "/news/46180/molodoy-on-fallens-u-turn-he-told-us-on-the-first-day-of-the-major-everybody-was-shocked"
   },
   {
@@ -164,7 +206,7 @@
     "title": "Krimbo: \"There's definitely some exhaustion, but this tournament is the dream of every CS player\" ",
     "img": "/img/static/flags/30x20/DE.gif",
     "date": "2026-12-04",
-    "comments": "39 comments",
+    "comments": "40 comments",
     "link": "/news/46170/krimbo-theres-definitely-some-exhaustion-but-this-tournament-is-the-dream-of-every-cs-player"
   },
   {
@@ -178,7 +220,7 @@
     "title": "Staehr on his future: \"I have made a decision; people have to wait and see\" ",
     "img": "/img/static/flags/30x20/DK.gif",
     "date": "2026-12-04",
-    "comments": "98 comments",
+    "comments": "99 comments",
     "link": "/news/46173/staehr-on-his-future-i-have-made-a-decision-people-have-to-wait-and-see"
   },
   {
@@ -444,7 +486,7 @@
     "title": "karrigan: \"I have no intention of retiring\" ",
     "img": "/img/static/flags/30x20/DK.gif",
     "date": "2026-12-02",
-    "comments": "148 comments",
+    "comments": "149 comments",
     "link": "/news/46138/karrigan-i-have-no-intention-of-retiring"
   },
   {
@@ -486,7 +528,7 @@
     "title": "KOI sign Iberian Soul ",
     "img": "/img/static/flags/30x20/ES.gif",
     "date": "2026-12-01",
-    "comments": "81 comments",
+    "comments": "83 comments",
     "link": "/news/46133/koi-sign-iberian-soul"
   },
   {
