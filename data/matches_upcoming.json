@@ -1,1 +1,887 @@
-[]
+[
+  {
+    "hour": "03:00",
+    "date": "2026-12-11",
+    "link": "/matches/2401013/lag-vs-voca-esl-challenger-league-season-52-north-america-cup-4",
+    "meta": "bo3",
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": {
+      "name": "LAG",
+      "logo": "https://img-cdn.hltv.org/teamlogo/W30xfG1IVIUuOJnlsxtHMG.png?ixlib=java-2.1.0&w=50&s=7b86122252f70538d55be737b7e80c50"
+    },
+    "team2": {
+      "name": "Voca",
+      "logo": "https://img-cdn.hltv.org/teamlogo/1Z_CvAJE9Qb5h9WyIi1PoP.png?ixlib=java-2.1.0&w=50&s=fb5cc17a7e784c586e6adb2372583c34"
+    }
+  },
+  {
+    "hour": "10:00",
+    "date": "2026-12-11",
+    "link": "/matches/2400791/vitality-vs-1win-pgl-major-singapore-2026",
+    "meta": "bo3",
+    "event": "PGL Major Singapore 2026",
+    "team1": {
+      "name": "Vitality",
+      "logo": "https://img-cdn.hltv.org/teamlogo/ogcHrcCdzRvxbYvAz04KAN.png?ixlib=java-2.1.0&w=50&s=e1f6019aa9f274ffe45a5e99c88dbc02"
+    },
+    "team2": {
+      "name": "1win",
+      "logo": "https://img-cdn.hltv.org/teamlogo/zbmzI2IMFNwHUvTO4EHaTZ.png?ixlib=java-2.1.0&w=50&s=fd29838f5b22b76075de4c80c2e04c0b"
+    }
+  },
+  {
+    "hour": "10:00",
+    "date": "2026-12-11",
+    "link": "/matches/2400859/nuclear-tigeres-vs-butterfly-cct-2026-europe-series-16",
+    "meta": "bo3",
+    "event": "CCT 2026 Europe Series 16",
+    "team1": {
+      "name": "Nuclear TigeRES",
+      "logo": "https://img-cdn.hltv.org/teamlogo/GcO3SLh1j8cgiNGoEXNUVS.png?ixlib=java-2.1.0&w=50&s=856dc9f0ffdbeedbe76d9874fbcdb546"
+    },
+    "team2": {
+      "name": "Butterfly",
+      "logo": "https://img-cdn.hltv.org/teamlogo/hgDb3HGkIozP3l72DbEtpp.png?ixlib=java-2.1.0&w=50&s=fa2f5a7d8bad88a0e91b6b27c9d22a06"
+    }
+  },
+  {
+    "hour": "13:00",
+    "date": "2026-12-11",
+    "link": "/matches/2400792/furia-vs-spirit-pgl-major-singapore-2026",
+    "meta": "bo3",
+    "event": "PGL Major Singapore 2026",
+    "team1": {
+      "name": "FURIA",
+      "logo": "https://img-cdn.hltv.org/teamlogo/mvNQc4csFGtxXk5guAh8m1.svg?ixlib=java-2.1.0&s=11e5056829ad5d6c06c5961bbe76d20c"
+    },
+    "team2": {
+      "name": "Spirit",
+      "logo": "https://img-cdn.hltv.org/teamlogo/syrtYYKR7sBRw3ZHy1YFX7.png?ixlib=java-2.1.0&w=50&s=40e66714687bec05ea422255b1c0099e"
+    }
+  },
+  {
+    "hour": "13:00",
+    "date": "2026-12-11",
+    "link": "/matches/2400860/unity-vs-phantom-cct-2026-europe-series-16",
+    "meta": "bo3",
+    "event": "CCT 2026 Europe Series 16",
+    "team1": {
+      "name": "UNiTY",
+      "logo": "https://img-cdn.hltv.org/teamlogo/coucDlsynd0Ujutb5o2SC-.png?ixlib=java-2.1.0&w=50&s=a5d9a7be6bddda8b8c01ab037786a465"
+    },
+    "team2": {
+      "name": "Phantom",
+      "logo": "https://img-cdn.hltv.org/teamlogo/DzhUnKXRRy9yV2MILp29YH.png?ixlib=java-2.1.0&w=50&s=a856dc9cf0a2e9cb79c3166059885bed"
+    }
+  },
+  {
+    "hour": "16:00",
+    "date": "2026-12-11",
+    "link": "/matches/2400861/infinite-vs-hype-tech-cct-2026-europe-series-16",
+    "meta": "bo3",
+    "event": "CCT 2026 Europe Series 16",
+    "team1": {
+      "name": "INFINITE",
+      "logo": "https://img-cdn.hltv.org/teamlogo/Bq4oCmwPwqkpV5XvHqmVhI.png?ixlib=java-2.1.0&w=50&s=16e18db9b1e19dc66aeed84ec4c6367e"
+    },
+    "team2": {
+      "name": "Hype Tech",
+      "logo": "https://img-cdn.hltv.org/teamlogo/FLOvypvN744rUqAR5_2_Q3.png?ixlib=java-2.1.0&w=50&s=6ee3bd1865733927c4ce9ed08728d385"
+    }
+  },
+  {
+    "hour": "19:00",
+    "date": "2026-12-11",
+    "link": "/matches/2400862/metizport-vs-donstu-cct-2026-europe-series-16",
+    "meta": "bo3",
+    "event": "CCT 2026 Europe Series 16",
+    "team1": {
+      "name": "Metizport",
+      "logo": "https://img-cdn.hltv.org/teamlogo/L6vT42LZaQh88EXiZ5FpHK.png?ixlib=java-2.1.0&w=50&s=85eeac10933db8bdbf17dfcc28972af2"
+    },
+    "team2": {
+      "name": "DONSTU",
+      "logo": "https://img-cdn.hltv.org/teamlogo/9ueb9xIjZJND19aXJ-02H-.png?ixlib=java-2.1.0&w=50&s=aafb584d0a8eee097f9129fe1b7602db"
+    }
+  },
+  {
+    "hour": "03:00",
+    "date": "2026-12-12",
+    "link": "/matches/2401073/almost-nuts-vs-hairy-scary-bandits-esea-advanced-season-59-north-america",
+    "meta": "bo3",
+    "event": "ESEA Advanced Season 59 North America",
+    "team1": {
+      "name": "Almost Nuts",
+      "logo": "/dynamic-svg/teamplaceholder?letter=A"
+    },
+    "team2": {
+      "name": "Hairy Scary Bandits",
+      "logo": "/dynamic-svg/teamplaceholder?letter=H"
+    }
+  },
+  {
+    "hour": "03:00",
+    "date": "2026-12-12",
+    "link": "/matches/2401074/lag-vs-villainous-esea-advanced-season-59-north-america",
+    "meta": "bo3",
+    "event": "ESEA Advanced Season 59 North America",
+    "team1": {
+      "name": "LAG",
+      "logo": "https://img-cdn.hltv.org/teamlogo/W30xfG1IVIUuOJnlsxtHMG.png?ixlib=java-2.1.0&w=50&s=7b86122252f70538d55be737b7e80c50"
+    },
+    "team2": {
+      "name": "Villainous",
+      "logo": "https://img-cdn.hltv.org/teamlogo/fuFdDXw1AVpezZ_udti5xf.png?ixlib=java-2.1.0&w=50&s=bae5b013f982e4d4b3596a15caf03afc"
+    }
+  },
+  {
+    "hour": "03:00",
+    "date": "2026-12-12",
+    "link": "/matches/2401075/overtake-sector-vs-nutorious-esea-advanced-season-59-north-america",
+    "meta": "bo3",
+    "event": "ESEA Advanced Season 59 North America",
+    "team1": {
+      "name": "Overtake Sector",
+      "logo": "https://img-cdn.hltv.org/teamlogo/VdRzYYxYU4tQuLTPJXud9C.png?ixlib=java-2.1.0&w=50&s=504457aaa043dea7ccd7ae30f0f270b4"
+    },
+    "team2": {
+      "name": "NuTorious",
+      "logo": "https://img-cdn.hltv.org/teamlogo/iR0NNyulDkSuYiGj26Q3ma.png?ixlib=java-2.1.0&w=50&s=0ceba122423414b28d4b3ee72d6eb4d5"
+    }
+  },
+  {
+    "hour": "03:00",
+    "date": "2026-12-12",
+    "link": "/matches/2401076/olympus-vs-new-legends-esea-advanced-season-59-north-america",
+    "meta": "bo3",
+    "event": "ESEA Advanced Season 59 North America",
+    "team1": {
+      "name": "Olympus",
+      "logo": "https://img-cdn.hltv.org/teamlogo/TZ-At5GBk5ckm6wmkjsAgQ.png?ixlib=java-2.1.0&w=50&s=800cc5c06a7e445f6ad46702b7cabd52"
+    },
+    "team2": {
+      "name": "New Legends",
+      "logo": "/dynamic-svg/teamplaceholder?letter=N"
+    }
+  },
+  {
+    "hour": "10:00",
+    "date": "2026-12-12",
+    "link": "/matches/2400793/g2-vs-natus-vincere-pgl-major-singapore-2026",
+    "meta": "bo3",
+    "event": "PGL Major Singapore 2026",
+    "team1": {
+      "name": "G2",
+      "logo": "https://img-cdn.hltv.org/teamlogo/zFLwAELOD15BjJSDMMNBWQ.png?ixlib=java-2.1.0&w=50&s=affb583e6716d8ee904826992255cc4b"
+    },
+    "team2": {
+      "name": "Natus Vincere",
+      "logo": "https://img-cdn.hltv.org/teamlogo/9iMirAi7ArBLNU8p3kqUTZ.svg?ixlib=java-2.1.0&s=4dd8635be16122656093ae9884675d0c"
+    }
+  },
+  {
+    "hour": "10:00",
+    "date": "2026-12-12",
+    "link": "/matches/2401094/spirit-academy-green-vs-navi-junior-european-pro-league-series-11",
+    "meta": "bo3",
+    "event": "European Pro League Series 11",
+    "team1": {
+      "name": "Spirit Academy Green",
+      "logo": "/dynamic-svg/teamplaceholder?letter=S"
+    },
+    "team2": {
+      "name": "NAVI Junior",
+      "logo": "https://img-cdn.hltv.org/teamlogo/v6HtbTihf7xoHF1YlAkJ87.svg?ixlib=java-2.1.0&s=42241b88f4ecffaba7cf57c937236809"
+    }
+  },
+  {
+    "hour": "12:30",
+    "date": "2026-12-12",
+    "link": "/matches/2401093/g2-ares-vs-prestige-european-pro-league-series-11",
+    "meta": "bo3",
+    "event": "European Pro League Series 11",
+    "team1": {
+      "name": "G2 Ares",
+      "logo": "https://img-cdn.hltv.org/teamlogo/7s-UIVdwo4C6iV1zYq20Ou.png?ixlib=java-2.1.0&w=50&s=30beb08dcc7ff03452b4ab839828307a"
+    },
+    "team2": {
+      "name": "Prestige",
+      "logo": "https://img-cdn.hltv.org/teamlogo/LsfU1sYlLVaPls3d21lLuU.png?ixlib=java-2.1.0&w=50&s=35fa313eac1111bbbb40a8d028124525"
+    }
+  },
+  {
+    "hour": "15:00",
+    "date": "2026-12-12",
+    "link": "/matches/2400728/legendary100-vs-ryvex-ukic-masters-winter-2026-finals",
+    "meta": "bo5",
+    "event": "UKIC Masters Winter 2026 Finals",
+    "team1": {
+      "name": "Legendary100",
+      "logo": "/dynamic-svg/teamplaceholder?letter=L"
+    },
+    "team2": {
+      "name": "Ryvex",
+      "logo": "https://img-cdn.hltv.org/teamlogo/8fb_49_81-pameJfTmnkQJ.png?ixlib=java-2.1.0&w=50&s=c7dbf7d07da3ed8227257247684a4f9a"
+    }
+  },
+  {
+    "hour": "10:00",
+    "date": "2026-12-14",
+    "link": "/matches/2401097/lunacy-vs-spectre-european-pro-league-series-11",
+    "meta": "bo3",
+    "event": "European Pro League Series 11",
+    "team1": {
+      "name": "Lunacy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/fyMp_Z4JuU5p-fZUVPnKwx.png?ixlib=java-2.1.0&w=50&s=a553fde4cdaacb68c6d47bfb2c145e6c"
+    },
+    "team2": {
+      "name": "Spectre",
+      "logo": "/dynamic-svg/teamplaceholder?letter=S"
+    }
+  },
+  {
+    "hour": "12:30",
+    "date": "2026-12-15",
+    "link": "/matches/2401161/bbl-vs-aimclub-academy-digital-crusade-draculan-season-8",
+    "meta": "bo1",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": {
+      "name": "BBL",
+      "logo": "https://img-cdn.hltv.org/teamlogo/tzt1wJ9t26NGc8HNo-hIJy.png?ixlib=java-2.1.0&w=50&s=4e7e19f273052fbbff7c749184db1e35"
+    },
+    "team2": {
+      "name": "aimclub Academy",
+      "logo": "/dynamic-svg/teamplaceholder?letter=a"
+    }
+  },
+  {
+    "hour": "14:15",
+    "date": "2026-12-15",
+    "link": "/matches/2401162/luminosity-vs-monte-digital-crusade-draculan-season-8",
+    "meta": "bo1",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": {
+      "name": "Luminosity",
+      "logo": "https://img-cdn.hltv.org/teamlogo/HRSwDY9X42P2TiJqy1oeEJ.png?ixlib=java-2.1.0&w=50&s=987bcf053f274f928cf18f57f50076a6"
+    },
+    "team2": {
+      "name": "Monte",
+      "logo": "https://img-cdn.hltv.org/teamlogo/2tc9n4fHkiRIX2FiJSkhgt.png?ixlib=java-2.1.0&w=50&s=7334ef0dd24ba5349b404dfd0e8c6148"
+    }
+  },
+  {
+    "hour": "16:00",
+    "date": "2026-12-15",
+    "link": "/matches/2401163/aimclub-academy-vs-wbt-digital-crusade-draculan-season-8",
+    "meta": "bo1",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": {
+      "name": "aimclub Academy",
+      "logo": "/dynamic-svg/teamplaceholder?letter=a"
+    },
+    "team2": {
+      "name": "WBT",
+      "logo": "https://img-cdn.hltv.org/teamlogo/_coqH_U02fBToVR-m_CKsU.png?ixlib=java-2.1.0&w=50&s=75768cd6a2752f22940f96c831bb31a6"
+    }
+  },
+  {
+    "hour": "17:45",
+    "date": "2026-12-15",
+    "link": "/matches/2401164/monte-vs-infinite-digital-crusade-draculan-season-8",
+    "meta": "bo1",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": {
+      "name": "Monte",
+      "logo": "https://img-cdn.hltv.org/teamlogo/2tc9n4fHkiRIX2FiJSkhgt.png?ixlib=java-2.1.0&w=50&s=7334ef0dd24ba5349b404dfd0e8c6148"
+    },
+    "team2": {
+      "name": "INFINITE",
+      "logo": "https://img-cdn.hltv.org/teamlogo/Bq4oCmwPwqkpV5XvHqmVhI.png?ixlib=java-2.1.0&w=50&s=16e18db9b1e19dc66aeed84ec4c6367e"
+    }
+  },
+  {
+    "hour": "19:30",
+    "date": "2026-12-15",
+    "link": "/matches/2401165/bbl-vs-wbt-digital-crusade-draculan-season-8",
+    "meta": "bo1",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": {
+      "name": "BBL",
+      "logo": "https://img-cdn.hltv.org/teamlogo/tzt1wJ9t26NGc8HNo-hIJy.png?ixlib=java-2.1.0&w=50&s=4e7e19f273052fbbff7c749184db1e35"
+    },
+    "team2": {
+      "name": "WBT",
+      "logo": "https://img-cdn.hltv.org/teamlogo/_coqH_U02fBToVR-m_CKsU.png?ixlib=java-2.1.0&w=50&s=75768cd6a2752f22940f96c831bb31a6"
+    }
+  },
+  {
+    "hour": "21:15",
+    "date": "2026-12-15",
+    "link": "/matches/2401166/luminosity-vs-infinite-digital-crusade-draculan-season-8",
+    "meta": "bo1",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": {
+      "name": "Luminosity",
+      "logo": "https://img-cdn.hltv.org/teamlogo/HRSwDY9X42P2TiJqy1oeEJ.png?ixlib=java-2.1.0&w=50&s=987bcf053f274f928cf18f57f50076a6"
+    },
+    "team2": {
+      "name": "INFINITE",
+      "logo": "https://img-cdn.hltv.org/teamlogo/Bq4oCmwPwqkpV5XvHqmVhI.png?ixlib=java-2.1.0&w=50&s=16e18db9b1e19dc66aeed84ec4c6367e"
+    }
+  },
+  {
+    "hour": "10:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401205/lazer-cats-vs-revenix-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "Lazer Cats",
+      "logo": "https://img-cdn.hltv.org/teamlogo/WldQs3KiJJFmGzdeOdibuw.png?ixlib=java-2.1.0&w=50&s=995bcbd5b240788cce88d211d26a47b1"
+    },
+    "team2": {
+      "name": "REVENIX",
+      "logo": "/dynamic-svg/teamplaceholder?letter=R"
+    }
+  },
+  {
+    "hour": "10:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401206/astral-vs-zotix-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "ASTRAL",
+      "logo": "https://img-cdn.hltv.org/teamlogo/cep1rsT1ueXzsovbqAxK76.png?ixlib=java-2.1.0&w=50&s=50638f4d39d33d5e6eff0005372b36b8"
+    },
+    "team2": {
+      "name": "ZOTIX",
+      "logo": "https://img-cdn.hltv.org/teamlogo/5_ylw7ZOs7c_SAyEg3Qp7V.png?invert=true&ixlib=java-2.1.0&sat=-100&w=50&s=988456843405a7cc93a101b86194d993"
+    }
+  },
+  {
+    "hour": "10:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401207/next-vs-wbt-academy-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "NEXT",
+      "logo": "/dynamic-svg/teamplaceholder?letter=N"
+    },
+    "team2": {
+      "name": "WBT Academy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/7KNFH_dHt34XK5hMxOBYZm.png?ixlib=java-2.1.0&w=50&s=ffc4e8f82ff309c53a32718a71ab389e"
+    }
+  },
+  {
+    "hour": "11:15",
+    "date": "2026-12-16",
+    "link": "/matches/2401208/wbt-academy-vs-zotix-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "WBT Academy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/7KNFH_dHt34XK5hMxOBYZm.png?ixlib=java-2.1.0&w=50&s=ffc4e8f82ff309c53a32718a71ab389e"
+    },
+    "team2": {
+      "name": "ZOTIX",
+      "logo": "https://img-cdn.hltv.org/teamlogo/5_ylw7ZOs7c_SAyEg3Qp7V.png?invert=true&ixlib=java-2.1.0&sat=-100&w=50&s=988456843405a7cc93a101b86194d993"
+    }
+  },
+  {
+    "hour": "11:15",
+    "date": "2026-12-16",
+    "link": "/matches/2401209/lazer-cats-vs-astral-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "Lazer Cats",
+      "logo": "https://img-cdn.hltv.org/teamlogo/WldQs3KiJJFmGzdeOdibuw.png?ixlib=java-2.1.0&w=50&s=995bcbd5b240788cce88d211d26a47b1"
+    },
+    "team2": {
+      "name": "ASTRAL",
+      "logo": "https://img-cdn.hltv.org/teamlogo/cep1rsT1ueXzsovbqAxK76.png?ixlib=java-2.1.0&w=50&s=50638f4d39d33d5e6eff0005372b36b8"
+    }
+  },
+  {
+    "hour": "11:15",
+    "date": "2026-12-16",
+    "link": "/matches/2401210/next-vs-revenix-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "NEXT",
+      "logo": "/dynamic-svg/teamplaceholder?letter=N"
+    },
+    "team2": {
+      "name": "REVENIX",
+      "logo": "/dynamic-svg/teamplaceholder?letter=R"
+    }
+  },
+  {
+    "hour": "12:30",
+    "date": "2026-12-16",
+    "link": "/matches/2401211/wbt-academy-vs-astral-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "WBT Academy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/7KNFH_dHt34XK5hMxOBYZm.png?ixlib=java-2.1.0&w=50&s=ffc4e8f82ff309c53a32718a71ab389e"
+    },
+    "team2": {
+      "name": "ASTRAL",
+      "logo": "https://img-cdn.hltv.org/teamlogo/cep1rsT1ueXzsovbqAxK76.png?ixlib=java-2.1.0&w=50&s=50638f4d39d33d5e6eff0005372b36b8"
+    }
+  },
+  {
+    "hour": "12:30",
+    "date": "2026-12-16",
+    "link": "/matches/2401212/zotix-vs-revenix-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "ZOTIX",
+      "logo": "https://img-cdn.hltv.org/teamlogo/5_ylw7ZOs7c_SAyEg3Qp7V.png?invert=true&ixlib=java-2.1.0&sat=-100&w=50&s=988456843405a7cc93a101b86194d993"
+    },
+    "team2": {
+      "name": "REVENIX",
+      "logo": "/dynamic-svg/teamplaceholder?letter=R"
+    }
+  },
+  {
+    "hour": "12:30",
+    "date": "2026-12-16",
+    "link": "/matches/2401213/lazer-cats-vs-next-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "Lazer Cats",
+      "logo": "https://img-cdn.hltv.org/teamlogo/WldQs3KiJJFmGzdeOdibuw.png?ixlib=java-2.1.0&w=50&s=995bcbd5b240788cce88d211d26a47b1"
+    },
+    "team2": {
+      "name": "NEXT",
+      "logo": "/dynamic-svg/teamplaceholder?letter=N"
+    }
+  },
+  {
+    "hour": "13:45",
+    "date": "2026-12-16",
+    "link": "/matches/2401214/revenix-vs-wbt-academy-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "REVENIX",
+      "logo": "/dynamic-svg/teamplaceholder?letter=R"
+    },
+    "team2": {
+      "name": "WBT Academy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/7KNFH_dHt34XK5hMxOBYZm.png?ixlib=java-2.1.0&w=50&s=ffc4e8f82ff309c53a32718a71ab389e"
+    }
+  },
+  {
+    "hour": "13:45",
+    "date": "2026-12-16",
+    "link": "/matches/2401215/lazer-cats-vs-zotix-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "Lazer Cats",
+      "logo": "https://img-cdn.hltv.org/teamlogo/WldQs3KiJJFmGzdeOdibuw.png?ixlib=java-2.1.0&w=50&s=995bcbd5b240788cce88d211d26a47b1"
+    },
+    "team2": {
+      "name": "ZOTIX",
+      "logo": "https://img-cdn.hltv.org/teamlogo/5_ylw7ZOs7c_SAyEg3Qp7V.png?invert=true&ixlib=java-2.1.0&sat=-100&w=50&s=988456843405a7cc93a101b86194d993"
+    }
+  },
+  {
+    "hour": "13:45",
+    "date": "2026-12-16",
+    "link": "/matches/2401216/astral-vs-next-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "ASTRAL",
+      "logo": "https://img-cdn.hltv.org/teamlogo/cep1rsT1ueXzsovbqAxK76.png?ixlib=java-2.1.0&w=50&s=50638f4d39d33d5e6eff0005372b36b8"
+    },
+    "team2": {
+      "name": "NEXT",
+      "logo": "/dynamic-svg/teamplaceholder?letter=N"
+    }
+  },
+  {
+    "hour": "15:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401217/lazer-cats-vs-wbt-academy-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "Lazer Cats",
+      "logo": "https://img-cdn.hltv.org/teamlogo/WldQs3KiJJFmGzdeOdibuw.png?ixlib=java-2.1.0&w=50&s=995bcbd5b240788cce88d211d26a47b1"
+    },
+    "team2": {
+      "name": "WBT Academy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/7KNFH_dHt34XK5hMxOBYZm.png?ixlib=java-2.1.0&w=50&s=ffc4e8f82ff309c53a32718a71ab389e"
+    }
+  },
+  {
+    "hour": "15:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401218/revenix-vs-astral-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "REVENIX",
+      "logo": "/dynamic-svg/teamplaceholder?letter=R"
+    },
+    "team2": {
+      "name": "ASTRAL",
+      "logo": "https://img-cdn.hltv.org/teamlogo/cep1rsT1ueXzsovbqAxK76.png?ixlib=java-2.1.0&w=50&s=50638f4d39d33d5e6eff0005372b36b8"
+    }
+  },
+  {
+    "hour": "15:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401219/zotix-vs-next-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "ZOTIX",
+      "logo": "https://img-cdn.hltv.org/teamlogo/5_ylw7ZOs7c_SAyEg3Qp7V.png?invert=true&ixlib=java-2.1.0&sat=-100&w=50&s=988456843405a7cc93a101b86194d993"
+    },
+    "team2": {
+      "name": "NEXT",
+      "logo": "/dynamic-svg/teamplaceholder?letter=N"
+    }
+  },
+  {
+    "hour": "16:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401167/inner-circle-vs-illyrians-digital-crusade-draculan-season-8",
+    "meta": "bo3",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": {
+      "name": "Inner Circle",
+      "logo": "https://img-cdn.hltv.org/teamlogo/nzJhoae6HI3i1UORM-DBFD.png?ixlib=java-2.1.0&w=50&s=35faf966127b13f4cc4b7250a5aed454"
+    },
+    "team2": {
+      "name": "Illyrians",
+      "logo": "https://img-cdn.hltv.org/teamlogo/cCPQDYWgTSfZKfjVvVLMoy.png?ixlib=java-2.1.0&w=50&s=7013d02394a2fc3236a41f19869f5b36"
+    }
+  },
+  {
+    "hour": "16:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401168/heroic-vs-pure-digital-crusade-draculan-season-8",
+    "meta": "bo3",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": {
+      "name": "HEROIC",
+      "logo": "https://img-cdn.hltv.org/teamlogo/4S22uk_gnZTiQiI-hhH4yp.png?ixlib=java-2.1.0&w=50&s=3619ddf1d490573ab3dc261b8c2f3f6f"
+    },
+    "team2": {
+      "name": "PURE",
+      "logo": "https://img-cdn.hltv.org/teamlogo/Djq1hZ4t4zziK0Wij3PvHM.png?ixlib=java-2.1.0&w=50&s=e581a94987f5319a5c971bc036581c7d"
+    }
+  },
+  {
+    "hour": "16:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401169/hotu-vs-9ine-digital-crusade-draculan-season-8",
+    "meta": "bo3",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": {
+      "name": "HOTU",
+      "logo": "https://img-cdn.hltv.org/teamlogo/UH5TD1Lyutr_JwKu2ldl-A.png?ixlib=java-2.1.0&w=50&s=6ff0544743996e6f3b166643371d2839"
+    },
+    "team2": {
+      "name": "9INE",
+      "logo": "https://img-cdn.hltv.org/teamlogo/BGC4LXlC8s4W0xWyelk2BI.png?ixlib=java-2.1.0&w=50&s=9b131e9589738e2c66ad28f1c1ed1d4b"
+    }
+  },
+  {
+    "hour": "17:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401220/rbls-vs-big-academy-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "RBLS",
+      "logo": "https://img-cdn.hltv.org/teamlogo/vfupmnriFumqC8u48wFIdm.png?ixlib=java-2.1.0&w=50&s=f88ee3468bbd8661c4d9e40b2eddda29"
+    },
+    "team2": {
+      "name": "BIG Academy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/jn7TgPjiSMAbYk0jeHNMqq.png?ixlib=java-2.1.0&w=50&s=c2bb5f09f9a0823fbd63e3def8dcfe11"
+    }
+  },
+  {
+    "hour": "17:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401221/famalico-vs-semperfi-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "Famalic\u00e3o",
+      "logo": "https://img-cdn.hltv.org/teamlogo/nik7FOYWN7wLBcHyGlGqp5.png?ixlib=java-2.1.0&w=50&s=104dbf32c6f12fd06749ad34cbb2cd52"
+    },
+    "team2": {
+      "name": "SemperFi",
+      "logo": "https://img-cdn.hltv.org/teamlogo/AhNio82uoOBO6dVCMCgDx-.png?ixlib=java-2.1.0&w=50&s=6fccab37a1e276b984b9f63daa2df18e"
+    }
+  },
+  {
+    "hour": "18:15",
+    "date": "2026-12-16",
+    "link": "/matches/2401222/rbls-vs-semperfi-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "RBLS",
+      "logo": "https://img-cdn.hltv.org/teamlogo/vfupmnriFumqC8u48wFIdm.png?ixlib=java-2.1.0&w=50&s=f88ee3468bbd8661c4d9e40b2eddda29"
+    },
+    "team2": {
+      "name": "SemperFi",
+      "logo": "https://img-cdn.hltv.org/teamlogo/AhNio82uoOBO6dVCMCgDx-.png?ixlib=java-2.1.0&w=50&s=6fccab37a1e276b984b9f63daa2df18e"
+    }
+  },
+  {
+    "hour": "18:15",
+    "date": "2026-12-16",
+    "link": "/matches/2401223/abt-vs-big-academy-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "ABT",
+      "logo": "https://img-cdn.hltv.org/teamlogo/WBgoSZFZAQ2AL4CktQC6_T.png?ixlib=java-2.1.0&w=50&s=82ad192d61f042eeffe9b9fb17fb015d"
+    },
+    "team2": {
+      "name": "BIG Academy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/jn7TgPjiSMAbYk0jeHNMqq.png?ixlib=java-2.1.0&w=50&s=c2bb5f09f9a0823fbd63e3def8dcfe11"
+    }
+  },
+  {
+    "hour": "19:30",
+    "date": "2026-12-16",
+    "link": "/matches/2401171/envy-vs-balkan-outlaws-digital-crusade-draculan-season-8",
+    "meta": "bo3",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": {
+      "name": "Envy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/caSZsIlWR3MQuSWMCJDj8V.svg?ixlib=java-2.1.0&s=52dab8f2955522087be3c5d43013bea8"
+    },
+    "team2": {
+      "name": "Balkan Outlaws",
+      "logo": "/dynamic-svg/teamplaceholder?letter=B"
+    }
+  },
+  {
+    "hour": "19:30",
+    "date": "2026-12-16",
+    "link": "/matches/2401172/eternal-fire-vs-state-digital-crusade-draculan-season-8",
+    "meta": "bo3",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": {
+      "name": "Eternal Fire",
+      "logo": "https://img-cdn.hltv.org/teamlogo/Tafdq71X3B_-73b73bAixr.png?ixlib=java-2.1.0&w=50&s=f1505e0f7e03bed0d0d2b4c809768198"
+    },
+    "team2": {
+      "name": "STATE",
+      "logo": "https://img-cdn.hltv.org/teamlogo/LS8KGRWQbtUTfn8nMk5UUT.png?ixlib=java-2.1.0&w=50&s=73c4422b095d7baa4873b2f6d7ef284b"
+    }
+  },
+  {
+    "hour": "19:30",
+    "date": "2026-12-16",
+    "link": "/matches/2401173/b8-vs-hype-tech-digital-crusade-draculan-season-8",
+    "meta": "bo3",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": {
+      "name": "B8",
+      "logo": "https://img-cdn.hltv.org/teamlogo/O6nRWTCjUzBAR4pcOcrpSG.png?ixlib=java-2.1.0&w=50&s=305dde82e764725dab7e626800328137"
+    },
+    "team2": {
+      "name": "Hype Tech",
+      "logo": "https://img-cdn.hltv.org/teamlogo/FLOvypvN744rUqAR5_2_Q3.png?ixlib=java-2.1.0&w=50&s=6ee3bd1865733927c4ce9ed08728d385"
+    }
+  },
+  {
+    "hour": "19:30",
+    "date": "2026-12-16",
+    "link": "/matches/2401224/rbls-vs-abt-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "RBLS",
+      "logo": "https://img-cdn.hltv.org/teamlogo/vfupmnriFumqC8u48wFIdm.png?ixlib=java-2.1.0&w=50&s=f88ee3468bbd8661c4d9e40b2eddda29"
+    },
+    "team2": {
+      "name": "ABT",
+      "logo": "https://img-cdn.hltv.org/teamlogo/WBgoSZFZAQ2AL4CktQC6_T.png?ixlib=java-2.1.0&w=50&s=82ad192d61f042eeffe9b9fb17fb015d"
+    }
+  },
+  {
+    "hour": "19:30",
+    "date": "2026-12-16",
+    "link": "/matches/2401225/famalico-vs-big-academy-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "Famalic\u00e3o",
+      "logo": "https://img-cdn.hltv.org/teamlogo/nik7FOYWN7wLBcHyGlGqp5.png?ixlib=java-2.1.0&w=50&s=104dbf32c6f12fd06749ad34cbb2cd52"
+    },
+    "team2": {
+      "name": "BIG Academy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/jn7TgPjiSMAbYk0jeHNMqq.png?ixlib=java-2.1.0&w=50&s=c2bb5f09f9a0823fbd63e3def8dcfe11"
+    }
+  },
+  {
+    "hour": "20:45",
+    "date": "2026-12-16",
+    "link": "/matches/2401226/famalico-vs-abt-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "Famalic\u00e3o",
+      "logo": "https://img-cdn.hltv.org/teamlogo/nik7FOYWN7wLBcHyGlGqp5.png?ixlib=java-2.1.0&w=50&s=104dbf32c6f12fd06749ad34cbb2cd52"
+    },
+    "team2": {
+      "name": "ABT",
+      "logo": "https://img-cdn.hltv.org/teamlogo/WBgoSZFZAQ2AL4CktQC6_T.png?ixlib=java-2.1.0&w=50&s=82ad192d61f042eeffe9b9fb17fb015d"
+    }
+  },
+  {
+    "hour": "20:45",
+    "date": "2026-12-16",
+    "link": "/matches/2401227/big-academy-vs-semperfi-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "BIG Academy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/jn7TgPjiSMAbYk0jeHNMqq.png?ixlib=java-2.1.0&w=50&s=c2bb5f09f9a0823fbd63e3def8dcfe11"
+    },
+    "team2": {
+      "name": "SemperFi",
+      "logo": "https://img-cdn.hltv.org/teamlogo/AhNio82uoOBO6dVCMCgDx-.png?ixlib=java-2.1.0&w=50&s=6fccab37a1e276b984b9f63daa2df18e"
+    }
+  },
+  {
+    "hour": "22:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401228/rbls-vs-famalico-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "RBLS",
+      "logo": "https://img-cdn.hltv.org/teamlogo/vfupmnriFumqC8u48wFIdm.png?ixlib=java-2.1.0&w=50&s=f88ee3468bbd8661c4d9e40b2eddda29"
+    },
+    "team2": {
+      "name": "Famalic\u00e3o",
+      "logo": "https://img-cdn.hltv.org/teamlogo/nik7FOYWN7wLBcHyGlGqp5.png?ixlib=java-2.1.0&w=50&s=104dbf32c6f12fd06749ad34cbb2cd52"
+    }
+  },
+  {
+    "hour": "22:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401229/abt-vs-semperfi-roman-imperium-cup-x",
+    "meta": "bo1",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "ABT",
+      "logo": "https://img-cdn.hltv.org/teamlogo/WBgoSZFZAQ2AL4CktQC6_T.png?ixlib=java-2.1.0&w=50&s=82ad192d61f042eeffe9b9fb17fb015d"
+    },
+    "team2": {
+      "name": "SemperFi",
+      "logo": "https://img-cdn.hltv.org/teamlogo/AhNio82uoOBO6dVCMCgDx-.png?ixlib=java-2.1.0&w=50&s=6fccab37a1e276b984b9f63daa2df18e"
+    }
+  },
+  {
+    "hour": "12:00",
+    "date": "2026-12-17",
+    "link": "/matches/2401230/m80-vs-group-a-3rd-place-roman-imperium-cup-x",
+    "meta": "bo3",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "M80",
+      "logo": "https://img-cdn.hltv.org/teamlogo/YsaWwP_VrkbHzuhszuANEK.png?ixlib=java-2.1.0&w=50&s=47a8cff375da8242af9137a2a592b97d"
+    },
+    "team2": {
+      "name": null,
+      "logo": null
+    }
+  },
+  {
+    "hour": "12:00",
+    "date": "2026-12-17",
+    "link": "/matches/2401231/saw-vs-group-b-3rd-place-roman-imperium-cup-x",
+    "meta": "bo3",
+    "event": "Roman Imperium Cup X",
+    "team1": {
+      "name": "SAW",
+      "logo": "https://img-cdn.hltv.org/teamlogo/9vOlYp2U_z0vXPb9aLK-4r.png?ixlib=java-2.1.0&w=50&s=22abd048c4d198e504696f27e8ff68d1"
+    },
+    "team2": {
+      "name": null,
+      "logo": null
+    }
+  },
+  {
+    "hour": "04:00",
+    "date": "2026-12-25",
+    "link": "/matches/2401259/lynn-vision-vs-dqzs-macemedia-void-masters-2026",
+    "meta": "bo3",
+    "event": "MaceMedia VOID Masters 2026",
+    "team1": {
+      "name": "Lynn Vision",
+      "logo": "https://img-cdn.hltv.org/teamlogo/DPcHT21uWwK1hDD_3txlL9.png?ixlib=java-2.1.0&w=50&s=4b5d5a187f00caf9bbae2d0fcbca6ff6"
+    },
+    "team2": {
+      "name": "DQZS",
+      "logo": "/dynamic-svg/teamplaceholder?letter=D"
+    }
+  },
+  {
+    "hour": "06:00",
+    "date": "2026-12-25",
+    "link": "/matches/2401261/5star-vs-beast-macemedia-void-masters-2026",
+    "meta": "bo3",
+    "event": "MaceMedia VOID Masters 2026",
+    "team1": {
+      "name": "5star",
+      "logo": "https://img-cdn.hltv.org/teamlogo/DxfB_DH6Hhb1l1okhNQxxu.png?ixlib=java-2.1.0&w=50&s=4b5d0620de51193343d84d5247bc3fa5"
+    },
+    "team2": {
+      "name": "Beast",
+      "logo": "/dynamic-svg/teamplaceholder?letter=B"
+    }
+  },
+  {
+    "hour": "08:00",
+    "date": "2026-12-25",
+    "link": "/matches/2401260/kaleido-vs-morningstar-macemedia-void-masters-2026",
+    "meta": "bo3",
+    "event": "MaceMedia VOID Masters 2026",
+    "team1": {
+      "name": "Kaleido",
+      "logo": "https://img-cdn.hltv.org/teamlogo/7CqKzJ3jTU826IibHi_a5z.png?ixlib=java-2.1.0&w=50&s=e2ee54f65106fe1152c00c974c27505e"
+    },
+    "team2": {
+      "name": "Morningstar",
+      "logo": "https://img-cdn.hltv.org/teamlogo/fSc8yuspcMAlV0G-AYk6sH.png?ixlib=java-2.1.0&w=50&s=f074ee1af04d3c36a2b9af3a839a61fd"
+    }
+  },
+  {
+    "hour": "10:00",
+    "date": "2026-12-25",
+    "link": "/matches/2401262/the-huns-vs-wxm-macemedia-void-masters-2026",
+    "meta": "bo3",
+    "event": "MaceMedia VOID Masters 2026",
+    "team1": {
+      "name": "The Huns",
+      "logo": "https://img-cdn.hltv.org/teamlogo/VgVw2z9BmJJ2knbbyXeDfc.png?ixlib=java-2.1.0&w=50&s=c1577bd514234eb3d106357de5ea6aa4"
+    },
+    "team2": {
+      "name": "WXM",
+      "logo": "https://img-cdn.hltv.org/teamlogo/VI0OcS7JDuS-lWRk5n8568.png?ixlib=java-2.1.0&w=50&s=f2d0063f4248058a0df400b145e98ec5"
+    }
+  }
+]
