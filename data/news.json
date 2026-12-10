@@ -1,51 +1,79 @@
 [
   {
+    "title": "Short news: Week 47 ",
+    "img": "/img/static/flags/30x20/WORLD.gif",
+    "date": "2026-12-09",
+    "comments": "496 comments",
+    "link": "/news/46117/short-news-week-47"
+  },
+  {
+    "title": "dumau on missing playoffs: \"It was a very big deal personally; it's like the second step to be a Major champion. But I believe one day I will make it\" ",
+    "img": "/img/static/flags/30x20/BR.gif",
+    "date": "2026-12-09",
+    "comments": "45 comments",
+    "link": "/news/46194/dumau-on-missing-playoffs-it-was-a-very-big-deal-personally-its-like-the-second-step-to-be-a-major-champion-but-i-believe-one-day-i-will-make-it"
+  },
+  {
+    "title": "Inner Circle reinstate jR as head coach ",
+    "img": "/img/static/flags/30x20/UA.gif",
+    "date": "2026-12-09",
+    "comments": "27 comments",
+    "link": "/news/46218/inner-circle-reinstate-jr-as-head-coach"
+  },
+  {
+    "title": "zonic interview: Singapore Major results, double change, IGL NiKo, and 2027 goals ",
+    "img": "/img/static/flags/30x20/DK.gif",
+    "date": "2026-12-09",
+    "comments": "157 comments",
+    "link": "/news/46216/zonic-interview-singapore-major-results-double-change-igl-niko-and-2027-goals"
+  },
+  {
+    "title": "Official: Falcons bench karrigan and kyousuke ",
+    "img": "/img/static/flags/30x20/EU.gif",
+    "date": "2026-12-09",
+    "comments": "450 comments",
+    "link": "/news/46209/official-falcons-bench-karrigan-and-kyousuke"
+  },
+  {
+    "title": "Alliance bench roster* ",
+    "img": "/img/static/flags/30x20/SE.gif",
+    "date": "2026-12-09",
+    "comments": "156 comments",
+    "link": "/news/46211/alliance-bench-roster"
+  },
+  {
     "title": "Relog to run back-to-back 32-team $150k LANs in Belgrade ahead of Buenos Aires invites ",
     "img": "/img/static/flags/30x20/RS.gif",
     "date": "2026-12-09",
-    "comments": "27 comments",
+    "comments": "55 comments",
     "link": "/news/46215/relog-to-run-back-to-back-32-team-150k-lans-in-belgrade-ahead-of-buenos-aires-invites"
   },
   {
     "title": "HEROIC among teams to attend DraculaN S8 ",
     "img": "/img/static/flags/30x20/RO.gif",
     "date": "2026-12-09",
-    "comments": "16 comments",
+    "comments": "42 comments",
     "link": "/news/46214/heroic-among-teams-to-attend-draculan-s8"
-  },
-  {
-    "title": "Short news: Week 47 ",
-    "img": "/img/static/flags/30x20/WORLD.gif",
-    "date": "2026-12-09",
-    "comments": "420 comments",
-    "link": "/news/46117/short-news-week-47"
   },
   {
     "title": "ESL Pro League S25 moved to Stockholm ",
     "img": "/img/static/flags/30x20/SE.gif",
     "date": "2026-12-09",
-    "comments": "24 comments",
+    "comments": "53 comments",
     "link": "/news/46213/esl-pro-league-s25-moved-to-stockholm"
-  },
-  {
-    "title": "Media: Alliance to bench roster ",
-    "img": "/img/static/flags/30x20/SE.gif",
-    "date": "2026-12-09",
-    "comments": "61 comments",
-    "link": "/news/46211/media-alliance-to-bench-roster"
   },
   {
     "title": "FUT players are on 3/4 of lineups for Singapore Playoffs Fantasy ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-09",
-    "comments": "20 comments",
+    "comments": "31 comments",
     "link": "/news/46210/fut-players-are-on-3-4-of-lineups-for-singapore-playoffs-fantasy"
   },
   {
     "title": "Media: Legacy turn to luchov as insani alternative ",
     "img": "/img/static/flags/30x20/AR.gif",
     "date": "2026-12-08",
-    "comments": "160 comments",
+    "comments": "167 comments",
     "link": "/news/46208/media-legacy-turn-to-luchov-as-insani-alternative"
   },
   {
@@ -59,14 +87,14 @@
     "title": "mithR leaves JiJieHao ",
     "img": "/img/static/flags/30x20/DK.gif",
     "date": "2026-12-08",
-    "comments": "39 comments",
+    "comments": "40 comments",
     "link": "/news/46207/mithr-leaves-jijiehao"
   },
   {
     "title": "Valve releases December VRS ",
     "img": "/img/static/flags/30x20/WORLD.gif",
     "date": "2026-12-07",
-    "comments": "71 comments",
+    "comments": "72 comments",
     "link": "/news/46206/valve-releases-december-vrs"
   },
   {
@@ -80,7 +108,7 @@
     "title": "Xizt on Krimbo: \"He's been a leader for us since day one\" ",
     "img": "/img/static/flags/30x20/SE.gif",
     "date": "2026-12-07",
-    "comments": "52 comments",
+    "comments": "53 comments",
     "link": "/news/46193/xizt-on-krimbo-hes-been-a-leader-for-us-since-day-one"
   },
   {
@@ -115,7 +143,7 @@
     "title": "b1t: \"I'm glad that we managed to show good CS, we weren't over this long journey and we understood that our potential was much higher\" ",
     "img": "/img/static/flags/30x20/UA.gif",
     "date": "2026-12-06",
-    "comments": "138 comments",
+    "comments": "141 comments",
     "link": "/news/46197/b1t-im-glad-that-we-managed-to-show-good-cs-we-werent-over-this-long-journey-and-we-understood-that-our-potential-was-much-higher"
   },
   {
@@ -129,14 +157,14 @@
     "title": "Media: kyousuke to be benched by Falcons ",
     "img": "/img/static/flags/30x20/RU.gif",
     "date": "2026-12-06",
-    "comments": "635 comments",
+    "comments": "639 comments",
     "link": "/news/46199/media-kyousuke-to-be-benched-by-falcons"
   },
   {
     "title": "Media: Legacy and NAVI target insani ",
     "img": "/img/static/flags/30x20/BR.gif",
     "date": "2026-12-06",
-    "comments": "229 comments",
+    "comments": "232 comments",
     "link": "/news/46200/media-legacy-and-navi-target-insani"
   },
   {
@@ -192,7 +220,7 @@
     "title": "mezii: \"We want to win trophies; if we mess up before, it's going to be a big disappointment\" ",
     "img": "/img/static/flags/30x20/GB.gif",
     "date": "2026-12-05",
-    "comments": "10 comments",
+    "comments": "11 comments",
     "link": "/news/46183/mezii-we-want-to-win-trophies-if-we-mess-up-before-its-going-to-be-a-big-disappointment"
   },
   {
