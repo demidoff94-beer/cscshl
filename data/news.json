@@ -1,51 +1,72 @@
 [
   {
+    "title": "Rio de Janeiro to host IEM Brazil 2027 ",
+    "img": "/img/static/flags/30x20/BR.gif",
+    "date": "2026-12-11",
+    "comments": "29 comments",
+    "link": "/news/46230/rio-de-janeiro-to-host-iem-brazil-2027"
+  },
+  {
     "title": "Short news: Week 47 ",
     "img": "/img/static/flags/30x20/WORLD.gif",
-    "date": "2026-12-10",
-    "comments": "540 comments",
+    "date": "2026-12-11",
+    "comments": "615 comments",
     "link": "/news/46117/short-news-week-47"
+  },
+  {
+    "title": "1win stun Vitality to reach Singapore Major semi-finals ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-11",
+    "comments": "128 comments",
+    "link": "/news/46227/1win-stun-vitality-to-reach-singapore-major-semi-finals"
   },
   {
     "title": "Aleksib: \"I feel happy for makazze, I know it's slightly personal and I think the NAVI Junior guys feel it as well\" ",
     "img": "/img/static/flags/30x20/FI.gif",
     "date": "2026-12-10",
-    "comments": "31 comments",
+    "comments": "53 comments",
     "link": "/news/46226/aleksib-i-feel-happy-for-makazze-i-know-its-slightly-personal-and-i-think-the-navi-junior-guys-feel-it-as-well"
+  },
+  {
+    "title": "On the ground at PGL Major Singapore playoffs ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-10",
+    "comments": "25 comments",
+    "link": "/news/46219/on-the-ground-at-pgl-major-singapore-playoffs"
   },
   {
     "title": "NertZ: \"I think it's just easier for us because there is no pressure on us after a terrible season\" ",
     "img": "/img/static/flags/30x20/IL.gif",
     "date": "2026-12-10",
-    "comments": "15 comments",
+    "comments": "18 comments",
     "link": "/news/46223/nertz-i-think-its-just-easier-for-us-because-there-is-no-pressure-on-us-after-a-terrible-season"
   },
   {
     "title": "xKacpersky: \"I didn't shoot the best, maybe because of stage, maybe just an off day\" ",
     "img": "/img/static/flags/30x20/PL.gif",
     "date": "2026-12-10",
-    "comments": "27 comments",
+    "comments": "32 comments",
     "link": "/news/46224/xkacpersky-i-didnt-shoot-the-best-maybe-because-of-stage-maybe-just-an-off-day"
   },
   {
     "title": "Live updates from PGL Major Singapore quarter-finals ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-10",
-    "comments": "48 comments",
+    "comments": "117 comments",
     "link": "/news/46220/live-updates-from-pgl-major-singapore-quarter-finals"
   },
   {
     "title": "NAVI defeat FUT 2-0 to reach semis in Singapore ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-10",
-    "comments": "97 comments",
+    "comments": "84 comments",
     "link": "/news/46225/navi-defeat-fut-2-0-to-reach-semis-in-singapore"
   },
   {
     "title": "BLAST relocates Rio de Janeiro Open to Malta ",
     "img": "/img/static/flags/30x20/MT.gif",
     "date": "2026-12-10",
-    "comments": "57 comments",
+    "comments": "63 comments",
     "link": "/news/46222/blast-relocates-rio-de-janeiro-open-to-malta"
   },
   {
@@ -54,13 +75,6 @@
     "date": "2026-12-10",
     "comments": "51 comments",
     "link": "/news/46221/g2-beat-nip-to-reach-semi-finals-in-singapore"
-  },
-  {
-    "title": "On the ground at PGL Major Singapore playoffs ",
-    "img": "/img/static/flags/30x20/SG.gif",
-    "date": "2026-12-10",
-    "comments": "13 comments",
-    "link": "/news/46219/on-the-ground-at-pgl-major-singapore-playoffs"
   },
   {
     "title": "dumau on missing playoffs: \"It was a very big deal personally; it's like the second step to be a Major champion. But I believe one day I will make it\" ",
@@ -80,21 +94,21 @@
     "title": "zonic interview: Singapore Major results, double change, IGL NiKo, and 2027 goals ",
     "img": "/img/static/flags/30x20/DK.gif",
     "date": "2026-12-09",
-    "comments": "195 comments",
+    "comments": "197 comments",
     "link": "/news/46216/zonic-interview-singapore-major-results-double-change-igl-niko-and-2027-goals"
   },
   {
     "title": "Official: Falcons bench karrigan and kyousuke ",
     "img": "/img/static/flags/30x20/EU.gif",
     "date": "2026-12-09",
-    "comments": "520 comments",
+    "comments": "527 comments",
     "link": "/news/46209/official-falcons-bench-karrigan-and-kyousuke"
   },
   {
     "title": "Alliance bench roster* ",
     "img": "/img/static/flags/30x20/SE.gif",
     "date": "2026-12-09",
-    "comments": "160 comments",
+    "comments": "163 comments",
     "link": "/news/46211/alliance-bench-roster"
   },
   {
@@ -143,7 +157,7 @@
     "title": "mithR leaves JiJieHao ",
     "img": "/img/static/flags/30x20/DK.gif",
     "date": "2026-12-08",
-    "comments": "42 comments",
+    "comments": "44 comments",
     "link": "/news/46207/mithr-leaves-jijiehao"
   },
   {
@@ -213,14 +227,14 @@
     "title": "Media: kyousuke to be benched by Falcons ",
     "img": "/img/static/flags/30x20/RU.gif",
     "date": "2026-12-06",
-    "comments": "640 comments",
+    "comments": "639 comments",
     "link": "/news/46199/media-kyousuke-to-be-benched-by-falcons"
   },
   {
     "title": "Media: Legacy and NAVI target insani ",
     "img": "/img/static/flags/30x20/BR.gif",
     "date": "2026-12-06",
-    "comments": "236 comments",
+    "comments": "238 comments",
     "link": "/news/46200/media-legacy-and-navi-target-insani"
   },
   {

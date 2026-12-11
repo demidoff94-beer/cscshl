@@ -1,81 +1,6 @@
 [
   {
-    "hour": "03:00",
-    "date": "2026-12-11",
-    "link": "/matches/2401013/lag-vs-voca-esl-challenger-league-season-52-north-america-cup-4",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 North America Cup 4",
-    "team1": {
-      "name": "LAG",
-      "logo": "https://img-cdn.hltv.org/teamlogo/W30xfG1IVIUuOJnlsxtHMG.png?ixlib=java-2.1.0&w=50&s=7b86122252f70538d55be737b7e80c50"
-    },
-    "team2": {
-      "name": "Voca",
-      "logo": "https://img-cdn.hltv.org/teamlogo/1Z_CvAJE9Qb5h9WyIi1PoP.png?ixlib=java-2.1.0&w=50&s=fb5cc17a7e784c586e6adb2372583c34"
-    }
-  },
-  {
-    "hour": "10:00",
-    "date": "2026-12-11",
-    "link": "/matches/2400791/vitality-vs-1win-pgl-major-singapore-2026",
-    "meta": "bo3",
-    "event": "PGL Major Singapore 2026",
-    "team1": {
-      "name": "Vitality",
-      "logo": "https://img-cdn.hltv.org/teamlogo/ogcHrcCdzRvxbYvAz04KAN.png?ixlib=java-2.1.0&w=50&s=e1f6019aa9f274ffe45a5e99c88dbc02"
-    },
-    "team2": {
-      "name": "1win",
-      "logo": "https://img-cdn.hltv.org/teamlogo/zbmzI2IMFNwHUvTO4EHaTZ.png?ixlib=java-2.1.0&w=50&s=fd29838f5b22b76075de4c80c2e04c0b"
-    }
-  },
-  {
-    "hour": "10:00",
-    "date": "2026-12-11",
-    "link": "/matches/2400859/nuclear-tigeres-vs-butterfly-cct-2026-europe-series-16",
-    "meta": "bo3",
-    "event": "CCT 2026 Europe Series 16",
-    "team1": {
-      "name": "Nuclear TigeRES",
-      "logo": "https://img-cdn.hltv.org/teamlogo/GcO3SLh1j8cgiNGoEXNUVS.png?ixlib=java-2.1.0&w=50&s=856dc9f0ffdbeedbe76d9874fbcdb546"
-    },
-    "team2": {
-      "name": "Butterfly",
-      "logo": "https://img-cdn.hltv.org/teamlogo/hgDb3HGkIozP3l72DbEtpp.png?ixlib=java-2.1.0&w=50&s=fa2f5a7d8bad88a0e91b6b27c9d22a06"
-    }
-  },
-  {
-    "hour": "13:00",
-    "date": "2026-12-11",
-    "link": "/matches/2400792/furia-vs-spirit-pgl-major-singapore-2026",
-    "meta": "bo3",
-    "event": "PGL Major Singapore 2026",
-    "team1": {
-      "name": "FURIA",
-      "logo": "https://img-cdn.hltv.org/teamlogo/mvNQc4csFGtxXk5guAh8m1.svg?ixlib=java-2.1.0&s=11e5056829ad5d6c06c5961bbe76d20c"
-    },
-    "team2": {
-      "name": "Spirit",
-      "logo": "https://img-cdn.hltv.org/teamlogo/syrtYYKR7sBRw3ZHy1YFX7.png?ixlib=java-2.1.0&w=50&s=40e66714687bec05ea422255b1c0099e"
-    }
-  },
-  {
-    "hour": "13:00",
-    "date": "2026-12-11",
-    "link": "/matches/2400860/unity-vs-phantom-cct-2026-europe-series-16",
-    "meta": "bo3",
-    "event": "CCT 2026 Europe Series 16",
-    "team1": {
-      "name": "UNiTY",
-      "logo": "https://img-cdn.hltv.org/teamlogo/coucDlsynd0Ujutb5o2SC-.png?ixlib=java-2.1.0&w=50&s=a5d9a7be6bddda8b8c01ab037786a465"
-    },
-    "team2": {
-      "name": "Phantom",
-      "logo": "https://img-cdn.hltv.org/teamlogo/DzhUnKXRRy9yV2MILp29YH.png?ixlib=java-2.1.0&w=50&s=a856dc9cf0a2e9cb79c3166059885bed"
-    }
-  },
-  {
-    "hour": "16:00",
+    "hour": "16:30",
     "date": "2026-12-11",
     "link": "/matches/2400861/infinite-vs-hype-tech-cct-2026-europe-series-16",
     "meta": "bo3",
@@ -210,6 +135,21 @@
     }
   },
   {
+    "hour": "13:00",
+    "date": "2026-12-12",
+    "link": "/matches/2400794/1win-vs-furia-spirit-winner-pgl-major-singapore-2026",
+    "meta": "bo3",
+    "event": "PGL Major Singapore 2026",
+    "team1": {
+      "name": "1win",
+      "logo": "https://img-cdn.hltv.org/teamlogo/zbmzI2IMFNwHUvTO4EHaTZ.png?ixlib=java-2.1.0&w=50&s=fd29838f5b22b76075de4c80c2e04c0b"
+    },
+    "team2": {
+      "name": null,
+      "logo": null
+    }
+  },
+  {
     "hour": "15:00",
     "date": "2026-12-12",
     "link": "/matches/2400728/legendary100-vs-ryvex-ukic-masters-winter-2026-finals",
@@ -222,6 +162,21 @@
     "team2": {
       "name": "Ryvex",
       "logo": "https://img-cdn.hltv.org/teamlogo/8fb_49_81-pameJfTmnkQJ.png?ixlib=java-2.1.0&w=50&s=c7dbf7d07da3ed8227257247684a4f9a"
+    }
+  },
+  {
+    "hour": "02:00",
+    "date": "2026-12-14",
+    "link": "/matches/2401275/regain-vs-marsborne-crossfire-season-7",
+    "meta": "bo5",
+    "event": "CROSSFIRE Season 7",
+    "team1": {
+      "name": "regain",
+      "logo": "https://img-cdn.hltv.org/teamlogo/-bjzyIYz1cnZSmS-8FE2fJ.png?ixlib=java-2.1.0&w=50&s=88b7b4f31c4a03bbc2310bb4c6624f03"
+    },
+    "team2": {
+      "name": "Marsborne",
+      "logo": "https://img-cdn.hltv.org/teamlogo/s1nvkP0GnHTlIHagb0vOOB.png?ixlib=java-2.1.0&w=50&s=c1ef7f949e3b96760192f1eae0b0d31a"
     }
   },
   {
@@ -240,7 +195,37 @@
     }
   },
   {
-    "hour": "12:30",
+    "hour": "17:00",
+    "date": "2026-12-14",
+    "link": "/matches/2401244/infurity-vs-r-ar3na-epicbet-open-season-2",
+    "meta": "bo3",
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": {
+      "name": "INFURITY",
+      "logo": "https://img-cdn.hltv.org/teamlogo/O7_8BAktLrHF0mbFRXzpHB.png?invert=true&ixlib=java-2.1.0&sat=-100&w=50&s=61f0d77bfb334f6e64a37ddeab895d0b"
+    },
+    "team2": {
+      "name": "\u00de\u00f3r",
+      "logo": "https://img-cdn.hltv.org/teamlogo/wMrWtZkVLjn-_ytwB6ldI5.png?ixlib=java-2.1.0&w=50&s=7c4f60122bdf79c51d6d7b49c0541d9d"
+    }
+  },
+  {
+    "hour": "17:00",
+    "date": "2026-12-14",
+    "link": "/matches/2401245/komanda-vs-leo-se-ar3na-epicbet-open-season-2",
+    "meta": "bo3",
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": {
+      "name": "KOMANDA",
+      "logo": "/dynamic-svg/teamplaceholder?letter=K"
+    },
+    "team2": {
+      "name": "LEO SE",
+      "logo": "https://img-cdn.hltv.org/teamlogo/0hSoExD7zx6rzpbLFFx9tj.png?ixlib=java-2.1.0&w=50&s=d47f4000fdab26fe3d7e14b444252048"
+    }
+  },
+  {
+    "hour": "11:00",
     "date": "2026-12-15",
     "link": "/matches/2401161/bbl-vs-aimclub-academy-digital-crusade-draculan-season-8",
     "meta": "bo1",
@@ -255,7 +240,7 @@
     }
   },
   {
-    "hour": "14:15",
+    "hour": "12:45",
     "date": "2026-12-15",
     "link": "/matches/2401162/luminosity-vs-monte-digital-crusade-draculan-season-8",
     "meta": "bo1",
@@ -270,7 +255,7 @@
     }
   },
   {
-    "hour": "16:00",
+    "hour": "14:30",
     "date": "2026-12-15",
     "link": "/matches/2401163/aimclub-academy-vs-wbt-digital-crusade-draculan-season-8",
     "meta": "bo1",
@@ -285,7 +270,7 @@
     }
   },
   {
-    "hour": "17:45",
+    "hour": "16:15",
     "date": "2026-12-15",
     "link": "/matches/2401164/monte-vs-infinite-digital-crusade-draculan-season-8",
     "meta": "bo1",
@@ -300,7 +285,7 @@
     }
   },
   {
-    "hour": "19:30",
+    "hour": "18:00",
     "date": "2026-12-15",
     "link": "/matches/2401165/bbl-vs-wbt-digital-crusade-draculan-season-8",
     "meta": "bo1",
@@ -315,7 +300,7 @@
     }
   },
   {
-    "hour": "21:15",
+    "hour": "19:45",
     "date": "2026-12-15",
     "link": "/matches/2401166/luminosity-vs-infinite-digital-crusade-draculan-season-8",
     "meta": "bo1",
@@ -465,6 +450,51 @@
     }
   },
   {
+    "hour": "13:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401167/inner-circle-vs-illyrians-digital-crusade-draculan-season-8",
+    "meta": "bo3",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": {
+      "name": "Inner Circle",
+      "logo": "https://img-cdn.hltv.org/teamlogo/nzJhoae6HI3i1UORM-DBFD.png?ixlib=java-2.1.0&w=50&s=35faf966127b13f4cc4b7250a5aed454"
+    },
+    "team2": {
+      "name": "Illyrians",
+      "logo": "https://img-cdn.hltv.org/teamlogo/cCPQDYWgTSfZKfjVvVLMoy.png?ixlib=java-2.1.0&w=50&s=7013d02394a2fc3236a41f19869f5b36"
+    }
+  },
+  {
+    "hour": "13:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401168/heroic-vs-pure-digital-crusade-draculan-season-8",
+    "meta": "bo3",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": {
+      "name": "HEROIC",
+      "logo": "https://img-cdn.hltv.org/teamlogo/4S22uk_gnZTiQiI-hhH4yp.png?ixlib=java-2.1.0&w=50&s=3619ddf1d490573ab3dc261b8c2f3f6f"
+    },
+    "team2": {
+      "name": "PURE",
+      "logo": "https://img-cdn.hltv.org/teamlogo/Djq1hZ4t4zziK0Wij3PvHM.png?ixlib=java-2.1.0&w=50&s=e581a94987f5319a5c971bc036581c7d"
+    }
+  },
+  {
+    "hour": "13:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401169/hotu-vs-9ine-digital-crusade-draculan-season-8",
+    "meta": "bo3",
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": {
+      "name": "HOTU",
+      "logo": "https://img-cdn.hltv.org/teamlogo/UH5TD1Lyutr_JwKu2ldl-A.png?ixlib=java-2.1.0&w=50&s=6ff0544743996e6f3b166643371d2839"
+    },
+    "team2": {
+      "name": "9INE",
+      "logo": "https://img-cdn.hltv.org/teamlogo/BGC4LXlC8s4W0xWyelk2BI.png?ixlib=java-2.1.0&w=50&s=9b131e9589738e2c66ad28f1c1ed1d4b"
+    }
+  },
+  {
     "hour": "13:45",
     "date": "2026-12-16",
     "link": "/matches/2401214/revenix-vs-wbt-academy-roman-imperium-cup-x",
@@ -555,48 +585,48 @@
     }
   },
   {
-    "hour": "16:00",
+    "hour": "16:30",
     "date": "2026-12-16",
-    "link": "/matches/2401167/inner-circle-vs-illyrians-digital-crusade-draculan-season-8",
+    "link": "/matches/2401171/envy-vs-balkan-outlaws-digital-crusade-draculan-season-8",
     "meta": "bo3",
     "event": "Digital Crusade DraculaN Season 8",
     "team1": {
-      "name": "Inner Circle",
-      "logo": "https://img-cdn.hltv.org/teamlogo/nzJhoae6HI3i1UORM-DBFD.png?ixlib=java-2.1.0&w=50&s=35faf966127b13f4cc4b7250a5aed454"
+      "name": "Envy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/caSZsIlWR3MQuSWMCJDj8V.svg?ixlib=java-2.1.0&s=52dab8f2955522087be3c5d43013bea8"
     },
     "team2": {
-      "name": "Illyrians",
-      "logo": "https://img-cdn.hltv.org/teamlogo/cCPQDYWgTSfZKfjVvVLMoy.png?ixlib=java-2.1.0&w=50&s=7013d02394a2fc3236a41f19869f5b36"
+      "name": "Balkan Outlaws",
+      "logo": "/dynamic-svg/teamplaceholder?letter=B"
     }
   },
   {
-    "hour": "16:00",
+    "hour": "16:30",
     "date": "2026-12-16",
-    "link": "/matches/2401168/heroic-vs-pure-digital-crusade-draculan-season-8",
+    "link": "/matches/2401172/eternal-fire-vs-state-digital-crusade-draculan-season-8",
     "meta": "bo3",
     "event": "Digital Crusade DraculaN Season 8",
     "team1": {
-      "name": "HEROIC",
-      "logo": "https://img-cdn.hltv.org/teamlogo/4S22uk_gnZTiQiI-hhH4yp.png?ixlib=java-2.1.0&w=50&s=3619ddf1d490573ab3dc261b8c2f3f6f"
+      "name": "Eternal Fire",
+      "logo": "https://img-cdn.hltv.org/teamlogo/Tafdq71X3B_-73b73bAixr.png?ixlib=java-2.1.0&w=50&s=f1505e0f7e03bed0d0d2b4c809768198"
     },
     "team2": {
-      "name": "PURE",
-      "logo": "https://img-cdn.hltv.org/teamlogo/Djq1hZ4t4zziK0Wij3PvHM.png?ixlib=java-2.1.0&w=50&s=e581a94987f5319a5c971bc036581c7d"
+      "name": "STATE",
+      "logo": "https://img-cdn.hltv.org/teamlogo/LS8KGRWQbtUTfn8nMk5UUT.png?ixlib=java-2.1.0&w=50&s=73c4422b095d7baa4873b2f6d7ef284b"
     }
   },
   {
-    "hour": "16:00",
+    "hour": "16:30",
     "date": "2026-12-16",
-    "link": "/matches/2401169/hotu-vs-9ine-digital-crusade-draculan-season-8",
+    "link": "/matches/2401173/b8-vs-hype-tech-digital-crusade-draculan-season-8",
     "meta": "bo3",
     "event": "Digital Crusade DraculaN Season 8",
     "team1": {
-      "name": "HOTU",
-      "logo": "https://img-cdn.hltv.org/teamlogo/UH5TD1Lyutr_JwKu2ldl-A.png?ixlib=java-2.1.0&w=50&s=6ff0544743996e6f3b166643371d2839"
+      "name": "B8",
+      "logo": "https://img-cdn.hltv.org/teamlogo/O6nRWTCjUzBAR4pcOcrpSG.png?ixlib=java-2.1.0&w=50&s=305dde82e764725dab7e626800328137"
     },
     "team2": {
-      "name": "9INE",
-      "logo": "https://img-cdn.hltv.org/teamlogo/BGC4LXlC8s4W0xWyelk2BI.png?ixlib=java-2.1.0&w=50&s=9b131e9589738e2c66ad28f1c1ed1d4b"
+      "name": "Hype Tech",
+      "logo": "https://img-cdn.hltv.org/teamlogo/FLOvypvN744rUqAR5_2_Q3.png?ixlib=java-2.1.0&w=50&s=6ee3bd1865733927c4ce9ed08728d385"
     }
   },
   {
@@ -630,6 +660,36 @@
     }
   },
   {
+    "hour": "17:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401246/kuusamo-vs-dusty-ar3na-epicbet-open-season-2",
+    "meta": "bo3",
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": {
+      "name": "KUUSAMO",
+      "logo": "https://img-cdn.hltv.org/teamlogo/X0Pk9NTPK0ashhsvRFIfMN.png?ixlib=java-2.1.0&w=50&s=3e794e51d67cc7c19373350f6e5d7154"
+    },
+    "team2": {
+      "name": "DUSTY",
+      "logo": "https://img-cdn.hltv.org/teamlogo/XPpsW6FWlPNWrSdNilXUMD.svg?ixlib=java-2.1.0&s=63837b64774ab5ff89a09a3c0ec55ac8"
+    }
+  },
+  {
+    "hour": "17:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401247/masonic-vs-vsters-ar3na-epicbet-open-season-2",
+    "meta": "bo3",
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": {
+      "name": "MASONIC",
+      "logo": "https://img-cdn.hltv.org/teamlogo/LXy16DLCLqmbZWSr4RxeQu.svg?ixlib=java-2.1.0&s=dcd79250b3b5e2e757a89b7c27c6770d"
+    },
+    "team2": {
+      "name": "V\u00e4ster\u00e5s",
+      "logo": "https://img-cdn.hltv.org/teamlogo/PV3FQOTqEuTGJLoJGOmg-s.png?ixlib=java-2.1.0&w=50&s=6a3b4b9e80163545b9bccc220b35d291"
+    }
+  },
+  {
     "hour": "18:15",
     "date": "2026-12-16",
     "link": "/matches/2401222/rbls-vs-semperfi-roman-imperium-cup-x",
@@ -657,51 +717,6 @@
     "team2": {
       "name": "BIG Academy",
       "logo": "https://img-cdn.hltv.org/teamlogo/jn7TgPjiSMAbYk0jeHNMqq.png?ixlib=java-2.1.0&w=50&s=c2bb5f09f9a0823fbd63e3def8dcfe11"
-    }
-  },
-  {
-    "hour": "19:30",
-    "date": "2026-12-16",
-    "link": "/matches/2401171/envy-vs-balkan-outlaws-digital-crusade-draculan-season-8",
-    "meta": "bo3",
-    "event": "Digital Crusade DraculaN Season 8",
-    "team1": {
-      "name": "Envy",
-      "logo": "https://img-cdn.hltv.org/teamlogo/caSZsIlWR3MQuSWMCJDj8V.svg?ixlib=java-2.1.0&s=52dab8f2955522087be3c5d43013bea8"
-    },
-    "team2": {
-      "name": "Balkan Outlaws",
-      "logo": "/dynamic-svg/teamplaceholder?letter=B"
-    }
-  },
-  {
-    "hour": "19:30",
-    "date": "2026-12-16",
-    "link": "/matches/2401172/eternal-fire-vs-state-digital-crusade-draculan-season-8",
-    "meta": "bo3",
-    "event": "Digital Crusade DraculaN Season 8",
-    "team1": {
-      "name": "Eternal Fire",
-      "logo": "https://img-cdn.hltv.org/teamlogo/Tafdq71X3B_-73b73bAixr.png?ixlib=java-2.1.0&w=50&s=f1505e0f7e03bed0d0d2b4c809768198"
-    },
-    "team2": {
-      "name": "STATE",
-      "logo": "https://img-cdn.hltv.org/teamlogo/LS8KGRWQbtUTfn8nMk5UUT.png?ixlib=java-2.1.0&w=50&s=73c4422b095d7baa4873b2f6d7ef284b"
-    }
-  },
-  {
-    "hour": "19:30",
-    "date": "2026-12-16",
-    "link": "/matches/2401173/b8-vs-hype-tech-digital-crusade-draculan-season-8",
-    "meta": "bo3",
-    "event": "Digital Crusade DraculaN Season 8",
-    "team1": {
-      "name": "B8",
-      "logo": "https://img-cdn.hltv.org/teamlogo/O6nRWTCjUzBAR4pcOcrpSG.png?ixlib=java-2.1.0&w=50&s=305dde82e764725dab7e626800328137"
-    },
-    "team2": {
-      "name": "Hype Tech",
-      "logo": "https://img-cdn.hltv.org/teamlogo/FLOvypvN744rUqAR5_2_Q3.png?ixlib=java-2.1.0&w=50&s=6ee3bd1865733927c4ce9ed08728d385"
     }
   },
   {
