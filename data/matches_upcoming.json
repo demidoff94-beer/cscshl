@@ -1,125 +1,5 @@
 [
   {
-    "hour": "16:30",
-    "date": "2026-12-11",
-    "link": "/matches/2400861/infinite-vs-hype-tech-cct-2026-europe-series-16",
-    "meta": "bo3",
-    "event": "CCT 2026 Europe Series 16",
-    "team1": {
-      "name": "INFINITE",
-      "logo": "https://img-cdn.hltv.org/teamlogo/Bq4oCmwPwqkpV5XvHqmVhI.png?ixlib=java-2.1.0&w=50&s=16e18db9b1e19dc66aeed84ec4c6367e"
-    },
-    "team2": {
-      "name": "Hype Tech",
-      "logo": "https://img-cdn.hltv.org/teamlogo/FLOvypvN744rUqAR5_2_Q3.png?ixlib=java-2.1.0&w=50&s=6ee3bd1865733927c4ce9ed08728d385"
-    }
-  },
-  {
-    "hour": "19:00",
-    "date": "2026-12-11",
-    "link": "/matches/2400862/metizport-vs-donstu-cct-2026-europe-series-16",
-    "meta": "bo3",
-    "event": "CCT 2026 Europe Series 16",
-    "team1": {
-      "name": "Metizport",
-      "logo": "https://img-cdn.hltv.org/teamlogo/L6vT42LZaQh88EXiZ5FpHK.png?ixlib=java-2.1.0&w=50&s=85eeac10933db8bdbf17dfcc28972af2"
-    },
-    "team2": {
-      "name": "DONSTU",
-      "logo": "https://img-cdn.hltv.org/teamlogo/9ueb9xIjZJND19aXJ-02H-.png?ixlib=java-2.1.0&w=50&s=aafb584d0a8eee097f9129fe1b7602db"
-    }
-  },
-  {
-    "hour": "03:00",
-    "date": "2026-12-12",
-    "link": "/matches/2401073/almost-nuts-vs-hairy-scary-bandits-esea-advanced-season-59-north-america",
-    "meta": "bo3",
-    "event": "ESEA Advanced Season 59 North America",
-    "team1": {
-      "name": "Almost Nuts",
-      "logo": "/dynamic-svg/teamplaceholder?letter=A"
-    },
-    "team2": {
-      "name": "Hairy Scary Bandits",
-      "logo": "/dynamic-svg/teamplaceholder?letter=H"
-    }
-  },
-  {
-    "hour": "03:00",
-    "date": "2026-12-12",
-    "link": "/matches/2401074/lag-vs-villainous-esea-advanced-season-59-north-america",
-    "meta": "bo3",
-    "event": "ESEA Advanced Season 59 North America",
-    "team1": {
-      "name": "LAG",
-      "logo": "https://img-cdn.hltv.org/teamlogo/W30xfG1IVIUuOJnlsxtHMG.png?ixlib=java-2.1.0&w=50&s=7b86122252f70538d55be737b7e80c50"
-    },
-    "team2": {
-      "name": "Villainous",
-      "logo": "https://img-cdn.hltv.org/teamlogo/fuFdDXw1AVpezZ_udti5xf.png?ixlib=java-2.1.0&w=50&s=bae5b013f982e4d4b3596a15caf03afc"
-    }
-  },
-  {
-    "hour": "03:00",
-    "date": "2026-12-12",
-    "link": "/matches/2401075/overtake-sector-vs-nutorious-esea-advanced-season-59-north-america",
-    "meta": "bo3",
-    "event": "ESEA Advanced Season 59 North America",
-    "team1": {
-      "name": "Overtake Sector",
-      "logo": "https://img-cdn.hltv.org/teamlogo/VdRzYYxYU4tQuLTPJXud9C.png?ixlib=java-2.1.0&w=50&s=504457aaa043dea7ccd7ae30f0f270b4"
-    },
-    "team2": {
-      "name": "NuTorious",
-      "logo": "https://img-cdn.hltv.org/teamlogo/iR0NNyulDkSuYiGj26Q3ma.png?ixlib=java-2.1.0&w=50&s=0ceba122423414b28d4b3ee72d6eb4d5"
-    }
-  },
-  {
-    "hour": "03:00",
-    "date": "2026-12-12",
-    "link": "/matches/2401076/olympus-vs-new-legends-esea-advanced-season-59-north-america",
-    "meta": "bo3",
-    "event": "ESEA Advanced Season 59 North America",
-    "team1": {
-      "name": "Olympus",
-      "logo": "https://img-cdn.hltv.org/teamlogo/TZ-At5GBk5ckm6wmkjsAgQ.png?ixlib=java-2.1.0&w=50&s=800cc5c06a7e445f6ad46702b7cabd52"
-    },
-    "team2": {
-      "name": "New Legends",
-      "logo": "/dynamic-svg/teamplaceholder?letter=N"
-    }
-  },
-  {
-    "hour": "10:00",
-    "date": "2026-12-12",
-    "link": "/matches/2400793/g2-vs-natus-vincere-pgl-major-singapore-2026",
-    "meta": "bo3",
-    "event": "PGL Major Singapore 2026",
-    "team1": {
-      "name": "G2",
-      "logo": "https://img-cdn.hltv.org/teamlogo/zFLwAELOD15BjJSDMMNBWQ.png?ixlib=java-2.1.0&w=50&s=affb583e6716d8ee904826992255cc4b"
-    },
-    "team2": {
-      "name": "Natus Vincere",
-      "logo": "https://img-cdn.hltv.org/teamlogo/9iMirAi7ArBLNU8p3kqUTZ.svg?ixlib=java-2.1.0&s=4dd8635be16122656093ae9884675d0c"
-    }
-  },
-  {
-    "hour": "10:00",
-    "date": "2026-12-12",
-    "link": "/matches/2401094/spirit-academy-green-vs-navi-junior-european-pro-league-series-11",
-    "meta": "bo3",
-    "event": "European Pro League Series 11",
-    "team1": {
-      "name": "Spirit Academy Green",
-      "logo": "/dynamic-svg/teamplaceholder?letter=S"
-    },
-    "team2": {
-      "name": "NAVI Junior",
-      "logo": "https://img-cdn.hltv.org/teamlogo/v6HtbTihf7xoHF1YlAkJ87.svg?ixlib=java-2.1.0&s=42241b88f4ecffaba7cf57c937236809"
-    }
-  },
-  {
     "hour": "12:30",
     "date": "2026-12-12",
     "link": "/matches/2401093/g2-ares-vs-prestige-european-pro-league-series-11",
@@ -137,7 +17,7 @@
   {
     "hour": "13:00",
     "date": "2026-12-12",
-    "link": "/matches/2400794/1win-vs-furia-spirit-winner-pgl-major-singapore-2026",
+    "link": "/matches/2400794/1win-vs-furia-pgl-major-singapore-2026",
     "meta": "bo3",
     "event": "PGL Major Singapore 2026",
     "team1": {
@@ -145,8 +25,23 @@
       "logo": "https://img-cdn.hltv.org/teamlogo/zbmzI2IMFNwHUvTO4EHaTZ.png?ixlib=java-2.1.0&w=50&s=fd29838f5b22b76075de4c80c2e04c0b"
     },
     "team2": {
-      "name": null,
-      "logo": null
+      "name": "FURIA",
+      "logo": "https://img-cdn.hltv.org/teamlogo/mvNQc4csFGtxXk5guAh8m1.svg?ixlib=java-2.1.0&s=11e5056829ad5d6c06c5961bbe76d20c"
+    }
+  },
+  {
+    "hour": "13:00",
+    "date": "2026-12-12",
+    "link": "/matches/2400864/envy-vs-unity-cct-2026-europe-series-16",
+    "meta": "bo3",
+    "event": "CCT 2026 Europe Series 16",
+    "team1": {
+      "name": "Envy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/caSZsIlWR3MQuSWMCJDj8V.svg?ixlib=java-2.1.0&s=52dab8f2955522087be3c5d43013bea8"
+    },
+    "team2": {
+      "name": "UNiTY",
+      "logo": "https://img-cdn.hltv.org/teamlogo/coucDlsynd0Ujutb5o2SC-.png?ixlib=java-2.1.0&w=50&s=a5d9a7be6bddda8b8c01ab037786a465"
     }
   },
   {
@@ -162,6 +57,66 @@
     "team2": {
       "name": "Ryvex",
       "logo": "https://img-cdn.hltv.org/teamlogo/8fb_49_81-pameJfTmnkQJ.png?ixlib=java-2.1.0&w=50&s=c7dbf7d07da3ed8227257247684a4f9a"
+    }
+  },
+  {
+    "hour": "16:00",
+    "date": "2026-12-12",
+    "link": "/matches/2400865/betclic-vs-ex-rustec-cct-2026-europe-series-16",
+    "meta": "bo3",
+    "event": "CCT 2026 Europe Series 16",
+    "team1": {
+      "name": "Betclic",
+      "logo": "https://img-cdn.hltv.org/teamlogo/iX5wi-ZLkdHTARnXcMEvZF.png?ixlib=java-2.1.0&w=50&s=d543c7f38ede96ef911a66c407b6b6cd"
+    },
+    "team2": {
+      "name": "ex-RUSTEC",
+      "logo": "/dynamic-svg/teamplaceholder?letter=e"
+    }
+  },
+  {
+    "hour": "19:00",
+    "date": "2026-12-12",
+    "link": "/matches/2400866/infinite-vs-metizport-cct-2026-europe-series-16",
+    "meta": "bo3",
+    "event": "CCT 2026 Europe Series 16",
+    "team1": {
+      "name": "INFINITE",
+      "logo": "https://img-cdn.hltv.org/teamlogo/Bq4oCmwPwqkpV5XvHqmVhI.png?ixlib=java-2.1.0&w=50&s=16e18db9b1e19dc66aeed84ec4c6367e"
+    },
+    "team2": {
+      "name": "Metizport",
+      "logo": "https://img-cdn.hltv.org/teamlogo/L6vT42LZaQh88EXiZ5FpHK.png?ixlib=java-2.1.0&w=50&s=85eeac10933db8bdbf17dfcc28972af2"
+    }
+  },
+  {
+    "hour": "20:00",
+    "date": "2026-12-13",
+    "link": "/matches/2401278/zotix-vs-oldboys-pl-esea-advanced-season-59-europe",
+    "meta": "bo3",
+    "event": "ESEA Advanced Season 59 Europe",
+    "team1": {
+      "name": "ZOTIX",
+      "logo": "https://img-cdn.hltv.org/teamlogo/5_ylw7ZOs7c_SAyEg3Qp7V.png?invert=true&ixlib=java-2.1.0&sat=-100&w=50&s=988456843405a7cc93a101b86194d993"
+    },
+    "team2": {
+      "name": "OLDBOYS PL",
+      "logo": "https://img-cdn.hltv.org/teamlogo/3eljdVm8xt4Yq61vY0P4A9.png?ixlib=java-2.1.0&w=50&s=7c1fdee04477aa0c4796dddce740ebcf"
+    }
+  },
+  {
+    "hour": "20:00",
+    "date": "2026-12-13",
+    "link": "/matches/2401279/ttg-vs-jumbo-esea-advanced-season-59-europe",
+    "meta": "bo3",
+    "event": "ESEA Advanced Season 59 Europe",
+    "team1": {
+      "name": "TTG",
+      "logo": "https://img-cdn.hltv.org/teamlogo/OgRs6E7W9C-zUA5O6f0mA6.png?ixlib=java-2.1.0&w=50&s=df53ea51e5bca0fd15e885c198129483"
+    },
+    "team2": {
+      "name": "JUMBO",
+      "logo": "https://img-cdn.hltv.org/teamlogo/568bCFHKBUnfzxRbFKoaMV.png?ixlib=java-2.1.0&w=50&s=fd73f269707aced36070bcecb5f34520"
     }
   },
   {

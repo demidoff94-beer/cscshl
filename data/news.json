@@ -1,37 +1,79 @@
 [
   {
+    "title": "Live updates from PGL Major Singapore semi-finals ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-12",
+    "comments": "6 comments",
+    "link": "/news/46234/live-updates-from-pgl-major-singapore-semi-finals"
+  },
+  {
+    "title": "YEKINDAR: \"I feel like today everybody was nervous on the server\" ",
+    "img": "/img/static/flags/30x20/LV.gif",
+    "date": "2026-12-11",
+    "comments": "33 comments",
+    "link": "/news/46233/yekindar-i-feel-like-today-everybody-was-nervous-on-the-server"
+  },
+  {
+    "title": "magixx: \"It's a difficult period of time; we are just not playing well enough\" ",
+    "img": "/img/static/flags/30x20/RU.gif",
+    "date": "2026-12-11",
+    "comments": "54 comments",
+    "link": "/news/46232/magixx-its-a-difficult-period-of-time-we-are-just-not-playing-well-enough"
+  },
+  {
+    "title": "groove: \"I don't know of a single team objectively comparable to Vitality, so beating them is really a special kind of reward\" ",
+    "img": "/img/static/flags/30x20/RU.gif",
+    "date": "2026-12-11",
+    "comments": "49 comments",
+    "link": "/news/46228/groove-i-dont-know-of-a-single-team-objectively-comparable-to-vitality-so-beating-them-is-really-a-special-kind-of-reward"
+  },
+  {
+    "title": "mezii: \"The way we lost the last couple tournaments is not on the IGL or just one guy\" ",
+    "img": "/img/static/flags/30x20/GB.gif",
+    "date": "2026-12-11",
+    "comments": "76 comments",
+    "link": "/news/46229/mezii-the-way-we-lost-the-last-couple-tournaments-is-not-on-the-igl-or-just-one-guy"
+  },
+  {
+    "title": "FURIA overcome Spirit to make Major semi-finals ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-11",
+    "comments": "102 comments",
+    "link": "/news/46231/furia-overcome-spirit-to-make-major-semi-finals"
+  },
+  {
     "title": "Rio de Janeiro to host IEM Brazil 2027 ",
     "img": "/img/static/flags/30x20/BR.gif",
     "date": "2026-12-11",
-    "comments": "29 comments",
+    "comments": "83 comments",
     "link": "/news/46230/rio-de-janeiro-to-host-iem-brazil-2027"
   },
   {
     "title": "Short news: Week 47 ",
     "img": "/img/static/flags/30x20/WORLD.gif",
     "date": "2026-12-11",
-    "comments": "615 comments",
+    "comments": "624 comments",
     "link": "/news/46117/short-news-week-47"
   },
   {
     "title": "1win stun Vitality to reach Singapore Major semi-finals ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-11",
-    "comments": "128 comments",
+    "comments": "147 comments",
     "link": "/news/46227/1win-stun-vitality-to-reach-singapore-major-semi-finals"
   },
   {
     "title": "Aleksib: \"I feel happy for makazze, I know it's slightly personal and I think the NAVI Junior guys feel it as well\" ",
     "img": "/img/static/flags/30x20/FI.gif",
     "date": "2026-12-10",
-    "comments": "53 comments",
+    "comments": "56 comments",
     "link": "/news/46226/aleksib-i-feel-happy-for-makazze-i-know-its-slightly-personal-and-i-think-the-navi-junior-guys-feel-it-as-well"
   },
   {
     "title": "On the ground at PGL Major Singapore playoffs ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-10",
-    "comments": "25 comments",
+    "comments": "26 comments",
     "link": "/news/46219/on-the-ground-at-pgl-major-singapore-playoffs"
   },
   {
@@ -49,11 +91,11 @@
     "link": "/news/46224/xkacpersky-i-didnt-shoot-the-best-maybe-because-of-stage-maybe-just-an-off-day"
   },
   {
-    "title": "Live updates from PGL Major Singapore quarter-finals ",
+    "title": "PGL Major Singapore quarter-finals as they happened ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-10",
-    "comments": "117 comments",
-    "link": "/news/46220/live-updates-from-pgl-major-singapore-quarter-finals"
+    "comments": "133 comments",
+    "link": "/news/46220/pgl-major-singapore-quarter-finals-as-they-happened"
   },
   {
     "title": "NAVI defeat FUT 2-0 to reach semis in Singapore ",
@@ -66,7 +108,7 @@
     "title": "BLAST relocates Rio de Janeiro Open to Malta ",
     "img": "/img/static/flags/30x20/MT.gif",
     "date": "2026-12-10",
-    "comments": "63 comments",
+    "comments": "64 comments",
     "link": "/news/46222/blast-relocates-rio-de-janeiro-open-to-malta"
   },
   {
@@ -94,14 +136,14 @@
     "title": "zonic interview: Singapore Major results, double change, IGL NiKo, and 2027 goals ",
     "img": "/img/static/flags/30x20/DK.gif",
     "date": "2026-12-09",
-    "comments": "197 comments",
+    "comments": "198 comments",
     "link": "/news/46216/zonic-interview-singapore-major-results-double-change-igl-niko-and-2027-goals"
   },
   {
     "title": "Official: Falcons bench karrigan and kyousuke ",
     "img": "/img/static/flags/30x20/EU.gif",
     "date": "2026-12-09",
-    "comments": "527 comments",
+    "comments": "542 comments",
     "link": "/news/46209/official-falcons-bench-karrigan-and-kyousuke"
   },
   {
@@ -157,7 +199,7 @@
     "title": "mithR leaves JiJieHao ",
     "img": "/img/static/flags/30x20/DK.gif",
     "date": "2026-12-08",
-    "comments": "44 comments",
+    "comments": "47 comments",
     "link": "/news/46207/mithr-leaves-jijiehao"
   },
   {
@@ -206,7 +248,7 @@
     "title": "PGL Singapore announced for October 2027 ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-07",
-    "comments": "62 comments",
+    "comments": "64 comments",
     "link": "/news/46204/pgl-singapore-announced-for-october-2027"
   },
   {
@@ -234,7 +276,7 @@
     "title": "Media: Legacy and NAVI target insani ",
     "img": "/img/static/flags/30x20/BR.gif",
     "date": "2026-12-06",
-    "comments": "238 comments",
+    "comments": "239 comments",
     "link": "/news/46200/media-legacy-and-navi-target-insani"
   },
   {
