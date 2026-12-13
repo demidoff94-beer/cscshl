@@ -1,28 +1,28 @@
 [
   {
-    "hour": "12:30",
-    "date": "2026-12-12",
-    "link": "/matches/2401093/g2-ares-vs-prestige-european-pro-league-series-11",
-    "meta": "bo3",
-    "event": "European Pro League Series 11",
-    "team1": {
-      "name": "G2 Ares",
-      "logo": "https://img-cdn.hltv.org/teamlogo/7s-UIVdwo4C6iV1zYq20Ou.png?ixlib=java-2.1.0&w=50&s=30beb08dcc7ff03452b4ab839828307a"
-    },
-    "team2": {
-      "name": "Prestige",
-      "logo": "https://img-cdn.hltv.org/teamlogo/LsfU1sYlLVaPls3d21lLuU.png?ixlib=java-2.1.0&w=50&s=35fa313eac1111bbbb40a8d028124525"
-    }
-  },
-  {
-    "hour": "13:00",
-    "date": "2026-12-12",
-    "link": "/matches/2400794/1win-vs-furia-pgl-major-singapore-2026",
+    "hour": "07:30",
+    "date": "2026-12-13",
+    "link": "/matches/2400795/g2-vs-1win-pgl-major-singapore-2026",
     "meta": "bo3",
     "event": "PGL Major Singapore 2026",
     "team1": {
+      "name": "G2",
+      "logo": "https://img-cdn.hltv.org/teamlogo/zFLwAELOD15BjJSDMMNBWQ.png?ixlib=java-2.1.0&w=50&s=affb583e6716d8ee904826992255cc4b"
+    },
+    "team2": {
       "name": "1win",
       "logo": "https://img-cdn.hltv.org/teamlogo/zbmzI2IMFNwHUvTO4EHaTZ.png?ixlib=java-2.1.0&w=50&s=fd29838f5b22b76075de4c80c2e04c0b"
+    }
+  },
+  {
+    "hour": "11:00",
+    "date": "2026-12-13",
+    "link": "/matches/2400796/natus-vincere-vs-furia-pgl-major-singapore-2026",
+    "meta": "bo5",
+    "event": "PGL Major Singapore 2026",
+    "team1": {
+      "name": "Natus Vincere",
+      "logo": "https://img-cdn.hltv.org/teamlogo/9iMirAi7ArBLNU8p3kqUTZ.svg?ixlib=java-2.1.0&s=4dd8635be16122656093ae9884675d0c"
     },
     "team2": {
       "name": "FURIA",
@@ -30,44 +30,14 @@
     }
   },
   {
-    "hour": "13:00",
-    "date": "2026-12-12",
-    "link": "/matches/2400864/envy-vs-unity-cct-2026-europe-series-16",
+    "hour": "12:00",
+    "date": "2026-12-13",
+    "link": "/matches/2400868/nuclear-tigeres-vs-ex-rustec-cct-2026-europe-series-16",
     "meta": "bo3",
     "event": "CCT 2026 Europe Series 16",
     "team1": {
-      "name": "Envy",
-      "logo": "https://img-cdn.hltv.org/teamlogo/caSZsIlWR3MQuSWMCJDj8V.svg?ixlib=java-2.1.0&s=52dab8f2955522087be3c5d43013bea8"
-    },
-    "team2": {
-      "name": "UNiTY",
-      "logo": "https://img-cdn.hltv.org/teamlogo/coucDlsynd0Ujutb5o2SC-.png?ixlib=java-2.1.0&w=50&s=a5d9a7be6bddda8b8c01ab037786a465"
-    }
-  },
-  {
-    "hour": "15:00",
-    "date": "2026-12-12",
-    "link": "/matches/2400728/legendary100-vs-ryvex-ukic-masters-winter-2026-finals",
-    "meta": "bo5",
-    "event": "UKIC Masters Winter 2026 Finals",
-    "team1": {
-      "name": "Legendary100",
-      "logo": "/dynamic-svg/teamplaceholder?letter=L"
-    },
-    "team2": {
-      "name": "Ryvex",
-      "logo": "https://img-cdn.hltv.org/teamlogo/8fb_49_81-pameJfTmnkQJ.png?ixlib=java-2.1.0&w=50&s=c7dbf7d07da3ed8227257247684a4f9a"
-    }
-  },
-  {
-    "hour": "16:00",
-    "date": "2026-12-12",
-    "link": "/matches/2400865/betclic-vs-ex-rustec-cct-2026-europe-series-16",
-    "meta": "bo3",
-    "event": "CCT 2026 Europe Series 16",
-    "team1": {
-      "name": "Betclic",
-      "logo": "https://img-cdn.hltv.org/teamlogo/iX5wi-ZLkdHTARnXcMEvZF.png?ixlib=java-2.1.0&w=50&s=d543c7f38ede96ef911a66c407b6b6cd"
+      "name": "Nuclear TigeRES",
+      "logo": "https://img-cdn.hltv.org/teamlogo/GcO3SLh1j8cgiNGoEXNUVS.png?ixlib=java-2.1.0&w=50&s=856dc9f0ffdbeedbe76d9874fbcdb546"
     },
     "team2": {
       "name": "ex-RUSTEC",
@@ -75,18 +45,33 @@
     }
   },
   {
-    "hour": "19:00",
-    "date": "2026-12-12",
-    "link": "/matches/2400866/infinite-vs-metizport-cct-2026-europe-series-16",
+    "hour": "12:30",
+    "date": "2026-12-13",
+    "link": "/matches/2401096/navi-junior-vs-prestige-european-pro-league-series-11",
+    "meta": "bo3",
+    "event": "European Pro League Series 11",
+    "team1": {
+      "name": "NAVI Junior",
+      "logo": "https://img-cdn.hltv.org/teamlogo/v6HtbTihf7xoHF1YlAkJ87.svg?ixlib=java-2.1.0&s=42241b88f4ecffaba7cf57c937236809"
+    },
+    "team2": {
+      "name": "Prestige",
+      "logo": "https://img-cdn.hltv.org/teamlogo/LsfU1sYlLVaPls3d21lLuU.png?ixlib=java-2.1.0&w=50&s=35fa313eac1111bbbb40a8d028124525"
+    }
+  },
+  {
+    "hour": "15:00",
+    "date": "2026-12-13",
+    "link": "/matches/2400867/envy-vs-infinite-cct-2026-europe-series-16",
     "meta": "bo3",
     "event": "CCT 2026 Europe Series 16",
     "team1": {
-      "name": "INFINITE",
-      "logo": "https://img-cdn.hltv.org/teamlogo/Bq4oCmwPwqkpV5XvHqmVhI.png?ixlib=java-2.1.0&w=50&s=16e18db9b1e19dc66aeed84ec4c6367e"
+      "name": "Envy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/caSZsIlWR3MQuSWMCJDj8V.svg?ixlib=java-2.1.0&s=52dab8f2955522087be3c5d43013bea8"
     },
     "team2": {
-      "name": "Metizport",
-      "logo": "https://img-cdn.hltv.org/teamlogo/L6vT42LZaQh88EXiZ5FpHK.png?ixlib=java-2.1.0&w=50&s=85eeac10933db8bdbf17dfcc28972af2"
+      "name": "INFINITE",
+      "logo": "https://img-cdn.hltv.org/teamlogo/Bq4oCmwPwqkpV5XvHqmVhI.png?ixlib=java-2.1.0&w=50&s=16e18db9b1e19dc66aeed84ec4c6367e"
     }
   },
   {
@@ -132,6 +117,36 @@
     "team2": {
       "name": "Marsborne",
       "logo": "https://img-cdn.hltv.org/teamlogo/s1nvkP0GnHTlIHagb0vOOB.png?ixlib=java-2.1.0&w=50&s=c1ef7f949e3b96760192f1eae0b0d31a"
+    }
+  },
+  {
+    "hour": "03:00",
+    "date": "2026-12-14",
+    "link": "/matches/2401283/desi-boyz-vs-lag-esea-advanced-season-59-north-america",
+    "meta": "bo3",
+    "event": "ESEA Advanced Season 59 North America",
+    "team1": {
+      "name": "Desi Boyz",
+      "logo": "/dynamic-svg/teamplaceholder?letter=D"
+    },
+    "team2": {
+      "name": "LAG",
+      "logo": "https://img-cdn.hltv.org/teamlogo/W30xfG1IVIUuOJnlsxtHMG.png?ixlib=java-2.1.0&w=50&s=7b86122252f70538d55be737b7e80c50"
+    }
+  },
+  {
+    "hour": "03:00",
+    "date": "2026-12-14",
+    "link": "/matches/2401284/empire-vs-overtake-sector-esea-advanced-season-59-north-america",
+    "meta": "bo3",
+    "event": "ESEA Advanced Season 59 North America",
+    "team1": {
+      "name": "EMPIRE",
+      "logo": "https://img-cdn.hltv.org/teamlogo/sfoAswoJQ1ZYrdrHn8L7pk.png?ixlib=java-2.1.0&w=50&s=0f5d5e21be7b7413bcee65a5d6622ab4"
+    },
+    "team2": {
+      "name": "Overtake Sector",
+      "logo": "https://img-cdn.hltv.org/teamlogo/VdRzYYxYU4tQuLTPJXud9C.png?ixlib=java-2.1.0&w=50&s=504457aaa043dea7ccd7ae30f0f270b4"
     }
   },
   {
