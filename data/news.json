@@ -1,44 +1,114 @@
 [
   {
+    "title": "On the ground at PGL Major Singapore playoffs ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-13",
+    "comments": "44 comments",
+    "link": "/news/46219/on-the-ground-at-pgl-major-singapore-playoffs"
+  },
+  {
+    "title": "FalleN: \"I want to enjoy this bond that this team has as much as I can and once this bond is broken, I think I'll stop\" ",
+    "img": "/img/static/flags/30x20/BR.gif",
+    "date": "2026-12-13",
+    "comments": "55 comments",
+    "link": "/news/46248/fallen-i-want-to-enjoy-this-bond-that-this-team-has-as-much-as-i-can-and-once-this-bond-is-broken-i-think-ill-stop"
+  },
+  {
+    "title": "FURIA-NAVI final takes Singapore Major to third in CS viewership history ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-13",
+    "comments": "59 comments",
+    "link": "/news/46251/furia-navi-final-takes-singapore-major-to-third-in-cs-viewership-history"
+  },
+  {
+    "title": "molodoy on FalleN: \"Without him, I wouldn't be here\" ",
+    "img": "/img/static/flags/30x20/KZ.gif",
+    "date": "2026-12-13",
+    "comments": "30 comments",
+    "link": "/news/46247/molodoy-on-fallen-without-him-i-wouldnt-be-here"
+  },
+  {
+    "title": "raalz to retire at end of season ",
+    "img": "/img/static/flags/30x20/DK.gif",
+    "date": "2026-12-13",
+    "comments": "65 comments",
+    "link": "/news/46249/raalz-to-retire-at-end-of-season"
+  },
+  {
+    "title": "PGL Major Singapore grand final as it happened ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-13",
+    "comments": "207 comments",
+    "link": "/news/46240/pgl-major-singapore-grand-final-as-it-happened"
+  },
+  {
+    "title": "Earlier April 5 VRS cutoff set for FiReMajor ",
+    "img": "/img/static/flags/30x20/AR.gif",
+    "date": "2026-12-13",
+    "comments": "56 comments",
+    "link": "/news/46245/earlier-april-5-vrs-cutoff-set-for-firemajor"
+  },
+  {
+    "title": "molodoy claims PGL Major Singapore MVP medal ",
+    "img": "/img/static/flags/30x20/KZ.gif",
+    "date": "2026-12-13",
+    "comments": "129 comments",
+    "link": "/news/46244/molodoy-claims-pgl-major-singapore-mvp-medal"
+  },
+  {
+    "title": "FURIA crowned PGL Major Singapore champions with 3-1 victory over NAVI ",
+    "img": "/img/static/flags/30x20/SG.gif",
+    "date": "2026-12-13",
+    "comments": "211 comments",
+    "link": "/news/46243/furia-crowned-pgl-major-singapore-champions-with-3-1-victory-over-navi"
+  },
+  {
     "title": "Short news: Week 47 ",
     "img": "/img/static/flags/30x20/WORLD.gif",
-    "date": "2026-12-12",
-    "comments": "679 comments",
+    "date": "2026-12-13",
+    "comments": "751 comments",
     "link": "/news/46117/short-news-week-47"
   },
   {
-    "title": "On the ground at PGL Major Singapore playoffs ",
+    "title": "PGL and BLAST set for no clashes as 2029 and 2030 event calendars revealed ",
+    "img": "/img/static/flags/30x20/WORLD.gif",
+    "date": "2026-12-13",
+    "comments": "28 comments",
+    "link": "/news/46242/pgl-and-blast-set-for-no-clashes-as-2029-and-2030-event-calendars-revealed"
+  },
+  {
+    "title": "G2 claim third place over 1win in Singapore ",
     "img": "/img/static/flags/30x20/SG.gif",
-    "date": "2026-12-12",
-    "comments": "35 comments",
-    "link": "/news/46219/on-the-ground-at-pgl-major-singapore-playoffs"
+    "date": "2026-12-13",
+    "comments": "20 comments",
+    "link": "/news/46241/g2-claim-third-place-over-1win-in-singapore"
   },
   {
     "title": "sidde on FURIA's season: \"We need this cherry on top with the Major\" ",
     "img": "/img/static/flags/30x20/BR.gif",
     "date": "2026-12-12",
-    "comments": "34 comments",
+    "comments": "41 comments",
     "link": "/news/46239/sidde-on-furias-season-we-need-this-cherry-on-top-with-the-major"
   },
   {
     "title": "sAw on Major success: \"I don't think you should judge the team by one tournament\" ",
     "img": "/img/static/flags/30x20/FI.gif",
     "date": "2026-12-12",
-    "comments": "48 comments",
+    "comments": "54 comments",
     "link": "/news/46236/saw-on-major-success-i-dont-think-you-should-judge-the-team-by-one-tournament"
   },
   {
     "title": "B1ad3: \"It's always good to have this bracket. And we all know that finals are a different battlefield\" ",
     "img": "/img/static/flags/30x20/UA.gif",
     "date": "2026-12-12",
-    "comments": "23 comments",
+    "comments": "27 comments",
     "link": "/news/46237/b1ad3-its-always-good-to-have-this-bracket-and-we-all-know-that-finals-are-a-different-battlefield"
   },
   {
     "title": "FURIA reach second consecutive Major final with 2-0 victory over 1win ",
     "img": "/img/static/flags/30x20/SG.gif",
     "date": "2026-12-12",
-    "comments": "29 comments",
+    "comments": "30 comments",
     "link": "/news/46238/furia-reach-second-consecutive-major-final-with-2-0-victory-over-1win"
   },
   {
@@ -66,7 +136,7 @@
     "title": "magixx: \"It's a difficult period of time; we are just not playing well enough\" ",
     "img": "/img/static/flags/30x20/RU.gif",
     "date": "2026-12-11",
-    "comments": "52 comments",
+    "comments": "53 comments",
     "link": "/news/46232/magixx-its-a-difficult-period-of-time-we-are-just-not-playing-well-enough"
   },
   {
@@ -80,7 +150,7 @@
     "title": "mezii: \"The way we lost the last couple tournaments is not on the IGL or just one guy\" ",
     "img": "/img/static/flags/30x20/GB.gif",
     "date": "2026-12-11",
-    "comments": "79 comments",
+    "comments": "83 comments",
     "link": "/news/46229/mezii-the-way-we-lost-the-last-couple-tournaments-is-not-on-the-igl-or-just-one-guy"
   },
   {
