@@ -1,185 +1,5 @@
 [
   {
-    "hour": "02:00",
-    "date": "2026-12-14",
-    "link": "/matches/2401275/regain-vs-marsborne-crossfire-season-7",
-    "meta": "bo5",
-    "event": "CROSSFIRE Season 7",
-    "team1": {
-      "name": "regain",
-      "logo": "https://img-cdn.hltv.org/teamlogo/-bjzyIYz1cnZSmS-8FE2fJ.png?ixlib=java-2.1.0&w=50&s=88b7b4f31c4a03bbc2310bb4c6624f03"
-    },
-    "team2": {
-      "name": "Marsborne",
-      "logo": "https://img-cdn.hltv.org/teamlogo/s1nvkP0GnHTlIHagb0vOOB.png?ixlib=java-2.1.0&w=50&s=c1ef7f949e3b96760192f1eae0b0d31a"
-    }
-  },
-  {
-    "hour": "03:00",
-    "date": "2026-12-14",
-    "link": "/matches/2401283/desi-boyz-vs-lag-esea-advanced-season-59-north-america",
-    "meta": "bo3",
-    "event": "ESEA Advanced Season 59 North America",
-    "team1": {
-      "name": "Desi Boyz",
-      "logo": "/dynamic-svg/teamplaceholder?letter=D"
-    },
-    "team2": {
-      "name": "LAG",
-      "logo": "https://img-cdn.hltv.org/teamlogo/W30xfG1IVIUuOJnlsxtHMG.png?ixlib=java-2.1.0&w=50&s=7b86122252f70538d55be737b7e80c50"
-    }
-  },
-  {
-    "hour": "03:00",
-    "date": "2026-12-14",
-    "link": "/matches/2401284/empire-vs-overtake-sector-esea-advanced-season-59-north-america",
-    "meta": "bo3",
-    "event": "ESEA Advanced Season 59 North America",
-    "team1": {
-      "name": "EMPIRE",
-      "logo": "https://img-cdn.hltv.org/teamlogo/sfoAswoJQ1ZYrdrHn8L7pk.png?ixlib=java-2.1.0&w=50&s=0f5d5e21be7b7413bcee65a5d6622ab4"
-    },
-    "team2": {
-      "name": "Overtake Sector",
-      "logo": "https://img-cdn.hltv.org/teamlogo/VdRzYYxYU4tQuLTPJXud9C.png?ixlib=java-2.1.0&w=50&s=504457aaa043dea7ccd7ae30f0f270b4"
-    }
-  },
-  {
-    "hour": "10:00",
-    "date": "2026-12-14",
-    "link": "/matches/2401097/lunacy-vs-spectre-european-pro-league-series-11",
-    "meta": "bo3",
-    "event": "European Pro League Series 11",
-    "team1": {
-      "name": "Lunacy",
-      "logo": "https://img-cdn.hltv.org/teamlogo/fyMp_Z4JuU5p-fZUVPnKwx.png?ixlib=java-2.1.0&w=50&s=a553fde4cdaacb68c6d47bfb2c145e6c"
-    },
-    "team2": {
-      "name": "Spectre",
-      "logo": "/dynamic-svg/teamplaceholder?letter=S"
-    }
-  },
-  {
-    "hour": "12:30",
-    "date": "2026-12-14",
-    "link": "/matches/2401096/navi-junior-vs-prestige-european-pro-league-series-11",
-    "meta": "bo3",
-    "event": "European Pro League Series 11",
-    "team1": {
-      "name": "NAVI Junior",
-      "logo": "https://img-cdn.hltv.org/teamlogo/v6HtbTihf7xoHF1YlAkJ87.svg?ixlib=java-2.1.0&s=42241b88f4ecffaba7cf57c937236809"
-    },
-    "team2": {
-      "name": "Prestige",
-      "logo": "https://img-cdn.hltv.org/teamlogo/LsfU1sYlLVaPls3d21lLuU.png?ixlib=java-2.1.0&w=50&s=35fa313eac1111bbbb40a8d028124525"
-    }
-  },
-  {
-    "hour": "15:00",
-    "date": "2026-12-14",
-    "link": "/matches/2401299/fnatic-vs-velqor-esl-challenger-league-season-52-europe-finals",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Europe Finals",
-    "team1": {
-      "name": "fnatic",
-      "logo": "https://img-cdn.hltv.org/teamlogo/dLtWEdSV58lIX1amAFggy0.svg?ixlib=java-2.1.0&s=f24d0a7b3ef24ed57184a51d35202b4e"
-    },
-    "team2": {
-      "name": "VELQOR",
-      "logo": "/dynamic-svg/teamplaceholder?letter=V"
-    }
-  },
-  {
-    "hour": "15:00",
-    "date": "2026-12-14",
-    "link": "/matches/2401300/xmeta-vs-pcific-esl-challenger-league-season-52-europe-finals",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Europe Finals",
-    "team1": {
-      "name": "XMETA",
-      "logo": "/dynamic-svg/teamplaceholder?letter=X"
-    },
-    "team2": {
-      "name": "PCIFIC",
-      "logo": "https://img-cdn.hltv.org/teamlogo/ucoaKK-PQ_3K_dboEuYnto.png?ixlib=java-2.1.0&w=50&s=9b085fc0e9f7f653b58a194aca309be9"
-    }
-  },
-  {
-    "hour": "15:00",
-    "date": "2026-12-14",
-    "link": "/matches/2401301/basement-boys-vs-mouz-nxt-esl-challenger-league-season-52-europe-finals",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Europe Finals",
-    "team1": {
-      "name": "BASEMENT BOYS",
-      "logo": "https://img-cdn.hltv.org/teamlogo/IAgnK7oXGijw4nomIKEVIw.png?ixlib=java-2.1.0&w=50&s=b4de8c1c642e9e648d878215fc8ac9ba"
-    },
-    "team2": {
-      "name": "MOUZ NXT",
-      "logo": "https://img-cdn.hltv.org/teamlogo/RfR1zmFJ0eP08VmFb6UOu3.png?ixlib=java-2.1.0&w=50&s=051cbffad4d1c25468d83abee6f4fe23"
-    }
-  },
-  {
-    "hour": "15:00",
-    "date": "2026-12-14",
-    "link": "/matches/2401302/fire-flux-vs-metizport-esl-challenger-league-season-52-europe-finals",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Europe Finals",
-    "team1": {
-      "name": "Fire Flux",
-      "logo": "https://img-cdn.hltv.org/teamlogo/dEkPG3QFLGo6xl9DtGPsm2.png?ixlib=java-2.1.0&w=50&s=9a9c4eeb77fd921baa804a425d4e2825"
-    },
-    "team2": {
-      "name": "Metizport",
-      "logo": "https://img-cdn.hltv.org/teamlogo/L6vT42LZaQh88EXiZ5FpHK.png?ixlib=java-2.1.0&w=50&s=85eeac10933db8bdbf17dfcc28972af2"
-    }
-  },
-  {
-    "hour": "15:00",
-    "date": "2026-12-14",
-    "link": "/matches/2401303/nemesis-vs-lfo-10-esl-challenger-league-season-52-europe-finals",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Europe Finals",
-    "team1": {
-      "name": "Nemesis",
-      "logo": "https://img-cdn.hltv.org/teamlogo/elLVHPbX3OkW4t8CHjKnoY.png?ixlib=java-2.1.0&w=50&s=334764e4cfd4a3b805b21085a21a4c5b"
-    },
-    "team2": {
-      "name": "LFO 10",
-      "logo": "/dynamic-svg/teamplaceholder?letter=L"
-    }
-  },
-  {
-    "hour": "15:00",
-    "date": "2026-12-14",
-    "link": "/matches/2401305/wbt-academy-vs-spectre-esl-challenger-league-season-52-europe-finals",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Europe Finals",
-    "team1": {
-      "name": "WBT Academy",
-      "logo": "https://img-cdn.hltv.org/teamlogo/7KNFH_dHt34XK5hMxOBYZm.png?ixlib=java-2.1.0&w=50&s=ffc4e8f82ff309c53a32718a71ab389e"
-    },
-    "team2": {
-      "name": "Spectre",
-      "logo": "/dynamic-svg/teamplaceholder?letter=S"
-    }
-  },
-  {
-    "hour": "15:00",
-    "date": "2026-12-14",
-    "link": "/matches/2401306/young-tigeres-vs-magic-esl-challenger-league-season-52-europe-finals",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Europe Finals",
-    "team1": {
-      "name": "Young TigeRES",
-      "logo": "https://img-cdn.hltv.org/teamlogo/t-6ilVXdfIZyTDY9v0Rdwt.png?ixlib=java-2.1.0&w=50&s=7a13de726f82b614be33d9a38c549738"
-    },
-    "team2": {
-      "name": "magic",
-      "logo": "https://img-cdn.hltv.org/teamlogo/KYi27Dm-DVyEUj0WIG5Bdx.png?ixlib=java-2.1.0&w=50&s=d490c0b14e24cbc6ddd70f0534ff3651"
-    }
-  },
-  {
     "hour": "17:00",
     "date": "2026-12-14",
     "link": "/matches/2401244/infurity-vs-r-ar3na-epicbet-open-season-2",
@@ -207,6 +27,21 @@
     "team2": {
       "name": "LEO SE",
       "logo": "https://img-cdn.hltv.org/teamlogo/0hSoExD7zx6rzpbLFFx9tj.png?ixlib=java-2.1.0&w=50&s=d47f4000fdab26fe3d7e14b444252048"
+    }
+  },
+  {
+    "hour": "19:00",
+    "date": "2026-12-14",
+    "link": "/matches/2401309/inner-circle-academy-vs-nemesis-lfo-10-winner-esl-challenger-league-season-52-europe-finals",
+    "meta": "bo3",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": {
+      "name": "Inner Circle Academy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/xksn_MK8PKQ6ebZ0qXtXss.png?ixlib=java-2.1.0&w=50&s=0dc0a67c9e3dbe5f7e31f052b44d50f0"
+    },
+    "team2": {
+      "name": null,
+      "logo": null
     }
   },
   {
