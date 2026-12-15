@@ -1,170 +1,5 @@
 [
   {
-    "hour": "17:00",
-    "date": "2026-12-14",
-    "link": "/matches/2401244/infurity-vs-r-ar3na-epicbet-open-season-2",
-    "meta": "bo3",
-    "event": "AR3NA Epicbet Open Season 2",
-    "team1": {
-      "name": "INFURITY",
-      "logo": "https://img-cdn.hltv.org/teamlogo/O7_8BAktLrHF0mbFRXzpHB.png?invert=true&ixlib=java-2.1.0&sat=-100&w=50&s=61f0d77bfb334f6e64a37ddeab895d0b"
-    },
-    "team2": {
-      "name": "\u00de\u00f3r",
-      "logo": "https://img-cdn.hltv.org/teamlogo/wMrWtZkVLjn-_ytwB6ldI5.png?ixlib=java-2.1.0&w=50&s=7c4f60122bdf79c51d6d7b49c0541d9d"
-    }
-  },
-  {
-    "hour": "17:00",
-    "date": "2026-12-14",
-    "link": "/matches/2401245/komanda-vs-leo-se-ar3na-epicbet-open-season-2",
-    "meta": "bo3",
-    "event": "AR3NA Epicbet Open Season 2",
-    "team1": {
-      "name": "KOMANDA",
-      "logo": "/dynamic-svg/teamplaceholder?letter=K"
-    },
-    "team2": {
-      "name": "LEO SE",
-      "logo": "https://img-cdn.hltv.org/teamlogo/0hSoExD7zx6rzpbLFFx9tj.png?ixlib=java-2.1.0&w=50&s=d47f4000fdab26fe3d7e14b444252048"
-    }
-  },
-  {
-    "hour": "19:00",
-    "date": "2026-12-14",
-    "link": "/matches/2401309/inner-circle-academy-vs-nemesis-lfo-10-winner-esl-challenger-league-season-52-europe-finals",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Europe Finals",
-    "team1": {
-      "name": "Inner Circle Academy",
-      "logo": "https://img-cdn.hltv.org/teamlogo/xksn_MK8PKQ6ebZ0qXtXss.png?ixlib=java-2.1.0&w=50&s=0dc0a67c9e3dbe5f7e31f052b44d50f0"
-    },
-    "team2": {
-      "name": null,
-      "logo": null
-    }
-  },
-  {
-    "hour": "10:00",
-    "date": "2026-12-15",
-    "link": "/matches/2401099/genone-vs-g2-ares-european-pro-league-series-11",
-    "meta": "bo3",
-    "event": "European Pro League Series 11",
-    "team1": {
-      "name": "GenOne",
-      "logo": "https://img-cdn.hltv.org/teamlogo/DlMJrDmPA7qofO3HhP7Tbe.png?ixlib=java-2.1.0&w=50&s=5dedfb534782d2c3e00a5d476fc8fba9"
-    },
-    "team2": {
-      "name": "G2 Ares",
-      "logo": "https://img-cdn.hltv.org/teamlogo/7s-UIVdwo4C6iV1zYq20Ou.png?ixlib=java-2.1.0&w=50&s=30beb08dcc7ff03452b4ab839828307a"
-    }
-  },
-  {
-    "hour": "11:00",
-    "date": "2026-12-15",
-    "link": "/matches/2401161/bbl-vs-aimclub-academy-digital-crusade-draculan-season-8",
-    "meta": "bo1",
-    "event": "Digital Crusade DraculaN Season 8",
-    "team1": {
-      "name": "BBL",
-      "logo": "https://img-cdn.hltv.org/teamlogo/tzt1wJ9t26NGc8HNo-hIJy.png?ixlib=java-2.1.0&w=50&s=4e7e19f273052fbbff7c749184db1e35"
-    },
-    "team2": {
-      "name": "aimclub Academy",
-      "logo": "/dynamic-svg/teamplaceholder?letter=a"
-    }
-  },
-  {
-    "hour": "11:00",
-    "date": "2026-12-15",
-    "link": "/matches/2401329/ground-zero-vs-ex-alter-ego-esl-challenger-league-season-52-asia-pacific-finals",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Asia-Pacific Finals",
-    "team1": {
-      "name": "Ground Zero",
-      "logo": "https://img-cdn.hltv.org/teamlogo/rGAB_PzwZbvmNy3V8Xrven.png?ixlib=java-2.1.0&w=50&s=09d53655350132af167d0b5471525cd0"
-    },
-    "team2": {
-      "name": "ex-Alter Ego",
-      "logo": "/dynamic-svg/teamplaceholder?letter=e"
-    }
-  },
-  {
-    "hour": "11:00",
-    "date": "2026-12-15",
-    "link": "/matches/2401330/nexvoid-vs-avengers-esl-challenger-league-season-52-asia-pacific-finals",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Asia-Pacific Finals",
-    "team1": {
-      "name": "NEXVOID",
-      "logo": "https://img-cdn.hltv.org/teamlogo/dtGHo6Ay84XO2R3eQTiwgA.png?ixlib=java-2.1.0&w=50&s=9d3b53b8688ae30a8c4557fa8d6dab61"
-    },
-    "team2": {
-      "name": "Avengers",
-      "logo": "/dynamic-svg/teamplaceholder?letter=A"
-    }
-  },
-  {
-    "hour": "11:00",
-    "date": "2026-12-15",
-    "link": "/matches/2401331/markandlarry-vs-tyloo-esl-challenger-league-season-52-asia-pacific-finals",
-    "meta": "bo3",
-    "event": "ESL Challenger League Season 52 Asia-Pacific Finals",
-    "team1": {
-      "name": "MARKandLARRY",
-      "logo": "/dynamic-svg/teamplaceholder?letter=M"
-    },
-    "team2": {
-      "name": "TYLOO",
-      "logo": "https://img-cdn.hltv.org/teamlogo/hMPKtNMDxp07n3lrBEHCuq.svg?ixlib=java-2.1.0&s=6d22fc4af07d0cd9d31fcd7f3023af9a"
-    }
-  },
-  {
-    "hour": "12:30",
-    "date": "2026-12-15",
-    "link": "/matches/2401100/nt-vs-drama-european-pro-league-series-11",
-    "meta": "bo3",
-    "event": "European Pro League Series 11",
-    "team1": {
-      "name": "NT",
-      "logo": "https://img-cdn.hltv.org/teamlogo/jYTlrh5Dt5JG1YcDk4JmLq.png?ixlib=java-2.1.0&w=50&s=6b3e5ef356b375b5d4db309fc9812d8f"
-    },
-    "team2": {
-      "name": "Drama",
-      "logo": "https://img-cdn.hltv.org/teamlogo/J0n3Qe1dF_JXSikg6Wu7Vd.png?ixlib=java-2.1.0&w=50&s=87cb2bf8d200ac68215e1d7ebfb57de5"
-    }
-  },
-  {
-    "hour": "12:45",
-    "date": "2026-12-15",
-    "link": "/matches/2401162/luminosity-vs-monte-digital-crusade-draculan-season-8",
-    "meta": "bo1",
-    "event": "Digital Crusade DraculaN Season 8",
-    "team1": {
-      "name": "Luminosity",
-      "logo": "https://img-cdn.hltv.org/teamlogo/HRSwDY9X42P2TiJqy1oeEJ.png?ixlib=java-2.1.0&w=50&s=987bcf053f274f928cf18f57f50076a6"
-    },
-    "team2": {
-      "name": "Monte",
-      "logo": "https://img-cdn.hltv.org/teamlogo/2tc9n4fHkiRIX2FiJSkhgt.png?ixlib=java-2.1.0&w=50&s=7334ef0dd24ba5349b404dfd0e8c6148"
-    }
-  },
-  {
-    "hour": "14:30",
-    "date": "2026-12-15",
-    "link": "/matches/2401163/aimclub-academy-vs-wbt-digital-crusade-draculan-season-8",
-    "meta": "bo1",
-    "event": "Digital Crusade DraculaN Season 8",
-    "team1": {
-      "name": "aimclub Academy",
-      "logo": "/dynamic-svg/teamplaceholder?letter=a"
-    },
-    "team2": {
-      "name": "WBT",
-      "logo": "https://img-cdn.hltv.org/teamlogo/_coqH_U02fBToVR-m_CKsU.png?ixlib=java-2.1.0&w=50&s=75768cd6a2752f22940f96c831bb31a6"
-    }
-  },
-  {
     "hour": "16:15",
     "date": "2026-12-15",
     "link": "/matches/2401164/monte-vs-infinite-digital-crusade-draculan-season-8",
@@ -195,6 +30,81 @@
     }
   },
   {
+    "hour": "18:00",
+    "date": "2026-12-15",
+    "link": "/matches/2401250/r-vs-leo-se-ar3na-epicbet-open-season-2",
+    "meta": "bo3",
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": {
+      "name": "\u00de\u00f3r",
+      "logo": "https://img-cdn.hltv.org/teamlogo/wMrWtZkVLjn-_ytwB6ldI5.png?ixlib=java-2.1.0&w=50&s=7c4f60122bdf79c51d6d7b49c0541d9d"
+    },
+    "team2": {
+      "name": "LEO SE",
+      "logo": "https://img-cdn.hltv.org/teamlogo/0hSoExD7zx6rzpbLFFx9tj.png?ixlib=java-2.1.0&w=50&s=d47f4000fdab26fe3d7e14b444252048"
+    }
+  },
+  {
+    "hour": "19:00",
+    "date": "2026-12-15",
+    "link": "/matches/2401315/wbt-academy-vs-velqor-xmeta-winner-esl-challenger-league-season-52-europe-finals",
+    "meta": "bo3",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": {
+      "name": "WBT Academy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/7KNFH_dHt34XK5hMxOBYZm.png?ixlib=java-2.1.0&w=50&s=ffc4e8f82ff309c53a32718a71ab389e"
+    },
+    "team2": {
+      "name": null,
+      "logo": null
+    }
+  },
+  {
+    "hour": "19:00",
+    "date": "2026-12-15",
+    "link": "/matches/2401316/inner-circle-academy-vs-mouz-nxt-fire-flux-winner-esl-challenger-league-season-52-europe-finals",
+    "meta": "bo3",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": {
+      "name": "Inner Circle Academy",
+      "logo": "https://img-cdn.hltv.org/teamlogo/xksn_MK8PKQ6ebZ0qXtXss.png?ixlib=java-2.1.0&w=50&s=0dc0a67c9e3dbe5f7e31f052b44d50f0"
+    },
+    "team2": {
+      "name": null,
+      "logo": null
+    }
+  },
+  {
+    "hour": "19:00",
+    "date": "2026-12-15",
+    "link": "/matches/2401317/basement-boys-vs-lfo-10-esl-challenger-league-season-52-europe-finals",
+    "meta": "bo3",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": {
+      "name": "BASEMENT BOYS",
+      "logo": "https://img-cdn.hltv.org/teamlogo/IAgnK7oXGijw4nomIKEVIw.png?ixlib=java-2.1.0&w=50&s=b4de8c1c642e9e648d878215fc8ac9ba"
+    },
+    "team2": {
+      "name": "LFO 10",
+      "logo": "/dynamic-svg/teamplaceholder?letter=L"
+    }
+  },
+  {
+    "hour": "19:00",
+    "date": "2026-12-15",
+    "link": "/matches/2401318/pcific-vs-spectre-yng-tigeres-winner-esl-challenger-league-season-52-europe-finals",
+    "meta": "bo3",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": {
+      "name": "PCIFIC",
+      "logo": "https://img-cdn.hltv.org/teamlogo/ucoaKK-PQ_3K_dboEuYnto.png?ixlib=java-2.1.0&w=50&s=9b085fc0e9f7f653b58a194aca309be9"
+    },
+    "team2": {
+      "name": null,
+      "logo": null
+    }
+  },
+  {
     "hour": "19:45",
     "date": "2026-12-15",
     "link": "/matches/2401166/luminosity-vs-infinite-digital-crusade-draculan-season-8",
@@ -207,6 +117,51 @@
     "team2": {
       "name": "INFINITE",
       "logo": "https://img-cdn.hltv.org/teamlogo/Bq4oCmwPwqkpV5XvHqmVhI.png?ixlib=java-2.1.0&w=50&s=16e18db9b1e19dc66aeed84ec4c6367e"
+    }
+  },
+  {
+    "hour": "21:00",
+    "date": "2026-12-15",
+    "link": "/matches/2401252/komanda-vs-r-leo-se-winner-ar3na-epicbet-open-season-2",
+    "meta": "bo3",
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": {
+      "name": "KOMANDA",
+      "logo": "/dynamic-svg/teamplaceholder?letter=K"
+    },
+    "team2": {
+      "name": null,
+      "logo": null
+    }
+  },
+  {
+    "hour": "05:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401357/flyquest-vs-oasis-zowie-extremesland-asia-open-2026",
+    "meta": "bo1",
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": {
+      "name": "FlyQuest",
+      "logo": "https://img-cdn.hltv.org/teamlogo/fmqTgF6Ziw0uied7MO3_ri.png?ixlib=java-2.1.0&w=50&s=255b5a4c460ad03161509ff7eb77b2dc"
+    },
+    "team2": {
+      "name": "Oasis",
+      "logo": "https://img-cdn.hltv.org/teamlogo/Wkb1LRzih1e2vG2rlc3Nhb.png?ixlib=java-2.1.0&w=50&s=fe6d03b3bf14bf6c7790f64d089fc768"
+    }
+  },
+  {
+    "hour": "06:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401358/the-audacity-vs-diamond-dogs-zowie-extremesland-asia-open-2026",
+    "meta": "bo1",
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": {
+      "name": "The Audacity",
+      "logo": "/dynamic-svg/teamplaceholder?letter=T"
+    },
+    "team2": {
+      "name": "Diamond Dogs",
+      "logo": "/dynamic-svg/teamplaceholder?letter=D"
     }
   },
   {
@@ -302,7 +257,7 @@
   {
     "hour": "11:00",
     "date": "2026-12-16",
-    "link": "/matches/2401332/lynn-vision-vs-ground-zero-ex-alter-ego-winner-esl-challenger-league-season-52-asia-pacific-finals",
+    "link": "/matches/2401332/lynn-vision-vs-ex-alter-ego-esl-challenger-league-season-52-asia-pacific-finals",
     "meta": "bo3",
     "event": "ESL Challenger League Season 52 Asia-Pacific Finals",
     "team1": {
@@ -310,8 +265,8 @@
       "logo": "https://img-cdn.hltv.org/teamlogo/DPcHT21uWwK1hDD_3txlL9.png?ixlib=java-2.1.0&w=50&s=4b5d5a187f00caf9bbae2d0fcbca6ff6"
     },
     "team2": {
-      "name": null,
-      "logo": null
+      "name": "ex-Alter Ego",
+      "logo": "/dynamic-svg/teamplaceholder?letter=e"
     }
   },
   {
@@ -585,6 +540,36 @@
     }
   },
   {
+    "hour": "15:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401319/metizport-vs-fnatic-esl-challenger-league-season-52-europe-finals",
+    "meta": "bo3",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": {
+      "name": "Metizport",
+      "logo": "https://img-cdn.hltv.org/teamlogo/L6vT42LZaQh88EXiZ5FpHK.png?ixlib=java-2.1.0&w=50&s=85eeac10933db8bdbf17dfcc28972af2"
+    },
+    "team2": {
+      "name": "fnatic",
+      "logo": "https://img-cdn.hltv.org/teamlogo/dLtWEdSV58lIX1amAFggy0.svg?ixlib=java-2.1.0&s=f24d0a7b3ef24ed57184a51d35202b4e"
+    }
+  },
+  {
+    "hour": "15:00",
+    "date": "2026-12-16",
+    "link": "/matches/2401320/nemesis-vs-magic-esl-challenger-league-season-52-europe-finals",
+    "meta": "bo3",
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": {
+      "name": "Nemesis",
+      "logo": "https://img-cdn.hltv.org/teamlogo/elLVHPbX3OkW4t8CHjKnoY.png?ixlib=java-2.1.0&w=50&s=334764e4cfd4a3b805b21085a21a4c5b"
+    },
+    "team2": {
+      "name": "magic",
+      "logo": "https://img-cdn.hltv.org/teamlogo/KYi27Dm-DVyEUj0WIG5Bdx.png?ixlib=java-2.1.0&w=50&s=d490c0b14e24cbc6ddd70f0534ff3651"
+    }
+  },
+  {
     "hour": "16:30",
     "date": "2026-12-16",
     "link": "/matches/2401171/envy-vs-balkan-outlaws-digital-crusade-draculan-season-8",
@@ -840,6 +825,36 @@
     }
   },
   {
+    "hour": "05:00",
+    "date": "2026-12-17",
+    "link": "/matches/2401359/6yubojlbl-vs-maestro-kr-zowie-extremesland-asia-open-2026",
+    "meta": "bo1",
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": {
+      "name": "6yuBoJlbl",
+      "logo": "https://img-cdn.hltv.org/teamlogo/Cv0OeT-3Hqb0_tbi5CQe5r.png?ixlib=java-2.1.0&w=50&s=eb49fe140e0cb440e5489b235297c90d"
+    },
+    "team2": {
+      "name": "Maestro KR",
+      "logo": "/dynamic-svg/teamplaceholder?letter=M"
+    }
+  },
+  {
+    "hour": "06:00",
+    "date": "2026-12-17",
+    "link": "/matches/2401360/nora-vs-stallions-zowie-extremesland-asia-open-2026",
+    "meta": "bo1",
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": {
+      "name": "Nora",
+      "logo": "/dynamic-svg/teamplaceholder?letter=N"
+    },
+    "team2": {
+      "name": "Stallions",
+      "logo": "https://img-cdn.hltv.org/teamlogo/CT0njbI-FY-J0jmq-DC0Ug.png?ixlib=java-2.1.0&w=50&s=b4f462ac498a8d5218fb046dbc4b6100"
+    }
+  },
+  {
     "hour": "10:00",
     "date": "2026-12-17",
     "link": "/matches/2401103/phantom-vs-donstu-european-pro-league-series-11",
@@ -852,6 +867,21 @@
     "team2": {
       "name": "DONSTU",
       "logo": "https://img-cdn.hltv.org/teamlogo/9ueb9xIjZJND19aXJ-02H-.png?ixlib=java-2.1.0&w=50&s=aafb584d0a8eee097f9129fe1b7602db"
+    }
+  },
+  {
+    "hour": "11:00",
+    "date": "2026-12-17",
+    "link": "/matches/2401333/nexvoid-vs-tyloo-esl-challenger-league-season-52-asia-pacific-finals",
+    "meta": "bo3",
+    "event": "ESL Challenger League Season 52 Asia-Pacific Finals",
+    "team1": {
+      "name": "NEXVOID",
+      "logo": "https://img-cdn.hltv.org/teamlogo/dtGHo6Ay84XO2R3eQTiwgA.png?ixlib=java-2.1.0&w=50&s=9d3b53b8688ae30a8c4557fa8d6dab61"
+    },
+    "team2": {
+      "name": "TYLOO",
+      "logo": "https://img-cdn.hltv.org/teamlogo/hMPKtNMDxp07n3lrBEHCuq.svg?ixlib=java-2.1.0&s=6d22fc4af07d0cd9d31fcd7f3023af9a"
     }
   },
   {
@@ -957,6 +987,21 @@
     "team2": {
       "name": null,
       "logo": null
+    }
+  },
+  {
+    "hour": "10:00",
+    "date": "2026-12-19",
+    "link": "/matches/2401107/genone-vs-nt-european-pro-league-series-11",
+    "meta": "bo3",
+    "event": "European Pro League Series 11",
+    "team1": {
+      "name": "GenOne",
+      "logo": "https://img-cdn.hltv.org/teamlogo/DlMJrDmPA7qofO3HhP7Tbe.png?ixlib=java-2.1.0&w=50&s=5dedfb534782d2c3e00a5d476fc8fba9"
+    },
+    "team2": {
+      "name": "NT",
+      "logo": "https://img-cdn.hltv.org/teamlogo/jYTlrh5Dt5JG1YcDk4JmLq.png?ixlib=java-2.1.0&w=50&s=6b3e5ef356b375b5d4db309fc9812d8f"
     }
   },
   {
