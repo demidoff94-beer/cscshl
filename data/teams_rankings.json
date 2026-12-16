@@ -1727,7 +1727,7 @@
         "name": "Spectre",
         "id": "14165",
         "link": "/team/14165/spectre",
-        "logo": "/dynamic-svg/teamplaceholder?letter=S",
+        "logo": "https://img-cdn.hltv.org/teamlogo/_mJGRx_orzYJ1isklU3RyZ.png?ixlib=java-2.1.0&w=50&s=568235c8dae6a925f5325dd76d5890ba",
         "points": "4",
         "players": [
           "Skejs",
@@ -2092,7 +2092,7 @@
         "name": "IC Prospect",
         "id": "14152",
         "link": "/team/14152/ic-prospect",
-        "logo": "/dynamic-svg/teamplaceholder?letter=I",
+        "logo": "https://img-cdn.hltv.org/teamlogo/xksn_MK8PKQ6ebZ0qXtXss.png?ixlib=java-2.1.0&w=50&s=0dc0a67c9e3dbe5f7e31f052b44d50f0",
         "points": "3",
         "players": [
           "Trou",
