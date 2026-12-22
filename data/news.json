@@ -1,58 +1,86 @@
 [
   {
+    "title": "Short news: Week 49 ",
+    "img": "/img/static/flags/30x20/WORLD.gif",
+    "date": "2026-12-22",
+    "comments": "8 comments",
+    "link": "/news/46302/short-news-week-49"
+  },
+  {
+    "title": "Media: n1ssim set for paiN return ",
+    "img": "/img/static/flags/30x20/BR.gif",
+    "date": "2026-12-22",
+    "comments": "58 comments",
+    "link": "/news/46301/media-n1ssim-set-for-pain-return"
+  },
+  {
+    "title": "Media: 9z to complete roster with ivz ",
+    "img": "/img/static/flags/30x20/AR.gif",
+    "date": "2026-12-22",
+    "comments": "63 comments",
+    "link": "/news/46299/media-9z-to-complete-roster-with-ivz"
+  },
+  {
+    "title": "Staehr departs Astralis ",
+    "img": "/img/static/flags/30x20/DK.gif",
+    "date": "2026-12-22",
+    "comments": "143 comments",
+    "link": "/news/46298/staehr-departs-astralis"
+  },
+  {
     "title": "gAuLeS announces g3x return to Counter-Strike ",
     "img": "/img/static/flags/30x20/BR.gif",
     "date": "2026-12-22",
-    "comments": "60 comments",
+    "comments": "90 comments",
     "link": "/news/46297/gaules-announces-g3x-return-to-counter-strike"
   },
   {
     "title": "9z part ways with HUASOPEEK, history ",
     "img": "/img/static/flags/30x20/SAM.gif",
     "date": "2026-12-22",
-    "comments": "30 comments",
+    "comments": "35 comments",
     "link": "/news/46296/9z-part-ways-with-huasopeek-history"
   },
   {
     "title": "Short news: Week 48 ",
     "img": "/img/static/flags/30x20/WORLD.gif",
     "date": "2026-12-21",
-    "comments": "400 comments",
+    "comments": "406 comments",
     "link": "/news/46254/short-news-week-48"
   },
   {
     "title": "Burmylov headlines new FaZe academy roster ",
     "img": "/img/static/flags/30x20/EU.gif",
     "date": "2026-12-21",
-    "comments": "92 comments",
+    "comments": "95 comments",
     "link": "/news/46293/burmylov-headlines-new-faze-academy-roster"
   },
   {
     "title": "karrigan interview: Reflecting on Falcons stint, regrets, and future ",
     "img": "/img/static/flags/30x20/DK.gif",
     "date": "2026-12-21",
-    "comments": "161 comments",
+    "comments": "168 comments",
     "link": "/news/46280/karrigan-interview-reflecting-on-falcons-stint-regrets-and-future"
   },
   {
     "title": "HooXi departs Astralis ",
     "img": "/img/static/flags/30x20/DK.gif",
     "date": "2026-12-21",
-    "comments": "80 comments",
+    "comments": "82 comments",
     "link": "/news/46295/hooxi-departs-astralis"
   },
   {
     "title": "HEROIC win DraculaN Season 8 ",
     "img": "/img/static/flags/30x20/RO.gif",
     "date": "2026-12-21",
-    "comments": "33 comments",
+    "comments": "34 comments",
     "link": "/news/46294/heroic-win-draculan-season-8"
   },
   {
     "title": "FISSURE Playground 5 to take place in China; four 2029 events unveiled ",
     "img": "/img/static/flags/30x20/CN.gif",
     "date": "2026-12-20",
-    "comments": "37 comments",
+    "comments": "38 comments",
     "link": "/news/46292/fissure-playground-5-to-take-place-in-china-four-2029-events-unveiled"
   },
   {
@@ -66,7 +94,7 @@
     "title": "Media: dav1deuS to return to 9z ",
     "img": "/img/static/flags/30x20/CL.gif",
     "date": "2026-12-20",
-    "comments": "59 comments",
+    "comments": "60 comments",
     "link": "/news/46288/media-dav1deus-to-return-to-9z"
   },
   {
@@ -94,7 +122,7 @@
     "title": "HLTV Awards: 2026 panel vote nominees revealed ",
     "img": "/img/static/flags/30x20/RS.gif",
     "date": "2026-12-19",
-    "comments": "138 comments",
+    "comments": "140 comments",
     "link": "/news/46285/hltv-awards-2026-panel-vote-nominees-revealed"
   },
   {
@@ -122,7 +150,7 @@
     "title": "Media: Wildcard bench team amid contract renegotiation ",
     "img": "/img/static/flags/30x20/NAM.gif",
     "date": "2026-12-18",
-    "comments": "89 comments",
+    "comments": "90 comments",
     "link": "/news/46284/media-wildcard-bench-team-amid-contract-renegotiation"
   },
   {
@@ -178,7 +206,7 @@
     "title": "OG CS' legal entity files for bankruptcy ",
     "img": "/img/static/flags/30x20/EU.gif",
     "date": "2026-12-18",
-    "comments": "109 comments",
+    "comments": "112 comments",
     "link": "/news/46276/og-cs-legal-entity-files-for-bankruptcy"
   },
   {
@@ -199,7 +227,7 @@
     "title": "Rostermania tracker: Winter 2026 ",
     "img": "/img/static/flags/30x20/WORLD.gif",
     "date": "2026-12-17",
-    "comments": "89 comments",
+    "comments": "94 comments",
     "link": "/news/46270/rostermania-tracker-winter-2026"
   },
   {
