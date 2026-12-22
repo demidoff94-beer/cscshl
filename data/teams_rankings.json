@@ -1,7 +1,7 @@
 [
   {
-    "date": "2026-12-14",
-    "prev_ranking": "2026/december/7",
+    "date": "2026-12-21",
+    "prev_ranking": "2026/december/14",
     "next_ranking": null,
     "ranking_type": "hltv",
     "ranking": [
@@ -26,7 +26,7 @@
         "id": "4494",
         "link": "/team/4494/mouz",
         "logo": "https://img-cdn.hltv.org/teamlogo/IejtXpquZnE8KqYPB1LNKw.svg?ixlib=java-2.1.0&s=7fd33b8def053fbfd8fdbb58e3bdcd3c",
-        "points": "576",
+        "points": "575",
         "players": [
           "torzsi",
           "Spinx",
@@ -41,7 +41,7 @@
         "id": "7020",
         "link": "/team/7020/spirit",
         "logo": "https://img-cdn.hltv.org/teamlogo/syrtYYKR7sBRw3ZHy1YFX7.png?ixlib=java-2.1.0&w=50&s=40e66714687bec05ea422255b1c0099e",
-        "points": "523",
+        "points": "520",
         "players": [
           "sh1ro",
           "magixx",
@@ -56,7 +56,7 @@
         "id": "9565",
         "link": "/team/9565/vitality",
         "logo": "https://img-cdn.hltv.org/teamlogo/ogcHrcCdzRvxbYvAz04KAN.png?ixlib=java-2.1.0&w=50&s=e1f6019aa9f274ffe45a5e99c88dbc02",
-        "points": "496",
+        "points": "493",
         "players": [
           "apEX",
           "ropz",
@@ -71,7 +71,7 @@
         "id": "4608",
         "link": "/team/4608/natus-vincere",
         "logo": "https://img-cdn.hltv.org/teamlogo/9iMirAi7ArBLNU8p3kqUTZ.svg?ixlib=java-2.1.0&s=4dd8635be16122656093ae9884675d0c",
-        "points": "463",
+        "points": "462",
         "players": [
           "Aleksib",
           "iM",
@@ -97,21 +97,6 @@
       },
       {
         "position": "#7",
-        "name": "Aurora",
-        "id": "11861",
-        "link": "/team/11861/aurora",
-        "logo": "https://img-cdn.hltv.org/teamlogo/yJzPNOeXlyiniNxanYJCrv.png?ixlib=java-2.1.0&w=50&s=2c08f70c2f2f8c2024a438ddcf19bbf1",
-        "points": "299",
-        "players": [
-          "XANTARES",
-          "woxic",
-          "Jimpphat",
-          "kyxsan",
-          "Wicadia"
-        ]
-      },
-      {
-        "position": "#8",
         "name": "FUT",
         "id": "13286",
         "link": "/team/13286/fut",
@@ -126,12 +111,27 @@
         ]
       },
       {
+        "position": "#8",
+        "name": "Aurora",
+        "id": "11861",
+        "link": "/team/11861/aurora",
+        "logo": "https://img-cdn.hltv.org/teamlogo/yJzPNOeXlyiniNxanYJCrv.png?ixlib=java-2.1.0&w=50&s=2c08f70c2f2f8c2024a438ddcf19bbf1",
+        "points": "299",
+        "players": [
+          "XANTARES",
+          "woxic",
+          "Jimpphat",
+          "kyxsan",
+          "Wicadia"
+        ]
+      },
+      {
         "position": "#9",
         "name": "BETBOOM",
         "id": "12394",
         "link": "/team/12394/betboom",
         "logo": "https://img-cdn.hltv.org/teamlogo/G4ZrdB0-q41USPd_z27IQA.png?ixlib=java-2.1.0&w=50&s=9c15ddf70f9c66399d4a47e0d8e93511",
-        "points": "285",
+        "points": "284",
         "players": [
           "Boombl4",
           "zorte",
@@ -146,7 +146,7 @@
         "id": "10621",
         "link": "/team/10621/1win",
         "logo": "https://img-cdn.hltv.org/teamlogo/zbmzI2IMFNwHUvTO4EHaTZ.png?ixlib=java-2.1.0&w=50&s=fd29838f5b22b76075de4c80c2e04c0b",
-        "points": "280",
+        "points": "281",
         "players": [
           "Ax1Le",
           "nafany",
@@ -172,30 +172,30 @@
       },
       {
         "position": "#12",
-        "name": "Falcons",
-        "id": "11283",
-        "link": "/team/11283/falcons",
-        "logo": "https://img-cdn.hltv.org/teamlogo/4eJSkDQINNM6Tbs4WvLzkN.png?ixlib=java-2.1.0&w=50&s=d8c857ea47046f61eca695beab0d12ef",
-        "points": "206",
-        "players": [
-          "NiKo",
-          "TeSeS",
-          "m0NESY"
-        ]
-      },
-      {
-        "position": "#13",
         "name": "Nemiga",
         "id": "7969",
         "link": "/team/7969/nemiga",
         "logo": "https://img-cdn.hltv.org/teamlogo/6ZPCm5r3XyGByXkFGiRnLh.png?ixlib=java-2.1.0&w=50&s=daa0328ebd0143763544b564610721e9",
-        "points": "205",
+        "points": "206",
         "players": [
           "KaiR0N-",
           "Xant3r",
           "robo",
           "khaN",
           "syph0"
+        ]
+      },
+      {
+        "position": "#13",
+        "name": "Falcons",
+        "id": "11283",
+        "link": "/team/11283/falcons",
+        "logo": "https://img-cdn.hltv.org/teamlogo/4eJSkDQINNM6Tbs4WvLzkN.png?ixlib=java-2.1.0&w=50&s=d8c857ea47046f61eca695beab0d12ef",
+        "points": "205",
+        "players": [
+          "NiKo",
+          "TeSeS",
+          "m0NESY"
         ]
       },
       {
@@ -234,7 +234,7 @@
         "id": "12468",
         "link": "/team/12468/legacy",
         "logo": "https://img-cdn.hltv.org/teamlogo/RWbHH6RA8uGwJurGeLFvSr.png?ixlib=java-2.1.0&w=50&s=3d251032e156cab2f6df8c630ca29745",
-        "points": "113",
+        "points": "112",
         "players": [
           "arT",
           "dumau",
@@ -263,7 +263,7 @@
         "id": "9215",
         "link": "/team/9215/mibr",
         "logo": "https://img-cdn.hltv.org/teamlogo/sVnH-oAf1J5TnMwoY4cxUC.png?ixlib=java-2.1.0&w=50&s=b0ef463fa0f1638bce72a89590fbaddf",
-        "points": "81",
+        "points": "80",
         "players": [
           "LNZ",
           "nqz",
@@ -274,21 +274,6 @@
       },
       {
         "position": "#19",
-        "name": "Eternal Fire",
-        "id": "11251",
-        "link": "/team/11251/eternal-fire",
-        "logo": "https://img-cdn.hltv.org/teamlogo/Tafdq71X3B_-73b73bAixr.png?ixlib=java-2.1.0&w=50&s=f1505e0f7e03bed0d0d2b4c809768198",
-        "points": "78",
-        "players": [
-          "MisteM",
-          "regali",
-          "soulfly",
-          "Kvem",
-          "jottAAA"
-        ]
-      },
-      {
-        "position": "#20",
         "name": "100 Thieves",
         "id": "8474",
         "link": "/team/8474/100-thieves",
@@ -303,7 +288,52 @@
         ]
       },
       {
+        "position": "#20",
+        "name": "Eternal Fire",
+        "id": "11251",
+        "link": "/team/11251/eternal-fire",
+        "logo": "https://img-cdn.hltv.org/teamlogo/Tafdq71X3B_-73b73bAixr.png?ixlib=java-2.1.0&w=50&s=f1505e0f7e03bed0d0d2b4c809768198",
+        "points": "70",
+        "players": [
+          "MisteM",
+          "regali",
+          "soulfly",
+          "Kvem",
+          "jottAAA"
+        ]
+      },
+      {
         "position": "#21",
+        "name": "B8",
+        "id": "11241",
+        "link": "/team/11241/b8",
+        "logo": "https://img-cdn.hltv.org/teamlogo/O6nRWTCjUzBAR4pcOcrpSG.png?ixlib=java-2.1.0&w=50&s=305dde82e764725dab7e626800328137",
+        "points": "69",
+        "players": [
+          "alex666",
+          "npl",
+          "kensizor",
+          "esenthial",
+          "s1zzi"
+        ]
+      },
+      {
+        "position": "#22",
+        "name": "HEROIC",
+        "id": "7175",
+        "link": "/team/7175/heroic",
+        "logo": "https://img-cdn.hltv.org/teamlogo/4S22uk_gnZTiQiI-hhH4yp.png?ixlib=java-2.1.0&w=50&s=3619ddf1d490573ab3dc261b8c2f3f6f",
+        "points": "65",
+        "players": [
+          "Brollan",
+          "nilo",
+          "susp",
+          "MartinezSa",
+          "Chr1zN"
+        ]
+      },
+      {
+        "position": "#23",
         "name": "Astralis",
         "id": "6665",
         "link": "/team/6665/astralis",
@@ -317,7 +347,7 @@
         ]
       },
       {
-        "position": "#22",
+        "position": "#24",
         "name": "FaZe",
         "id": "6667",
         "link": "/team/6667/faze",
@@ -332,7 +362,7 @@
         ]
       },
       {
-        "position": "#23",
+        "position": "#25",
         "name": "9z",
         "id": "9996",
         "link": "/team/9996/9z",
@@ -346,7 +376,7 @@
         ]
       },
       {
-        "position": "#24",
+        "position": "#26",
         "name": "BIG",
         "id": "7532",
         "link": "/team/7532/big",
@@ -361,27 +391,12 @@
         ]
       },
       {
-        "position": "#25",
-        "name": "B8",
-        "id": "11241",
-        "link": "/team/11241/b8",
-        "logo": "https://img-cdn.hltv.org/teamlogo/O6nRWTCjUzBAR4pcOcrpSG.png?ixlib=java-2.1.0&w=50&s=305dde82e764725dab7e626800328137",
-        "points": "56",
-        "players": [
-          "alex666",
-          "npl",
-          "kensizor",
-          "esenthial",
-          "s1zzi"
-        ]
-      },
-      {
-        "position": "#26",
+        "position": "#27",
         "name": "fnatic",
         "id": "4991",
         "link": "/team/4991/fnatic",
         "logo": "https://img-cdn.hltv.org/teamlogo/dLtWEdSV58lIX1amAFggy0.svg?ixlib=java-2.1.0&s=f24d0a7b3ef24ed57184a51d35202b4e",
-        "points": "53",
+        "points": "56",
         "players": [
           "fEAR",
           "jambo",
@@ -391,12 +406,12 @@
         ]
       },
       {
-        "position": "#27",
+        "position": "#28",
         "name": "HOTU",
         "id": "11581",
         "link": "/team/11581/hotu",
         "logo": "https://img-cdn.hltv.org/teamlogo/UH5TD1Lyutr_JwKu2ldl-A.png?ixlib=java-2.1.0&w=50&s=6ff0544743996e6f3b166643371d2839",
-        "points": "53",
+        "points": "55",
         "players": [
           "n0rb3r7",
           "kade0",
@@ -406,12 +421,12 @@
         ]
       },
       {
-        "position": "#28",
+        "position": "#29",
         "name": "FlyQuest",
         "id": "12774",
         "link": "/team/12774/flyquest",
         "logo": "https://img-cdn.hltv.org/teamlogo/fmqTgF6Ziw0uied7MO3_ri.png?ixlib=java-2.1.0&w=50&s=255b5a4c460ad03161509ff7eb77b2dc",
-        "points": "52",
+        "points": "50",
         "players": [
           "jks",
           "aliStair",
@@ -421,12 +436,12 @@
         ]
       },
       {
-        "position": "#29",
+        "position": "#30",
         "name": "GamerLegion",
         "id": "9928",
         "link": "/team/9928/gamerlegion",
         "logo": "https://img-cdn.hltv.org/teamlogo/vN7O46QoQ346WIRZ8D3spC.png?ixlib=java-2.1.0&w=50&s=f139433d31902eea5898c3a63fcc643a",
-        "points": "49",
+        "points": "48",
         "players": [
           "REZ",
           "shalfey",
@@ -436,27 +451,12 @@
         ]
       },
       {
-        "position": "#30",
-        "name": "HEROIC",
-        "id": "7175",
-        "link": "/team/7175/heroic",
-        "logo": "https://img-cdn.hltv.org/teamlogo/4S22uk_gnZTiQiI-hhH4yp.png?ixlib=java-2.1.0&w=50&s=3619ddf1d490573ab3dc261b8c2f3f6f",
-        "points": "46",
-        "players": [
-          "Brollan",
-          "nilo",
-          "susp",
-          "MartinezSa",
-          "Chr1zN"
-        ]
-      },
-      {
         "position": "#31",
         "name": "magic",
         "id": "13592",
         "link": "/team/13592/magic",
         "logo": "https://img-cdn.hltv.org/teamlogo/KYi27Dm-DVyEUj0WIG5Bdx.png?ixlib=java-2.1.0&w=50&s=d490c0b14e24cbc6ddd70f0534ff3651",
-        "points": "45",
+        "points": "47",
         "players": [
           "MaSvAl",
           "lattykk",
@@ -471,7 +471,7 @@
         "id": "4863",
         "link": "/team/4863/tyloo",
         "logo": "https://img-cdn.hltv.org/teamlogo/hMPKtNMDxp07n3lrBEHCuq.svg?ixlib=java-2.1.0&s=6d22fc4af07d0cd9d31fcd7f3023af9a",
-        "points": "43",
+        "points": "45",
         "players": [
           "JamYoung",
           "Jee",
@@ -482,6 +482,36 @@
       },
       {
         "position": "#33",
+        "name": "Luminosity",
+        "id": "6290",
+        "link": "/team/6290/luminosity",
+        "logo": "https://img-cdn.hltv.org/teamlogo/HRSwDY9X42P2TiJqy1oeEJ.png?ixlib=java-2.1.0&w=50&s=987bcf053f274f928cf18f57f50076a6",
+        "points": "43",
+        "players": [
+          "Rainwaker",
+          "afro",
+          "lux",
+          "yxngstxr",
+          "AZUWU"
+        ]
+      },
+      {
+        "position": "#34",
+        "name": "Envy",
+        "id": "5991",
+        "link": "/team/5991/envy",
+        "logo": "https://img-cdn.hltv.org/teamlogo/caSZsIlWR3MQuSWMCJDj8V.svg?ixlib=java-2.1.0&s=52dab8f2955522087be3c5d43013bea8",
+        "points": "43",
+        "players": [
+          "Maka",
+          "Lucky",
+          "misutaaa",
+          "Kursy",
+          "Graviti"
+        ]
+      },
+      {
+        "position": "#35",
         "name": "M80",
         "id": "12376",
         "link": "/team/12376/m80",
@@ -496,42 +526,12 @@
         ]
       },
       {
-        "position": "#34",
-        "name": "Luminosity",
-        "id": "6290",
-        "link": "/team/6290/luminosity",
-        "logo": "https://img-cdn.hltv.org/teamlogo/HRSwDY9X42P2TiJqy1oeEJ.png?ixlib=java-2.1.0&w=50&s=987bcf053f274f928cf18f57f50076a6",
-        "points": "41",
-        "players": [
-          "Rainwaker",
-          "afro",
-          "lux",
-          "yxngstxr",
-          "AZUWU"
-        ]
-      },
-      {
-        "position": "#35",
-        "name": "SINNERS",
-        "id": "10577",
-        "link": "/team/10577/sinners",
-        "logo": "https://img-cdn.hltv.org/teamlogo/9l_WdQSU9JsNHzpK-pwOG2.svg?ixlib=java-2.1.0&s=af432c3ef61c0c843331cc0dc2fed1ed",
-        "points": "39",
-        "players": [
-          "beastik",
-          "SHOCK",
-          "MoDo",
-          "kisserek",
-          "stressarN"
-        ]
-      },
-      {
         "position": "#36",
         "name": "DENDELE",
         "id": "13926",
         "link": "/team/13926/dendele",
         "logo": "https://img-cdn.hltv.org/teamlogo/xKB2zOMgkFKoD-MLU484IV.png?ixlib=java-2.1.0&w=50&s=ca11299f789fb7c48d83130b8396af9f",
-        "points": "38",
+        "points": "40",
         "players": [
           "gafolo",
           "koala",
@@ -542,47 +542,46 @@
       },
       {
         "position": "#37",
-        "name": "Envy",
-        "id": "5991",
-        "link": "/team/5991/envy",
-        "logo": "https://img-cdn.hltv.org/teamlogo/caSZsIlWR3MQuSWMCJDj8V.svg?ixlib=java-2.1.0&s=52dab8f2955522087be3c5d43013bea8",
-        "points": "38",
+        "name": "SINNERS",
+        "id": "10577",
+        "link": "/team/10577/sinners",
+        "logo": "https://img-cdn.hltv.org/teamlogo/9l_WdQSU9JsNHzpK-pwOG2.svg?ixlib=java-2.1.0&s=af432c3ef61c0c843331cc0dc2fed1ed",
+        "points": "34",
         "players": [
-          "Maka",
-          "Lucky",
-          "misutaaa",
-          "Kursy",
-          "Graviti"
+          "beastik",
+          "SHOCK",
+          "MoDo",
+          "stressarN"
         ]
       },
       {
         "position": "#38",
-        "name": "Lynn Vision",
-        "id": "8840",
-        "link": "/team/8840/lynn-vision",
-        "logo": "https://img-cdn.hltv.org/teamlogo/DPcHT21uWwK1hDD_3txlL9.png?ixlib=java-2.1.0&w=50&s=4b5d5a187f00caf9bbae2d0fcbca6ff6",
-        "points": "35",
-        "players": [
-          "Westmelon",
-          "z4KR",
-          "Starry",
-          "EmiliaQAQ",
-          "C4LLM3SU3"
-        ]
-      },
-      {
-        "position": "#39",
         "name": "Imperial",
         "id": "9455",
         "link": "/team/9455/imperial",
-        "logo": "https://img-cdn.hltv.org/teamlogo/bBDk6-rND06sAzn67b5RdP.png?ixlib=java-2.1.0&w=50&s=467e31ba123f509130d647fbf1e04ef2",
-        "points": "35",
+        "logo": "https://img-cdn.hltv.org/teamlogo/offXpEUnVMbg4c18JKyZ-v.png?ixlib=java-2.1.0&w=50&s=7fd70696fa7720a09e58d03c6b9cdc63",
+        "points": "33",
         "players": [
           "chelo",
           "VINI",
           "decenty",
           "noway",
           "saadzin"
+        ]
+      },
+      {
+        "position": "#39",
+        "name": "Lynn Vision",
+        "id": "8840",
+        "link": "/team/8840/lynn-vision",
+        "logo": "https://img-cdn.hltv.org/teamlogo/DPcHT21uWwK1hDD_3txlL9.png?ixlib=java-2.1.0&w=50&s=4b5d5a187f00caf9bbae2d0fcbca6ff6",
+        "points": "30",
+        "players": [
+          "Westmelon",
+          "z4KR",
+          "Starry",
+          "EmiliaQAQ",
+          "C4LLM3SU3"
         ]
       },
       {
@@ -602,6 +601,20 @@
       },
       {
         "position": "#41",
+        "name": "Inner Circle",
+        "id": "13117",
+        "link": "/team/13117/inner-circle",
+        "logo": "https://img-cdn.hltv.org/teamlogo/nzJhoae6HI3i1UORM-DBFD.png?ixlib=java-2.1.0&w=50&s=35faf966127b13f4cc4b7250a5aed454",
+        "points": "29",
+        "players": [
+          "cptkurtka023",
+          "headtr1ck",
+          "zeRRoFIX",
+          "Dawy"
+        ]
+      },
+      {
+        "position": "#42",
         "name": "NRG",
         "id": "6673",
         "link": "/team/6673/nrg",
@@ -616,7 +629,7 @@
         ]
       },
       {
-        "position": "#42",
+        "position": "#43",
         "name": "Wildcard",
         "id": "12257",
         "link": "/team/12257/wildcard",
@@ -630,7 +643,37 @@
         ]
       },
       {
-        "position": "#43",
+        "position": "#44",
+        "name": "BBL",
+        "id": "13996",
+        "link": "/team/13996/bbl",
+        "logo": "https://img-cdn.hltv.org/teamlogo/tzt1wJ9t26NGc8HNo-hIJy.png?ixlib=java-2.1.0&w=50&s=4e7e19f273052fbbff7c749184db1e35",
+        "points": "26",
+        "players": [
+          "IceBerg",
+          "MistR",
+          "salazar",
+          "leakz",
+          "NickyB"
+        ]
+      },
+      {
+        "position": "#45",
+        "name": "SAW",
+        "id": "10567",
+        "link": "/team/10567/saw",
+        "logo": "https://img-cdn.hltv.org/teamlogo/9vOlYp2U_z0vXPb9aLK-4r.png?ixlib=java-2.1.0&w=50&s=22abd048c4d198e504696f27e8ff68d1",
+        "points": "26",
+        "players": [
+          "MUTiRiS",
+          "story",
+          "ewjerkz",
+          "krazy",
+          "Jayy2s"
+        ]
+      },
+      {
+        "position": "#46",
         "name": "JiJieHao",
         "id": "10245",
         "link": "/team/10245/jijiehao",
@@ -645,7 +688,37 @@
         ]
       },
       {
-        "position": "#44",
+        "position": "#47",
+        "name": "STATE",
+        "id": "13623",
+        "link": "/team/13623/state",
+        "logo": "https://img-cdn.hltv.org/teamlogo/LS8KGRWQbtUTfn8nMk5UUT.png?ixlib=java-2.1.0&w=50&s=73c4422b095d7baa4873b2f6d7ef284b",
+        "points": "25",
+        "players": [
+          "kwezz",
+          "Queenix",
+          "Altekz",
+          "Zanto",
+          "sL1m3"
+        ]
+      },
+      {
+        "position": "#48",
+        "name": "BC.Game",
+        "id": "12878",
+        "link": "/team/12878/bcgame",
+        "logo": "https://img-cdn.hltv.org/teamlogo/nXQHXiAQRGhuC0YF4rxGpT.png?ixlib=java-2.1.0&w=50&s=f028060e8107811a069e724d8fca7f84",
+        "points": "24",
+        "players": [
+          "s1mple",
+          "Magisk",
+          "asap",
+          "Senzu",
+          "mzinho"
+        ]
+      },
+      {
+        "position": "#49",
         "name": "Nexus",
         "id": "7187",
         "link": "/team/7187/nexus",
@@ -660,7 +733,22 @@
         ]
       },
       {
-        "position": "#45",
+        "position": "#50",
+        "name": "WBT",
+        "id": "13683",
+        "link": "/team/13683/wbt",
+        "logo": "https://img-cdn.hltv.org/teamlogo/_coqH_U02fBToVR-m_CKsU.png?ixlib=java-2.1.0&w=50&s=75768cd6a2752f22940f96c831bb31a6",
+        "points": "22",
+        "players": [
+          "Psycho",
+          "Smash",
+          "s4ltovsk1yy",
+          "DemQQ",
+          "tyr1k"
+        ]
+      },
+      {
+        "position": "#51",
         "name": "PRIVATE",
         "id": "14030",
         "link": "/team/14030/private",
@@ -675,51 +763,7 @@
         ]
       },
       {
-        "position": "#46",
-        "name": "SAW",
-        "id": "10567",
-        "link": "/team/10567/saw",
-        "logo": "https://img-cdn.hltv.org/teamlogo/9vOlYp2U_z0vXPb9aLK-4r.png?ixlib=java-2.1.0&w=50&s=22abd048c4d198e504696f27e8ff68d1",
-        "points": "21",
-        "players": [
-          "MUTiRiS",
-          "story",
-          "ewjerkz",
-          "krazy",
-          "Jayy2s"
-        ]
-      },
-      {
-        "position": "#47",
-        "name": "Inner Circle",
-        "id": "13117",
-        "link": "/team/13117/inner-circle",
-        "logo": "https://img-cdn.hltv.org/teamlogo/nzJhoae6HI3i1UORM-DBFD.png?ixlib=java-2.1.0&w=50&s=35faf966127b13f4cc4b7250a5aed454",
-        "points": "20",
-        "players": [
-          "cptkurtka023",
-          "headtr1ck",
-          "zeRRoFIX",
-          "Dawy"
-        ]
-      },
-      {
-        "position": "#48",
-        "name": "BBL",
-        "id": "13996",
-        "link": "/team/13996/bbl",
-        "logo": "https://img-cdn.hltv.org/teamlogo/tzt1wJ9t26NGc8HNo-hIJy.png?ixlib=java-2.1.0&w=50&s=4e7e19f273052fbbff7c749184db1e35",
-        "points": "18",
-        "players": [
-          "IceBerg",
-          "MistR",
-          "salazar",
-          "leakz",
-          "NickyB"
-        ]
-      },
-      {
-        "position": "#49",
+        "position": "#52",
         "name": "K27",
         "id": "12895",
         "link": "/team/12895/k27",
@@ -734,22 +778,37 @@
         ]
       },
       {
-        "position": "#50",
-        "name": "BC.Game",
-        "id": "12878",
-        "link": "/team/12878/bcgame",
-        "logo": "https://img-cdn.hltv.org/teamlogo/nXQHXiAQRGhuC0YF4rxGpT.png?ixlib=java-2.1.0&w=50&s=f028060e8107811a069e724d8fca7f84",
+        "position": "#53",
+        "name": "ShindeN",
+        "id": "12959",
+        "link": "/team/12959/shinden",
+        "logo": "https://img-cdn.hltv.org/teamlogo/5tfhYrPKeLDzFW8X-vFExJ.png?ixlib=java-2.1.0&w=50&s=cfc4c6391157f58820f5108485a4f2a6",
         "points": "18",
         "players": [
-          "s1mple",
-          "Magisk",
-          "asap",
-          "Senzu",
-          "mzinho"
+          "tom1jed",
+          "abizz",
+          "ivz",
+          "naz",
+          "guty"
         ]
       },
       {
-        "position": "#51",
+        "position": "#54",
+        "name": "Monte",
+        "id": "11811",
+        "link": "/team/11811/monte",
+        "logo": "https://img-cdn.hltv.org/teamlogo/2tc9n4fHkiRIX2FiJSkhgt.png?ixlib=java-2.1.0&w=50&s=7334ef0dd24ba5349b404dfd0e8c6148",
+        "points": "17",
+        "players": [
+          "mantuu",
+          "sdy",
+          "br0",
+          "CYPHER",
+          "St0m4k"
+        ]
+      },
+      {
+        "position": "#55",
         "name": "KOI",
         "id": "12591",
         "link": "/team/12591/koi",
@@ -764,7 +823,7 @@
         ]
       },
       {
-        "position": "#52",
+        "position": "#56",
         "name": "paiN",
         "id": "4773",
         "link": "/team/4773/pain",
@@ -779,7 +838,22 @@
         ]
       },
       {
-        "position": "#53",
+        "position": "#57",
+        "name": "WBT Academy",
+        "id": "13999",
+        "link": "/team/13999/wbt-academy",
+        "logo": "https://img-cdn.hltv.org/teamlogo/7KNFH_dHt34XK5hMxOBYZm.png?ixlib=java-2.1.0&w=50&s=ffc4e8f82ff309c53a32718a71ab389e",
+        "points": "15",
+        "players": [
+          "fl1peR",
+          "marat2k",
+          "kL1o",
+          "tired73",
+          "NxStep"
+        ]
+      },
+      {
+        "position": "#58",
         "name": "Chinggis Warriors",
         "id": "12646",
         "link": "/team/12646/chinggis-warriors",
@@ -794,7 +868,7 @@
         ]
       },
       {
-        "position": "#54",
+        "position": "#59",
         "name": "Betclic",
         "id": "12916",
         "link": "/team/12916/betclic",
@@ -809,7 +883,22 @@
         ]
       },
       {
-        "position": "#55",
+        "position": "#60",
+        "name": "Nemesis",
+        "id": "13355",
+        "link": "/team/13355/nemesis",
+        "logo": "https://img-cdn.hltv.org/teamlogo/elLVHPbX3OkW4t8CHjKnoY.png?ixlib=java-2.1.0&w=50&s=334764e4cfd4a3b805b21085a21a4c5b",
+        "points": "14",
+        "players": [
+          "SELLTER",
+          "r3salt",
+          "mag1k3Y",
+          "tex1y",
+          "Sdaim"
+        ]
+      },
+      {
+        "position": "#61",
         "name": "Metizport",
         "id": "11641",
         "link": "/team/11641/metizport",
@@ -824,22 +913,7 @@
         ]
       },
       {
-        "position": "#56",
-        "name": "Nemesis",
-        "id": "13355",
-        "link": "/team/13355/nemesis",
-        "logo": "https://img-cdn.hltv.org/teamlogo/elLVHPbX3OkW4t8CHjKnoY.png?ixlib=java-2.1.0&w=50&s=334764e4cfd4a3b805b21085a21a4c5b",
-        "points": "13",
-        "players": [
-          "SELLTER",
-          "r3salt",
-          "mag1k3Y",
-          "tex1y",
-          "Sdaim"
-        ]
-      },
-      {
-        "position": "#57",
+        "position": "#62",
         "name": "Virtus.pro",
         "id": "5378",
         "link": "/team/5378/virtuspro",
@@ -854,37 +928,22 @@
         ]
       },
       {
-        "position": "#58",
-        "name": "ShindeN",
-        "id": "12959",
-        "link": "/team/12959/shinden",
-        "logo": "https://img-cdn.hltv.org/teamlogo/5tfhYrPKeLDzFW8X-vFExJ.png?ixlib=java-2.1.0&w=50&s=cfc4c6391157f58820f5108485a4f2a6",
+        "position": "#63",
+        "name": "Hype Tech",
+        "id": "14147",
+        "link": "/team/14147/hype-tech",
+        "logo": "https://img-cdn.hltv.org/teamlogo/FLOvypvN744rUqAR5_2_Q3.png?ixlib=java-2.1.0&w=50&s=6ee3bd1865733927c4ce9ed08728d385",
         "points": "12",
         "players": [
-          "tom1jed",
-          "abizz",
-          "ivz",
-          "naz",
-          "guty"
+          "Kind0",
+          "Dragon",
+          "VLDN",
+          "Cjoffo",
+          "brutmonster"
         ]
       },
       {
-        "position": "#59",
-        "name": "BASEMENT BOYS",
-        "id": "13181",
-        "link": "/team/13181/basement-boys",
-        "logo": "https://img-cdn.hltv.org/teamlogo/IAgnK7oXGijw4nomIKEVIw.png?ixlib=java-2.1.0&w=50&s=b4de8c1c642e9e648d878215fc8ac9ba",
-        "points": "12",
-        "players": [
-          "neaLaN",
-          "OWNER",
-          "kAlash",
-          "Tr0ublE",
-          "maggent"
-        ]
-      },
-      {
-        "position": "#60",
+        "position": "#64",
         "name": "BESTIA",
         "id": "12144",
         "link": "/team/12144/bestia",
@@ -899,7 +958,22 @@
         ]
       },
       {
-        "position": "#61",
+        "position": "#65",
+        "name": "BASEMENT BOYS",
+        "id": "13181",
+        "link": "/team/13181/basement-boys",
+        "logo": "https://img-cdn.hltv.org/teamlogo/IAgnK7oXGijw4nomIKEVIw.png?ixlib=java-2.1.0&w=50&s=b4de8c1c642e9e648d878215fc8ac9ba",
+        "points": "11",
+        "players": [
+          "neaLaN",
+          "OWNER",
+          "kAlash",
+          "Tr0ublE",
+          "maggent"
+        ]
+      },
+      {
+        "position": "#66",
         "name": "33",
         "id": "13297",
         "link": "/team/13297/33",
@@ -914,37 +988,37 @@
         ]
       },
       {
-        "position": "#62",
-        "name": "WBT Academy",
-        "id": "13999",
-        "link": "/team/13999/wbt-academy",
-        "logo": "https://img-cdn.hltv.org/teamlogo/7KNFH_dHt34XK5hMxOBYZm.png?ixlib=java-2.1.0&w=50&s=ffc4e8f82ff309c53a32718a71ab389e",
-        "points": "11",
+        "position": "#67",
+        "name": "100RA",
+        "id": "13718",
+        "link": "/team/13718/100ra",
+        "logo": "/dynamic-svg/teamplaceholder?letter=1",
+        "points": "10",
         "players": [
-          "fl1peR",
-          "marat2k",
-          "kL1o",
-          "tired73",
-          "NxStep"
+          "yAmi",
+          "HenX",
+          "Efire",
+          "Aceari",
+          "anotherrr"
         ]
       },
       {
-        "position": "#63",
-        "name": "STATE",
-        "id": "13623",
-        "link": "/team/13623/state",
-        "logo": "https://img-cdn.hltv.org/teamlogo/LS8KGRWQbtUTfn8nMk5UUT.png?ixlib=java-2.1.0&w=50&s=73c4422b095d7baa4873b2f6d7ef284b",
+        "position": "#68",
+        "name": "BARCA",
+        "id": "14107",
+        "link": "/team/14107/barca",
+        "logo": "https://img-cdn.hltv.org/teamlogo/yKmeAPcrC8K0KTmxyD2Hu1.png?ixlib=java-2.1.0&w=50&s=1d078eb04f488f3dc987aecde0fdaf87",
         "points": "9",
         "players": [
-          "kwezz",
-          "Queenix",
-          "Altekz",
-          "Zanto",
-          "sL1m3"
+          "zmb",
+          "pancc",
+          "Alisson",
+          "happ",
+          "divine"
         ]
       },
       {
-        "position": "#64",
+        "position": "#69",
         "name": "Nuclear TigeRES",
         "id": "13027",
         "link": "/team/13027/nuclear-tigeres",
@@ -959,7 +1033,7 @@
         ]
       },
       {
-        "position": "#65",
+        "position": "#70",
         "name": "UNiTY",
         "id": "12267",
         "link": "/team/12267/unity",
@@ -974,7 +1048,7 @@
         ]
       },
       {
-        "position": "#66",
+        "position": "#71",
         "name": "Black Phoenix",
         "id": "13924",
         "link": "/team/13924/black-phoenix",
@@ -989,7 +1063,7 @@
         ]
       },
       {
-        "position": "#67",
+        "position": "#72",
         "name": "FORZE Reload",
         "id": "12857",
         "link": "/team/12857/forze-reload",
@@ -1003,7 +1077,7 @@
         ]
       },
       {
-        "position": "#68",
+        "position": "#73",
         "name": "FOKUS",
         "id": "13679",
         "link": "/team/13679/fokus",
@@ -1017,22 +1091,7 @@
         ]
       },
       {
-        "position": "#69",
-        "name": "Hype Tech",
-        "id": "14147",
-        "link": "/team/14147/hype-tech",
-        "logo": "https://img-cdn.hltv.org/teamlogo/FLOvypvN744rUqAR5_2_Q3.png?ixlib=java-2.1.0&w=50&s=6ee3bd1865733927c4ce9ed08728d385",
-        "points": "9",
-        "players": [
-          "Kind0",
-          "Dragon",
-          "VLDN",
-          "Cjoffo",
-          "brutmonster"
-        ]
-      },
-      {
-        "position": "#70",
+        "position": "#74",
         "name": "LUNTIKI",
         "id": "14142",
         "link": "/team/14142/luntiki",
@@ -1047,12 +1106,12 @@
         ]
       },
       {
-        "position": "#71",
+        "position": "#75",
         "name": "Phantom",
         "id": "13173",
         "link": "/team/13173/phantom",
         "logo": "https://img-cdn.hltv.org/teamlogo/DzhUnKXRRy9yV2MILp29YH.png?ixlib=java-2.1.0&w=50&s=a856dc9cf0a2e9cb79c3166059885bed",
-        "points": "9",
+        "points": "8",
         "players": [
           "TMB",
           "nicoodoz",
@@ -1062,22 +1121,50 @@
         ]
       },
       {
-        "position": "#72",
-        "name": "BARCA",
-        "id": "14107",
-        "link": "/team/14107/barca",
-        "logo": "https://img-cdn.hltv.org/teamlogo/yKmeAPcrC8K0KTmxyD2Hu1.png?ixlib=java-2.1.0&w=50&s=1d078eb04f488f3dc987aecde0fdaf87",
+        "position": "#76",
+        "name": "BIG Academy",
+        "id": "10254",
+        "link": "/team/10254/big-academy",
+        "logo": "https://img-cdn.hltv.org/teamlogo/jn7TgPjiSMAbYk0jeHNMqq.png?ixlib=java-2.1.0&w=50&s=c2bb5f09f9a0823fbd63e3def8dcfe11",
         "points": "8",
         "players": [
-          "zmb",
-          "pancc",
-          "Alisson",
-          "happ",
-          "divine"
+          "Maden",
+          "prosus",
+          "doni",
+          "aZe",
+          "Hrdina"
         ]
       },
       {
-        "position": "#73",
+        "position": "#77",
+        "name": "PCIFIC",
+        "id": "13054",
+        "link": "/team/13054/pcific",
+        "logo": "https://img-cdn.hltv.org/teamlogo/ucoaKK-PQ_3K_dboEuYnto.png?ixlib=java-2.1.0&w=50&s=9b085fc0e9f7f653b58a194aca309be9",
+        "points": "8",
+        "players": [
+          "jresy",
+          "scolleN",
+          "lugseN",
+          "rim3",
+          "oyesil"
+        ]
+      },
+      {
+        "position": "#78",
+        "name": "Famalic\u00e3o",
+        "id": "13364",
+        "link": "/team/13364/famalico",
+        "logo": "https://img-cdn.hltv.org/teamlogo/nik7FOYWN7wLBcHyGlGqp5.png?ixlib=java-2.1.0&w=50&s=104dbf32c6f12fd06749ad34cbb2cd52",
+        "points": "8",
+        "players": [
+          "snapy",
+          "rafaxF",
+          "seabraez"
+        ]
+      },
+      {
+        "position": "#79",
         "name": "Enjoy",
         "id": "4246",
         "link": "/team/4246/enjoy",
@@ -1092,22 +1179,7 @@
         ]
       },
       {
-        "position": "#74",
-        "name": "BAKS",
-        "id": "11699",
-        "link": "/team/11699/baks",
-        "logo": "https://img-cdn.hltv.org/teamlogo/addrkF7msTiD-HdGMcCXbZ.png?ixlib=java-2.1.0&w=50&s=77c6157e0f8f6c0cc067dba37eb1110c",
-        "points": "7",
-        "players": [
-          "glowiing",
-          "Norwi",
-          "danistzz",
-          "whisper",
-          "turbo"
-        ]
-      },
-      {
-        "position": "#75",
+        "position": "#80",
         "name": "Galorys",
         "id": "12677",
         "link": "/team/12677/galorys",
@@ -1122,66 +1194,51 @@
         ]
       },
       {
-        "position": "#76",
-        "name": "Butterfly",
-        "id": "13908",
-        "link": "/team/13908/butterfly",
-        "logo": "https://img-cdn.hltv.org/teamlogo/hgDb3HGkIozP3l72DbEtpp.png?ixlib=java-2.1.0&w=50&s=fa2f5a7d8bad88a0e91b6b27c9d22a06",
+        "position": "#81",
+        "name": "Inner Circle Academy",
+        "id": "13681",
+        "link": "/team/13681/inner-circle-academy",
+        "logo": "https://img-cdn.hltv.org/teamlogo/xksn_MK8PKQ6ebZ0qXtXss.png?ixlib=java-2.1.0&w=50&s=0dc0a67c9e3dbe5f7e31f052b44d50f0",
         "points": "7",
         "players": [
-          "Forester",
-          "nitzie",
-          "Kurama",
-          "ayano"
+          "Flierax",
+          "3ippoch",
+          "NaYz",
+          "L1seYoung",
+          "Tamefear"
         ]
       },
       {
-        "position": "#77",
-        "name": "PURE",
-        "id": "13777",
-        "link": "/team/13777/pure",
-        "logo": "https://img-cdn.hltv.org/teamlogo/Djq1hZ4t4zziK0Wij3PvHM.png?ixlib=java-2.1.0&w=50&s=e581a94987f5319a5c971bc036581c7d",
+        "position": "#82",
+        "name": "EYEBALLERS",
+        "id": "11737",
+        "link": "/team/11737/eyeballers",
+        "logo": "https://img-cdn.hltv.org/teamlogo/3-Mfc-yWBTls8MPSEFhma5.png?invert=true&ixlib=java-2.1.0&sat=-100&w=50&s=2ffde3e377d01663937bf08b74d2057b",
         "points": "7",
         "players": [
-          "keen",
-          "mwlky",
-          "aNdu",
-          "Polbandana",
-          "tein"
+          "JW",
+          "KRIMZ",
+          "maxster",
+          "Ro1f"
         ]
       },
       {
-        "position": "#78",
-        "name": "PCIFIC",
-        "id": "13054",
-        "link": "/team/13054/pcific",
-        "logo": "https://img-cdn.hltv.org/teamlogo/ucoaKK-PQ_3K_dboEuYnto.png?ixlib=java-2.1.0&w=50&s=9b085fc0e9f7f653b58a194aca309be9",
+        "position": "#83",
+        "name": "Omega",
+        "id": "13479",
+        "link": "/team/13479/omega",
+        "logo": "https://img-cdn.hltv.org/teamlogo/Q9UB4lO8MMt_CQmtRkOKxQ.png?ixlib=java-2.1.0&w=50&s=aa17db8852f77ced212387620c9fef57",
         "points": "7",
         "players": [
-          "jresy",
-          "scolleN",
-          "lugseN",
-          "rim3",
-          "oyesil"
+          "def1zer",
+          "adai",
+          "Aldikon",
+          "Botpa1",
+          "dan4o"
         ]
       },
       {
-        "position": "#79",
-        "name": "INFINITE",
-        "id": "10823",
-        "link": "/team/10823/infinite",
-        "logo": "https://img-cdn.hltv.org/teamlogo/Bq4oCmwPwqkpV5XvHqmVhI.png?ixlib=java-2.1.0&w=50&s=16e18db9b1e19dc66aeed84ec4c6367e",
-        "points": "7",
-        "players": [
-          "ScrunK",
-          "Blytz",
-          "kyuubii",
-          "volt",
-          "sl3nd"
-        ]
-      },
-      {
-        "position": "#80",
+        "position": "#84",
         "name": "5star",
         "id": "13724",
         "link": "/team/13724/5star",
@@ -1196,22 +1253,21 @@
         ]
       },
       {
-        "position": "#81",
-        "name": "Acend",
-        "id": "13518",
-        "link": "/team/13518/acend",
-        "logo": "https://img-cdn.hltv.org/teamlogo/TslndPhDvsn1bLMdm1j2i6.png?ixlib=java-2.1.0&w=50&s=0b477b55a7781f7f9bd5278cd9714ca2",
+        "position": "#85",
+        "name": "INFINITE",
+        "id": "10823",
+        "link": "/team/10823/infinite",
+        "logo": "https://img-cdn.hltv.org/teamlogo/Bq4oCmwPwqkpV5XvHqmVhI.png?ixlib=java-2.1.0&w=50&s=16e18db9b1e19dc66aeed84ec4c6367e",
         "points": "7",
         "players": [
-          "SPELLAN",
-          "SHiPZ",
-          "REDSTAR",
-          "AwaykeN",
-          "Skrimo"
+          "Blytz",
+          "kyuubii",
+          "volt",
+          "sl3nd"
         ]
       },
       {
-        "position": "#82",
+        "position": "#86",
         "name": "Low Cortisol",
         "id": "14051",
         "link": "/team/14051/low-cortisol",
@@ -1226,21 +1282,20 @@
         ]
       },
       {
-        "position": "#83",
-        "name": "EYEBALLERS",
-        "id": "11737",
-        "link": "/team/11737/eyeballers",
-        "logo": "https://img-cdn.hltv.org/teamlogo/3-Mfc-yWBTls8MPSEFhma5.png?invert=true&ixlib=java-2.1.0&sat=-100&w=50&s=2ffde3e377d01663937bf08b74d2057b",
+        "position": "#87",
+        "name": "LFO 10",
+        "id": "14084",
+        "link": "/team/14084/lfo-10",
+        "logo": "/dynamic-svg/teamplaceholder?letter=L",
         "points": "6",
         "players": [
-          "JW",
-          "KRIMZ",
-          "maxster",
-          "Ro1f"
+          "dottie",
+          "flaw",
+          "dan1"
         ]
       },
       {
-        "position": "#84",
+        "position": "#88",
         "name": "Spirit Academy",
         "id": "7900",
         "link": "/team/7900/spirit-academy",
@@ -1254,7 +1309,37 @@
         ]
       },
       {
-        "position": "#85",
+        "position": "#89",
+        "name": "PURE",
+        "id": "13777",
+        "link": "/team/13777/pure",
+        "logo": "https://img-cdn.hltv.org/teamlogo/Djq1hZ4t4zziK0Wij3PvHM.png?ixlib=java-2.1.0&w=50&s=e581a94987f5319a5c971bc036581c7d",
+        "points": "6",
+        "players": [
+          "keen",
+          "mwlky",
+          "aNdu",
+          "Polbandana",
+          "tein"
+        ]
+      },
+      {
+        "position": "#90",
+        "name": "Acend",
+        "id": "13518",
+        "link": "/team/13518/acend",
+        "logo": "https://img-cdn.hltv.org/teamlogo/TslndPhDvsn1bLMdm1j2i6.png?ixlib=java-2.1.0&w=50&s=0b477b55a7781f7f9bd5278cd9714ca2",
+        "points": "6",
+        "players": [
+          "SPELLAN",
+          "SHiPZ",
+          "REDSTAR",
+          "AwaykeN",
+          "Skrimo"
+        ]
+      },
+      {
+        "position": "#91",
         "name": "MAYBE",
         "id": "13945",
         "link": "/team/13945/maybe",
@@ -1269,66 +1354,65 @@
         ]
       },
       {
-        "position": "#86",
-        "name": "OG",
-        "id": "10503",
-        "link": "/team/10503/og",
-        "logo": "https://img-cdn.hltv.org/teamlogo/DfvLcyBWZPzMcRRqzxUfqL.png?ixlib=java-2.1.0&w=50&s=91d21a528d5bd893fb659abfe7077d40",
+        "position": "#92",
+        "name": "Voca",
+        "id": "13499",
+        "link": "/team/13499/voca",
+        "logo": "https://img-cdn.hltv.org/teamlogo/1Z_CvAJE9Qb5h9WyIi1PoP.png?ixlib=java-2.1.0&w=50&s=fb5cc17a7e784c586e6adb2372583c34",
         "points": "6",
         "players": [
-          "bodyy",
-          "spooke",
-          "Ex3rcice",
-          "nut nut",
-          "Chucky"
+          "MarKE",
+          "junior",
+          "dare",
+          "snav"
         ]
       },
       {
-        "position": "#87",
-        "name": "Omega",
-        "id": "13479",
-        "link": "/team/13479/omega",
-        "logo": "https://img-cdn.hltv.org/teamlogo/Q9UB4lO8MMt_CQmtRkOKxQ.png?ixlib=java-2.1.0&w=50&s=aa17db8852f77ced212387620c9fef57",
+        "position": "#93",
+        "name": "Johnny Speeds",
+        "id": "12604",
+        "link": "/team/12604/johnny-speeds",
+        "logo": "https://img-cdn.hltv.org/teamlogo/Qmj_vOYob6-N4w0-MkiQhT.png?ixlib=java-2.1.0&w=50&s=1ac8b274e801c8c4b265b4fc3ea1900c",
         "points": "6",
         "players": [
-          "def1zer",
-          "adai",
-          "Aldikon",
-          "Botpa1",
-          "dan4o"
+          "draken",
+          "hampus",
+          "Svedjehed",
+          "bsover",
+          "dex"
         ]
       },
       {
-        "position": "#88",
-        "name": "LFO 10",
-        "id": "14084",
-        "link": "/team/14084/lfo-10",
-        "logo": "/dynamic-svg/teamplaceholder?letter=L",
+        "position": "#94",
+        "name": "Lazer Cats",
+        "id": "12087",
+        "link": "/team/12087/lazer-cats",
+        "logo": "https://img-cdn.hltv.org/teamlogo/WldQs3KiJJFmGzdeOdibuw.png?ixlib=java-2.1.0&w=50&s=995bcbd5b240788cce88d211d26a47b1",
         "points": "6",
         "players": [
-          "dottie",
-          "flaw",
-          "dan1",
-          "BRK"
+          "nikitea",
+          "Magic",
+          "Kiy0o",
+          "tripex17"
         ]
       },
       {
-        "position": "#89",
-        "name": "Inner Circle Academy",
-        "id": "13681",
-        "link": "/team/13681/inner-circle-academy",
-        "logo": "https://img-cdn.hltv.org/teamlogo/xksn_MK8PKQ6ebZ0qXtXss.png?ixlib=java-2.1.0&w=50&s=0dc0a67c9e3dbe5f7e31f052b44d50f0",
+        "position": "#95",
+        "name": "NEXVOID",
+        "id": "13667",
+        "link": "/team/13667/nexvoid",
+        "logo": "https://img-cdn.hltv.org/teamlogo/dtGHo6Ay84XO2R3eQTiwgA.png?ixlib=java-2.1.0&w=50&s=9d3b53b8688ae30a8c4557fa8d6dab61",
         "points": "6",
         "players": [
-          "Flierax",
-          "3ippoch",
-          "NaYz",
-          "L1seYoung",
-          "Tamefear"
+          "erkaSt",
+          "xerolte",
+          "MiQ",
+          "AccuracyTG",
+          "Zesta"
         ]
       },
       {
-        "position": "#90",
+        "position": "#96",
         "name": "Hacha",
         "id": "13722",
         "link": "/team/13722/hacha",
@@ -1343,7 +1427,7 @@
         ]
       },
       {
-        "position": "#91",
+        "position": "#97",
         "name": "alienn academy",
         "id": "14148",
         "link": "/team/14148/alienn-academy",
@@ -1358,284 +1442,7 @@
         ]
       },
       {
-        "position": "#92",
-        "name": "NEXVOID",
-        "id": "13667",
-        "link": "/team/13667/nexvoid",
-        "logo": "https://img-cdn.hltv.org/teamlogo/dtGHo6Ay84XO2R3eQTiwgA.png?ixlib=java-2.1.0&w=50&s=9d3b53b8688ae30a8c4557fa8d6dab61",
-        "points": "5",
-        "players": [
-          "erkaSt",
-          "xerolte",
-          "MiQ",
-          "AccuracyTG",
-          "Zesta"
-        ]
-      },
-      {
-        "position": "#93",
-        "name": "Noir Verse",
-        "id": "13877",
-        "link": "/team/13877/noir-verse",
-        "logo": "https://img-cdn.hltv.org/teamlogo/b-Io2gTRPLWPGCh3ZV8a_I.png?ixlib=java-2.1.0&w=50&s=0a149d61923d0b6f11979dddc4bdffb3",
-        "points": "5",
-        "players": [
-          "Naginat",
-          "Santuriano",
-          "kirxttu",
-          "xeNji",
-          "wh1temink"
-        ]
-      },
-      {
-        "position": "#94",
-        "name": "Galaxy",
-        "id": "12583",
-        "link": "/team/12583/galaxy",
-        "logo": "https://img-cdn.hltv.org/teamlogo/ZtDzON1Y9f3VzfEmtOKW6Q.png?ixlib=java-2.1.0&w=50&s=925dff71ad8d4593eb1aa9da0bb03a2a",
-        "points": "5",
-        "players": [
-          "Berzius",
-          "PoKe",
-          "Misterio",
-          "OniX",
-          "Gopster"
-        ]
-      },
-      {
-        "position": "#95",
-        "name": "Lunacy",
-        "id": "14124",
-        "link": "/team/14124/lunacy",
-        "logo": "https://img-cdn.hltv.org/teamlogo/fyMp_Z4JuU5p-fZUVPnKwx.png?ixlib=java-2.1.0&w=50&s=a553fde4cdaacb68c6d47bfb2c145e6c",
-        "points": "5",
-        "players": [
-          "1NVISIBLEE",
-          "xm1nd",
-          "z3ndeR",
-          "k4nfuz",
-          "saizius"
-        ]
-      },
-      {
-        "position": "#96",
-        "name": "Johnny Speeds",
-        "id": "12604",
-        "link": "/team/12604/johnny-speeds",
-        "logo": "https://img-cdn.hltv.org/teamlogo/Qmj_vOYob6-N4w0-MkiQhT.png?ixlib=java-2.1.0&w=50&s=1ac8b274e801c8c4b265b4fc3ea1900c",
-        "points": "5",
-        "players": [
-          "draken",
-          "hampus",
-          "Svedjehed",
-          "bsover",
-          "dex"
-        ]
-      },
-      {
-        "position": "#97",
-        "name": "DONSTU",
-        "id": "13714",
-        "link": "/team/13714/donstu",
-        "logo": "https://img-cdn.hltv.org/teamlogo/9ueb9xIjZJND19aXJ-02H-.png?ixlib=java-2.1.0&w=50&s=aafb584d0a8eee097f9129fe1b7602db",
-        "points": "5",
-        "players": [
-          "Due1yant",
-          "NeoLife",
-          "redzed",
-          "gleb86rus",
-          "phorate"
-        ]
-      },
-      {
         "position": "#98",
-        "name": "Balkan Outlaws",
-        "id": "14130",
-        "link": "/team/14130/balkan-outlaws",
-        "logo": "/dynamic-svg/teamplaceholder?letter=B",
-        "points": "5",
-        "players": [
-          "Ciocardau",
-          "d1maje",
-          "starplajerz",
-          "grecu"
-        ]
-      },
-      {
-        "position": "#99",
-        "name": "Voca",
-        "id": "13499",
-        "link": "/team/13499/voca",
-        "logo": "https://img-cdn.hltv.org/teamlogo/1Z_CvAJE9Qb5h9WyIi1PoP.png?ixlib=java-2.1.0&w=50&s=fb5cc17a7e784c586e6adb2372583c34",
-        "points": "5",
-        "players": [
-          "MarKE",
-          "junior",
-          "dare",
-          "snav"
-        ]
-      },
-      {
-        "position": "#100",
-        "name": "Avengers",
-        "id": "14172",
-        "link": "/team/14172/avengers",
-        "logo": "/dynamic-svg/teamplaceholder?letter=A",
-        "points": "5",
-        "players": [
-          "lan",
-          "ChildKing",
-          "Roninbaby",
-          "ProKiller",
-          "3gl"
-        ]
-      },
-      {
-        "position": "#101",
-        "name": "ex-INOX",
-        "id": "14116",
-        "link": "/team/14116/ex-inox",
-        "logo": "/dynamic-svg/teamplaceholder?letter=e",
-        "points": "5",
-        "players": [
-          "El1an",
-          "k0s",
-          "m1QUSE",
-          "finW"
-        ]
-      },
-      {
-        "position": "#102",
-        "name": "Famalic\u00e3o",
-        "id": "13364",
-        "link": "/team/13364/famalico",
-        "logo": "https://img-cdn.hltv.org/teamlogo/nik7FOYWN7wLBcHyGlGqp5.png?ixlib=java-2.1.0&w=50&s=104dbf32c6f12fd06749ad34cbb2cd52",
-        "points": "5",
-        "players": [
-          "snapy",
-          "rafaxF",
-          "seabraez"
-        ]
-      },
-      {
-        "position": "#103",
-        "name": "Procyon",
-        "id": "10997",
-        "link": "/team/10997/procyon",
-        "logo": "https://img-cdn.hltv.org/teamlogo/j3cZThec5Smnc2QLlkMZjX.png?ixlib=java-2.1.0&w=50&s=b90d609f9f63e6e1dcd8ef9772e7f92a",
-        "points": "5",
-        "players": [
-          "lenci",
-          "laser",
-          "pavv",
-          "MaxOff",
-          "next"
-        ]
-      },
-      {
-        "position": "#104",
-        "name": "ex-RUSTEC",
-        "id": "13901",
-        "link": "/team/13901/ex-rustec",
-        "logo": "/dynamic-svg/teamplaceholder?letter=e",
-        "points": "5",
-        "players": [
-          "Brilliance",
-          "youka",
-          "yiksrezo"
-        ]
-      },
-      {
-        "position": "#105",
-        "name": "BIG Academy",
-        "id": "10254",
-        "link": "/team/10254/big-academy",
-        "logo": "https://img-cdn.hltv.org/teamlogo/jn7TgPjiSMAbYk0jeHNMqq.png?ixlib=java-2.1.0&w=50&s=c2bb5f09f9a0823fbd63e3def8dcfe11",
-        "points": "5",
-        "players": [
-          "Maden",
-          "prosus",
-          "doni",
-          "aZe",
-          "Hrdina"
-        ]
-      },
-      {
-        "position": "#106",
-        "name": "The Last Resort",
-        "id": "6089",
-        "link": "/team/6089/the-last-resort",
-        "logo": "https://img-cdn.hltv.org/teamlogo/AI65hTB4kG_d6jJ8DiS4nZ.svg?ixlib=java-2.1.0&s=1bb2618494315b819daaf94547cca525",
-        "points": "5",
-        "players": [
-          "arTisT",
-          "Extinct",
-          "Girafffe",
-          "bevve",
-          "Vacancy"
-        ]
-      },
-      {
-        "position": "#107",
-        "name": "WBT",
-        "id": "13683",
-        "link": "/team/13683/wbt",
-        "logo": "https://img-cdn.hltv.org/teamlogo/_coqH_U02fBToVR-m_CKsU.png?ixlib=java-2.1.0&w=50&s=75768cd6a2752f22940f96c831bb31a6",
-        "points": "5",
-        "players": [
-          "Psycho",
-          "Smash",
-          "s4ltovsk1yy",
-          "DemQQ",
-          "tyr1k"
-        ]
-      },
-      {
-        "position": "#108",
-        "name": "LAG",
-        "id": "11955",
-        "link": "/team/11955/lag",
-        "logo": "https://img-cdn.hltv.org/teamlogo/W30xfG1IVIUuOJnlsxtHMG.png?ixlib=java-2.1.0&w=50&s=7b86122252f70538d55be737b7e80c50",
-        "points": "5",
-        "players": [
-          "djay",
-          "Cryptic",
-          "Bwills",
-          "SLIGHT",
-          "Sandman"
-        ]
-      },
-      {
-        "position": "#109",
-        "name": "Leo",
-        "id": "11446",
-        "link": "/team/11446/leo",
-        "logo": "https://img-cdn.hltv.org/teamlogo/8W-UeGbtwFEzEz0RiPxxLS.png?ixlib=java-2.1.0&w=50&s=8e4a2a65e1aed01c87c1f317a81366ce",
-        "points": "5",
-        "players": [
-          "drac",
-          "leen",
-          "next1me",
-          "aimy"
-        ]
-      },
-      {
-        "position": "#110",
-        "name": "Marsborne",
-        "id": "13124",
-        "link": "/team/13124/marsborne",
-        "logo": "https://img-cdn.hltv.org/teamlogo/s1nvkP0GnHTlIHagb0vOOB.png?ixlib=java-2.1.0&w=50&s=c1ef7f949e3b96760192f1eae0b0d31a",
-        "points": "5",
-        "players": [
-          "freshie",
-          "nicx",
-          "Grizz",
-          "ogwizard",
-          "WUMBO"
-        ]
-      },
-      {
-        "position": "#111",
         "name": "Illyrians",
         "id": "11719",
         "link": "/team/11719/illyrians",
@@ -1650,27 +1457,114 @@
         ]
       },
       {
-        "position": "#112",
-        "name": "NT",
-        "id": "14007",
-        "link": "/team/14007/nt",
-        "logo": "https://img-cdn.hltv.org/teamlogo/jYTlrh5Dt5JG1YcDk4JmLq.png?ixlib=java-2.1.0&w=50&s=6b3e5ef356b375b5d4db309fc9812d8f",
-        "points": "4",
+        "position": "#99",
+        "name": "Noir Verse",
+        "id": "13877",
+        "link": "/team/13877/noir-verse",
+        "logo": "https://img-cdn.hltv.org/teamlogo/b-Io2gTRPLWPGCh3ZV8a_I.png?ixlib=java-2.1.0&w=50&s=0a149d61923d0b6f11979dddc4bdffb3",
+        "points": "5",
         "players": [
-          "Woro2k",
-          "zogeN",
-          "fakerealityy",
-          "ta9z",
-          "Ryuzak1"
+          "Naginat",
+          "Santuriano",
+          "kirxttu",
+          "xeNji",
+          "wh1temink"
         ]
       },
       {
-        "position": "#113",
+        "position": "#100",
+        "name": "OG",
+        "id": "10503",
+        "link": "/team/10503/og",
+        "logo": "https://img-cdn.hltv.org/teamlogo/DfvLcyBWZPzMcRRqzxUfqL.png?ixlib=java-2.1.0&w=50&s=91d21a528d5bd893fb659abfe7077d40",
+        "points": "5",
+        "players": [
+          "Ex3rcice",
+          "nut nut",
+          "Chucky"
+        ]
+      },
+      {
+        "position": "#101",
+        "name": "Balkan Outlaws",
+        "id": "14130",
+        "link": "/team/14130/balkan-outlaws",
+        "logo": "/dynamic-svg/teamplaceholder?letter=B",
+        "points": "5",
+        "players": [
+          "Ciocardau",
+          "d1maje",
+          "starplajerz",
+          "grecu"
+        ]
+      },
+      {
+        "position": "#102",
+        "name": "Galaxy",
+        "id": "12583",
+        "link": "/team/12583/galaxy",
+        "logo": "https://img-cdn.hltv.org/teamlogo/ZtDzON1Y9f3VzfEmtOKW6Q.png?ixlib=java-2.1.0&w=50&s=925dff71ad8d4593eb1aa9da0bb03a2a",
+        "points": "5",
+        "players": [
+          "Berzius",
+          "PoKe",
+          "Misterio",
+          "OniX",
+          "Gopster"
+        ]
+      },
+      {
+        "position": "#103",
+        "name": "Lunacy",
+        "id": "14124",
+        "link": "/team/14124/lunacy",
+        "logo": "https://img-cdn.hltv.org/teamlogo/fyMp_Z4JuU5p-fZUVPnKwx.png?ixlib=java-2.1.0&w=50&s=a553fde4cdaacb68c6d47bfb2c145e6c",
+        "points": "5",
+        "players": [
+          "1NVISIBLEE",
+          "xm1nd",
+          "z3ndeR",
+          "k4nfuz",
+          "saizius"
+        ]
+      },
+      {
+        "position": "#104",
+        "name": "Marsborne",
+        "id": "13124",
+        "link": "/team/13124/marsborne",
+        "logo": "https://img-cdn.hltv.org/teamlogo/s1nvkP0GnHTlIHagb0vOOB.png?ixlib=java-2.1.0&w=50&s=c1ef7f949e3b96760192f1eae0b0d31a",
+        "points": "5",
+        "players": [
+          "freshie",
+          "nicx",
+          "Grizz",
+          "ogwizard",
+          "WUMBO"
+        ]
+      },
+      {
+        "position": "#105",
+        "name": "RBLS",
+        "id": "12642",
+        "link": "/team/12642/rbls",
+        "logo": "https://img-cdn.hltv.org/teamlogo/vfupmnriFumqC8u48wFIdm.png?ixlib=java-2.1.0&w=50&s=f88ee3468bbd8661c4d9e40b2eddda29",
+        "points": "5",
+        "players": [
+          "stadodo",
+          "arrozdoce",
+          "Icarus",
+          "Shr",
+          "aragornN"
+        ]
+      },
+      {
+        "position": "#106",
         "name": "XMETA",
         "id": "14103",
         "link": "/team/14103/xmeta",
         "logo": "/dynamic-svg/teamplaceholder?letter=X",
-        "points": "4",
+        "points": "5",
         "players": [
           "h1te",
           "sm3t",
@@ -1680,7 +1574,168 @@
         ]
       },
       {
+        "position": "#107",
+        "name": "LAG",
+        "id": "11955",
+        "link": "/team/11955/lag",
+        "logo": "https://img-cdn.hltv.org/teamlogo/W30xfG1IVIUuOJnlsxtHMG.png?ixlib=java-2.1.0&w=50&s=7b86122252f70538d55be737b7e80c50",
+        "points": "5",
+        "players": [
+          "djay",
+          "Cryptic",
+          "Bwills",
+          "SLIGHT",
+          "Sandman"
+        ]
+      },
+      {
+        "position": "#108",
+        "name": "Avengers",
+        "id": "14172",
+        "link": "/team/14172/avengers",
+        "logo": "/dynamic-svg/teamplaceholder?letter=A",
+        "points": "5",
+        "players": [
+          "lan",
+          "ChildKing",
+          "Roninbaby",
+          "ProKiller",
+          "3gl"
+        ]
+      },
+      {
+        "position": "#109",
+        "name": "ASTRAL",
+        "id": "13333",
+        "link": "/team/13333/astral",
+        "logo": "https://img-cdn.hltv.org/teamlogo/cep1rsT1ueXzsovbqAxK76.png?ixlib=java-2.1.0&w=50&s=50638f4d39d33d5e6eff0005372b36b8",
+        "points": "5",
+        "players": [
+          "Krad",
+          "gxx-",
+          "Boye",
+          "swiz",
+          "cej0t"
+        ]
+      },
+      {
+        "position": "#110",
+        "name": "ex-INOX",
+        "id": "14116",
+        "link": "/team/14116/ex-inox",
+        "logo": "/dynamic-svg/teamplaceholder?letter=e",
+        "points": "5",
+        "players": [
+          "El1an",
+          "k0s",
+          "m1QUSE",
+          "finW"
+        ]
+      },
+      {
+        "position": "#111",
+        "name": "DONSTU",
+        "id": "13714",
+        "link": "/team/13714/donstu",
+        "logo": "https://img-cdn.hltv.org/teamlogo/9ueb9xIjZJND19aXJ-02H-.png?ixlib=java-2.1.0&w=50&s=aafb584d0a8eee097f9129fe1b7602db",
+        "points": "5",
+        "players": [
+          "Due1yant",
+          "NeoLife",
+          "redzed",
+          "gleb86rus",
+          "phorate"
+        ]
+      },
+      {
+        "position": "#112",
+        "name": "Procyon",
+        "id": "10997",
+        "link": "/team/10997/procyon",
+        "logo": "https://img-cdn.hltv.org/teamlogo/j3cZThec5Smnc2QLlkMZjX.png?ixlib=java-2.1.0&w=50&s=b90d609f9f63e6e1dcd8ef9772e7f92a",
+        "points": "5",
+        "players": [
+          "lenci",
+          "laser",
+          "pavv",
+          "MaxOff",
+          "next"
+        ]
+      },
+      {
+        "position": "#113",
+        "name": "ex-RUSTEC",
+        "id": "13901",
+        "link": "/team/13901/ex-rustec",
+        "logo": "/dynamic-svg/teamplaceholder?letter=e",
+        "points": "5",
+        "players": [
+          "Brilliance",
+          "youka",
+          "yiksrezo"
+        ]
+      },
+      {
         "position": "#114",
+        "name": "NT",
+        "id": "14007",
+        "link": "/team/14007/nt",
+        "logo": "https://img-cdn.hltv.org/teamlogo/jYTlrh5Dt5JG1YcDk4JmLq.png?ixlib=java-2.1.0&w=50&s=6b3e5ef356b375b5d4db309fc9812d8f",
+        "points": "5",
+        "players": [
+          "Woro2k",
+          "zogeN",
+          "fakerealityy",
+          "ta9z",
+          "Ryuzak1"
+        ]
+      },
+      {
+        "position": "#115",
+        "name": "The Last Resort",
+        "id": "6089",
+        "link": "/team/6089/the-last-resort",
+        "logo": "https://img-cdn.hltv.org/teamlogo/AI65hTB4kG_d6jJ8DiS4nZ.svg?ixlib=java-2.1.0&s=1bb2618494315b819daaf94547cca525",
+        "points": "5",
+        "players": [
+          "arTisT",
+          "Extinct",
+          "Girafffe",
+          "bevve",
+          "Vacancy"
+        ]
+      },
+      {
+        "position": "#116",
+        "name": "Leo",
+        "id": "11446",
+        "link": "/team/11446/leo",
+        "logo": "https://img-cdn.hltv.org/teamlogo/8W-UeGbtwFEzEz0RiPxxLS.png?ixlib=java-2.1.0&w=50&s=8e4a2a65e1aed01c87c1f317a81366ce",
+        "points": "5",
+        "players": [
+          "drac",
+          "leen",
+          "next1me",
+          "aimy"
+        ]
+      },
+      {
+        "position": "#117",
+        "name": "Spectre",
+        "id": "14165",
+        "link": "/team/14165/spectre",
+        "logo": "https://img-cdn.hltv.org/teamlogo/gxtFf_cEES9AIy1_wMVY7D.png?ixlib=java-2.1.0&w=50&s=ff0633d0296fbf61f3de60762dcefdb0",
+        "points": "4",
+        "players": [
+          "Skejs",
+          "anber",
+          "sSen",
+          "bekker",
+          "Golle"
+        ]
+      },
+      {
+        "position": "#118",
         "name": "MOUZ NXT",
         "id": "11176",
         "link": "/team/11176/mouz-nxt",
@@ -1695,50 +1750,7 @@
         ]
       },
       {
-        "position": "#115",
-        "name": "9INE",
-        "id": "10278",
-        "link": "/team/10278/9ine",
-        "logo": "https://img-cdn.hltv.org/teamlogo/BGC4LXlC8s4W0xWyelk2BI.png?ixlib=java-2.1.0&w=50&s=9b131e9589738e2c66ad28f1c1ed1d4b",
-        "points": "4",
-        "players": [
-          "raalz",
-          "b1elany",
-          "flayy"
-        ]
-      },
-      {
-        "position": "#116",
-        "name": "RBLS",
-        "id": "12642",
-        "link": "/team/12642/rbls",
-        "logo": "https://img-cdn.hltv.org/teamlogo/vfupmnriFumqC8u48wFIdm.png?ixlib=java-2.1.0&w=50&s=f88ee3468bbd8661c4d9e40b2eddda29",
-        "points": "4",
-        "players": [
-          "stadodo",
-          "arrozdoce",
-          "Icarus",
-          "Shr",
-          "aragornN"
-        ]
-      },
-      {
-        "position": "#117",
-        "name": "Spectre",
-        "id": "14165",
-        "link": "/team/14165/spectre",
-        "logo": "https://img-cdn.hltv.org/teamlogo/_mJGRx_orzYJ1isklU3RyZ.png?ixlib=java-2.1.0&w=50&s=568235c8dae6a925f5325dd76d5890ba",
-        "points": "4",
-        "players": [
-          "Skejs",
-          "anber",
-          "sSen",
-          "bekker",
-          "Golle"
-        ]
-      },
-      {
-        "position": "#118",
+        "position": "#119",
         "name": "Toobisie",
         "id": "13993",
         "link": "/team/13993/toobisie",
@@ -1753,22 +1765,50 @@
         ]
       },
       {
-        "position": "#119",
-        "name": "Monte",
-        "id": "11811",
-        "link": "/team/11811/monte",
-        "logo": "https://img-cdn.hltv.org/teamlogo/2tc9n4fHkiRIX2FiJSkhgt.png?ixlib=java-2.1.0&w=50&s=7334ef0dd24ba5349b404dfd0e8c6148",
+        "position": "#120",
+        "name": "6yuBoJlbl",
+        "id": "14079",
+        "link": "/team/14079/6yubojlbl",
+        "logo": "https://img-cdn.hltv.org/teamlogo/Cv0OeT-3Hqb0_tbi5CQe5r.png?ixlib=java-2.1.0&w=50&s=eb49fe140e0cb440e5489b235297c90d",
         "points": "4",
         "players": [
-          "mantuu",
-          "sdy",
-          "br0",
-          "CYPHER",
-          "St0m4k"
+          "ICY",
+          "Pump",
+          "stratefly"
         ]
       },
       {
-        "position": "#120",
+        "position": "#121",
+        "name": "ZOTIX",
+        "id": "13797",
+        "link": "/team/13797/zotix",
+        "logo": "https://img-cdn.hltv.org/teamlogo/5_ylw7ZOs7c_SAyEg3Qp7V.png?invert=true&ixlib=java-2.1.0&sat=-100&w=50&s=988456843405a7cc93a101b86194d993",
+        "points": "4",
+        "players": [
+          "byr9",
+          "EsD",
+          "n1neteenn",
+          "flee",
+          "certa1n"
+        ]
+      },
+      {
+        "position": "#122",
+        "name": "ABT",
+        "id": "12693",
+        "link": "/team/12693/abt",
+        "logo": "https://img-cdn.hltv.org/teamlogo/WBgoSZFZAQ2AL4CktQC6_T.png?ixlib=java-2.1.0&w=50&s=82ad192d61f042eeffe9b9fb17fb015d",
+        "points": "4",
+        "players": [
+          "BeiranZz",
+          "Ruy2k",
+          "ThozoR",
+          "hK",
+          "blaze"
+        ]
+      },
+      {
+        "position": "#123",
         "name": "Abyssal",
         "id": "13686",
         "link": "/team/13686/abyssal",
@@ -1782,7 +1822,7 @@
         ]
       },
       {
-        "position": "#121",
+        "position": "#124",
         "name": "The Huns",
         "id": "12510",
         "link": "/team/12510/the-huns",
@@ -1797,21 +1837,7 @@
         ]
       },
       {
-        "position": "#122",
-        "name": "Drama",
-        "id": "13704",
-        "link": "/team/13704/drama",
-        "logo": "https://img-cdn.hltv.org/teamlogo/J0n3Qe1dF_JXSikg6Wu7Vd.png?ixlib=java-2.1.0&w=50&s=87cb2bf8d200ac68215e1d7ebfb57de5",
-        "points": "4",
-        "players": [
-          "andr1x",
-          "Frip",
-          "DEPRESHN",
-          "choiv7"
-        ]
-      },
-      {
-        "position": "#123",
+        "position": "#125",
         "name": "WW",
         "id": "12967",
         "link": "/team/12967/ww",
@@ -1825,7 +1851,36 @@
         ]
       },
       {
-        "position": "#124",
+        "position": "#126",
+        "name": "Drama",
+        "id": "13704",
+        "link": "/team/13704/drama",
+        "logo": "https://img-cdn.hltv.org/teamlogo/J0n3Qe1dF_JXSikg6Wu7Vd.png?ixlib=java-2.1.0&w=50&s=87cb2bf8d200ac68215e1d7ebfb57de5",
+        "points": "4",
+        "players": [
+          "andr1x",
+          "Frip",
+          "DEPRESHN",
+          "choiv7"
+        ]
+      },
+      {
+        "position": "#127",
+        "name": "VP.Prodigy",
+        "id": "10864",
+        "link": "/team/10864/vpprodigy",
+        "logo": "https://img-cdn.hltv.org/teamlogo/XeVFqoxRuwHgJKTL-BJfzH.png?ixlib=java-2.1.0&w=50&s=52dd4939e8b867d2e6778997cb0136a0",
+        "points": "4",
+        "players": [
+          "TriBorgg1",
+          "rokilan",
+          "fudzhy",
+          "Swem",
+          "dep999"
+        ]
+      },
+      {
+        "position": "#128",
         "name": "Turma do Pagode",
         "id": "9686",
         "link": "/team/9686/turma-do-pagode",
@@ -1840,22 +1895,22 @@
         ]
       },
       {
-        "position": "#125",
-        "name": "Honv\u00e9d",
-        "id": "11110",
-        "link": "/team/11110/honvd",
-        "logo": "https://img-cdn.hltv.org/teamlogo/GRDCTjbpIWDj6cS-k5j69x.png?ixlib=java-2.1.0&w=50&s=9eeb2cd0832ec343547466896a0b8f89",
+        "position": "#129",
+        "name": "megoshort",
+        "id": "11018",
+        "link": "/team/11018/megoshort",
+        "logo": "https://img-cdn.hltv.org/teamlogo/KZxIFGye1KNVn7Q6Zt6hiV.png?ixlib=java-2.1.0&w=50&s=55ddac5f2aaddb4510f3dad57779c859",
         "points": "4",
         "players": [
-          "1NSERT2",
-          "esor",
-          "noleN",
-          "marTineZ",
-          "zs0lt1"
+          "robiin",
+          "jayzaR",
+          "Siz",
+          "zen",
+          "Twinkey"
         ]
       },
       {
-        "position": "#126",
+        "position": "#130",
         "name": "Off Chops",
         "id": "14095",
         "link": "/team/14095/off-chops",
@@ -1869,7 +1924,7 @@
         ]
       },
       {
-        "position": "#127",
+        "position": "#131",
         "name": "AXORFY",
         "id": "14129",
         "link": "/team/14129/axorfy",
@@ -1884,21 +1939,36 @@
         ]
       },
       {
-        "position": "#128",
-        "name": "Phantom Academy",
-        "id": "13766",
-        "link": "/team/13766/phantom-academy",
-        "logo": "https://img-cdn.hltv.org/teamlogo/1-ndJrd3Y-vYo3AYM1HywD.png?invert=true&ixlib=java-2.1.0&sat=-100&w=50&s=1c3d4a2021cea1c8a6d2384310747363",
+        "position": "#132",
+        "name": "mellren",
+        "id": "13759",
+        "link": "/team/13759/mellren",
+        "logo": "https://img-cdn.hltv.org/teamlogo/XoPLNSnX1gDDBGnI5BKYK2.png?ixlib=java-2.1.0&w=50&s=c9e8528ba9162307ea4cdeb98994b83f",
         "points": "3",
         "players": [
-          "Ayteel",
-          "kalyambys",
-          "Dr3nquu",
-          "La1roN"
+          "menddel",
+          "mdl",
+          "shootic",
+          "Maksilvl"
         ]
       },
       {
-        "position": "#129",
+        "position": "#133",
+        "name": "Fire Flux",
+        "id": "12960",
+        "link": "/team/12960/fire-flux",
+        "logo": "https://img-cdn.hltv.org/teamlogo/dEkPG3QFLGo6xl9DtGPsm2.png?ixlib=java-2.1.0&w=50&s=9a9c4eeb77fd921baa804a425d4e2825",
+        "points": "3",
+        "players": [
+          "Cizzx",
+          "Quality",
+          "zer0UKY",
+          "xEternaLxx",
+          "zemix"
+        ]
+      },
+      {
+        "position": "#134",
         "name": "DETONATE",
         "id": "11336",
         "link": "/team/11336/detonate",
@@ -1913,51 +1983,35 @@
         ]
       },
       {
-        "position": "#130",
-        "name": "mellren",
-        "id": "13759",
-        "link": "/team/13759/mellren",
-        "logo": "https://img-cdn.hltv.org/teamlogo/XoPLNSnX1gDDBGnI5BKYK2.png?ixlib=java-2.1.0&w=50&s=c9e8528ba9162307ea4cdeb98994b83f",
+        "position": "#135",
+        "name": "MASONIC",
+        "id": "10867",
+        "link": "/team/10867/masonic",
+        "logo": "https://img-cdn.hltv.org/teamlogo/LXy16DLCLqmbZWSr4RxeQu.svg?ixlib=java-2.1.0&s=dcd79250b3b5e2e757a89b7c27c6770d",
         "points": "3",
         "players": [
-          "menddel",
-          "mdl",
-          "shootic",
-          "Maksilvl"
+          "b0RUP",
+          "kralle",
+          "Bukhavez",
+          "Botman"
         ]
       },
       {
-        "position": "#131",
-        "name": "TrafficPills",
-        "id": "13981",
-        "link": "/team/13981/trafficpills",
-        "logo": "https://img-cdn.hltv.org/teamlogo/ueXkj8blbE1QYVITqmtsPY.png?ixlib=java-2.1.0&w=50&s=61344e550b98a7567cb9f7c974b69a09",
+        "position": "#136",
+        "name": "Honv\u00e9d",
+        "id": "11110",
+        "link": "/team/11110/honvd",
+        "logo": "https://img-cdn.hltv.org/teamlogo/GRDCTjbpIWDj6cS-k5j69x.png?ixlib=java-2.1.0&w=50&s=9eeb2cd0832ec343547466896a0b8f89",
         "points": "3",
         "players": [
-          "F1n3tw",
-          "MoWeL",
-          "Minor",
-          "KENHY",
-          "GREATEST"
+          "esor",
+          "noleN",
+          "marTineZ",
+          "zs0lt1"
         ]
       },
       {
-        "position": "#132",
-        "name": "megoshort",
-        "id": "11018",
-        "link": "/team/11018/megoshort",
-        "logo": "https://img-cdn.hltv.org/teamlogo/KZxIFGye1KNVn7Q6Zt6hiV.png?ixlib=java-2.1.0&w=50&s=55ddac5f2aaddb4510f3dad57779c859",
-        "points": "3",
-        "players": [
-          "robiin",
-          "jayzaR",
-          "Siz",
-          "zen",
-          "Twinkey"
-        ]
-      },
-      {
-        "position": "#133",
+        "position": "#137",
         "name": "SAW Youngsters",
         "id": "11248",
         "link": "/team/11248/saw-youngsters",
@@ -1971,7 +2025,7 @@
         ]
       },
       {
-        "position": "#134",
+        "position": "#138",
         "name": "Rooster",
         "id": "9881",
         "link": "/team/9881/rooster",
@@ -1985,21 +2039,7 @@
         ]
       },
       {
-        "position": "#135",
-        "name": "EAC",
-        "id": "13838",
-        "link": "/team/13838/eac",
-        "logo": "https://img-cdn.hltv.org/teamlogo/V8KU6EhQyVGQatWSgmYj0V.png?ixlib=java-2.1.0&w=50&s=2c6d80d65e0de648c25217065446c2f9",
-        "points": "3",
-        "players": [
-          "Viggo",
-          "stesso",
-          "ETYYY",
-          "Fallis"
-        ]
-      },
-      {
-        "position": "#136",
+        "position": "#139",
         "name": "Glitch",
         "id": "14077",
         "link": "/team/14077/glitch",
@@ -2014,22 +2054,7 @@
         ]
       },
       {
-        "position": "#137",
-        "name": "ABT",
-        "id": "12693",
-        "link": "/team/12693/abt",
-        "logo": "https://img-cdn.hltv.org/teamlogo/WBgoSZFZAQ2AL4CktQC6_T.png?ixlib=java-2.1.0&w=50&s=82ad192d61f042eeffe9b9fb17fb015d",
-        "points": "3",
-        "players": [
-          "BeiranZz",
-          "Ruy2k",
-          "ThozoR",
-          "hK",
-          "blaze"
-        ]
-      },
-      {
-        "position": "#138",
+        "position": "#140",
         "name": "regain",
         "id": "12554",
         "link": "/team/12554/regain",
@@ -2044,7 +2069,22 @@
         ]
       },
       {
-        "position": "#139",
+        "position": "#141",
+        "name": "TrafficPills",
+        "id": "13981",
+        "link": "/team/13981/trafficpills",
+        "logo": "https://img-cdn.hltv.org/teamlogo/ueXkj8blbE1QYVITqmtsPY.png?ixlib=java-2.1.0&w=50&s=61344e550b98a7567cb9f7c974b69a09",
+        "points": "3",
+        "players": [
+          "F1n3tw",
+          "MoWeL",
+          "Minor",
+          "KENHY",
+          "GREATEST"
+        ]
+      },
+      {
+        "position": "#142",
         "name": "Lavked",
         "id": "12609",
         "link": "/team/12609/lavked",
@@ -2058,7 +2098,22 @@
         ]
       },
       {
-        "position": "#140",
+        "position": "#143",
+        "name": "Lilmix",
+        "id": "9735",
+        "link": "/team/9735/lilmix",
+        "logo": "https://img-cdn.hltv.org/teamlogo/PivV1r_I1_8u2BoxMyd4zH.svg?ixlib=java-2.1.0&s=b11d58720f2279be14920d45887bb9dd",
+        "points": "3",
+        "players": [
+          "Wonder",
+          "p1ke",
+          "macke",
+          "chucker",
+          "Tqezo"
+        ]
+      },
+      {
+        "position": "#144",
         "name": "QUAZAR",
         "id": "11312",
         "link": "/team/11312/quazar",
@@ -2073,7 +2128,7 @@
         ]
       },
       {
-        "position": "#141",
+        "position": "#145",
         "name": "ex-ENCE",
         "id": "13749",
         "link": "/team/13749/ex-ence",
@@ -2088,7 +2143,22 @@
         ]
       },
       {
-        "position": "#142",
+        "position": "#146",
+        "name": "Saint Sinners",
+        "id": "13998",
+        "link": "/team/13998/saint-sinners",
+        "logo": "/dynamic-svg/teamplaceholder?letter=S",
+        "points": "3",
+        "players": [
+          "pavlysha666",
+          "notorious",
+          "halfjix",
+          "iRV1NG",
+          "0xyj1n"
+        ]
+      },
+      {
+        "position": "#147",
         "name": "IC Prospect",
         "id": "14152",
         "link": "/team/14152/ic-prospect",
@@ -2103,22 +2173,7 @@
         ]
       },
       {
-        "position": "#143",
-        "name": "Overtake Sector",
-        "id": "13855",
-        "link": "/team/13855/overtake-sector",
-        "logo": "https://img-cdn.hltv.org/teamlogo/VdRzYYxYU4tQuLTPJXud9C.png?ixlib=java-2.1.0&w=50&s=504457aaa043dea7ccd7ae30f0f270b4",
-        "points": "3",
-        "players": [
-          "intra",
-          "Umar",
-          "LEARSI",
-          "jason",
-          "Peeping"
-        ]
-      },
-      {
-        "position": "#144",
+        "position": "#148",
         "name": "B8 Academy",
         "id": "13732",
         "link": "/team/13732/b8-academy",
@@ -2133,34 +2188,7 @@
         ]
       },
       {
-        "position": "#145",
-        "name": "Lazer Cats",
-        "id": "12087",
-        "link": "/team/12087/lazer-cats",
-        "logo": "https://img-cdn.hltv.org/teamlogo/WldQs3KiJJFmGzdeOdibuw.png?ixlib=java-2.1.0&w=50&s=995bcbd5b240788cce88d211d26a47b1",
-        "points": "3",
-        "players": [
-          "nikitea",
-          "Magic",
-          "Kiy0o",
-          "tripex17"
-        ]
-      },
-      {
-        "position": "#146",
-        "name": "6yuBoJlbl",
-        "id": "14079",
-        "link": "/team/14079/6yubojlbl",
-        "logo": "https://img-cdn.hltv.org/teamlogo/Cv0OeT-3Hqb0_tbi5CQe5r.png?ixlib=java-2.1.0&w=50&s=eb49fe140e0cb440e5489b235297c90d",
-        "points": "3",
-        "players": [
-          "ICY",
-          "Pump",
-          "stratefly"
-        ]
-      },
-      {
-        "position": "#147",
+        "position": "#149",
         "name": "PsychoFace",
         "id": "13799",
         "link": "/team/13799/psychoface",
@@ -2173,7 +2201,7 @@
         ]
       },
       {
-        "position": "#148",
+        "position": "#150",
         "name": "Ryvex",
         "id": "13974",
         "link": "/team/13974/ryvex",
@@ -2188,22 +2216,7 @@
         ]
       },
       {
-        "position": "#149",
-        "name": "Ground Zero",
-        "id": "8536",
-        "link": "/team/8536/ground-zero",
-        "logo": "https://img-cdn.hltv.org/teamlogo/rGAB_PzwZbvmNy3V8Xrven.png?ixlib=java-2.1.0&w=50&s=09d53655350132af167d0b5471525cd0",
-        "points": "3",
-        "players": [
-          "apocdud",
-          "hazr",
-          "sliimey",
-          "Omichella",
-          "vision"
-        ]
-      },
-      {
-        "position": "#150",
+        "position": "#151",
         "name": "Elusive",
         "id": "13988",
         "link": "/team/13988/elusive",
@@ -2218,7 +2231,20 @@
         ]
       },
       {
-        "position": "#151",
+        "position": "#152",
+        "name": "REVENIX",
+        "id": "13960",
+        "link": "/team/13960/revenix",
+        "logo": "/dynamic-svg/teamplaceholder?letter=R",
+        "points": "3",
+        "players": [
+          "f0rtuna",
+          "petroWUR",
+          "sickaf"
+        ]
+      },
+      {
+        "position": "#153",
         "name": "Revise",
         "id": "13971",
         "link": "/team/13971/revise",
@@ -2233,7 +2259,7 @@
         ]
       },
       {
-        "position": "#152",
+        "position": "#154",
         "name": "Orda",
         "id": "13927",
         "link": "/team/13927/orda",
@@ -2248,7 +2274,21 @@
         ]
       },
       {
-        "position": "#153",
+        "position": "#155",
+        "name": "NAVI Junior",
+        "id": "10371",
+        "link": "/team/10371/navi-junior",
+        "logo": "https://img-cdn.hltv.org/teamlogo/v6HtbTihf7xoHF1YlAkJ87.svg?ixlib=java-2.1.0&s=42241b88f4ecffaba7cf57c937236809",
+        "points": "2",
+        "players": [
+          "MahaR",
+          "FAZERY",
+          "skizzyee",
+          "kodak"
+        ]
+      },
+      {
+        "position": "#156",
         "name": "RUSH",
         "id": "13907",
         "link": "/team/13907/rush",
@@ -2263,107 +2303,7 @@
         ]
       },
       {
-        "position": "#154",
-        "name": "ZOTIX",
-        "id": "13797",
-        "link": "/team/13797/zotix",
-        "logo": "https://img-cdn.hltv.org/teamlogo/5_ylw7ZOs7c_SAyEg3Qp7V.png?invert=true&ixlib=java-2.1.0&sat=-100&w=50&s=988456843405a7cc93a101b86194d993",
-        "points": "2",
-        "players": [
-          "byr9",
-          "EsD",
-          "n1neteenn",
-          "flee",
-          "certa1n"
-        ]
-      },
-      {
-        "position": "#155",
-        "name": "Kaleido",
-        "id": "13331",
-        "link": "/team/13331/kaleido",
-        "logo": "https://img-cdn.hltv.org/teamlogo/7CqKzJ3jTU826IibHi_a5z.png?ixlib=java-2.1.0&w=50&s=e2ee54f65106fe1152c00c974c27505e",
-        "points": "2",
-        "players": [
-          "SPine",
-          "rage",
-          "chuzhongT",
-          "expSasiKi",
-          "suki"
-        ]
-      },
-      {
-        "position": "#156",
-        "name": "Lilmix",
-        "id": "9735",
-        "link": "/team/9735/lilmix",
-        "logo": "https://img-cdn.hltv.org/teamlogo/PivV1r_I1_8u2BoxMyd4zH.svg?ixlib=java-2.1.0&s=b11d58720f2279be14920d45887bb9dd",
-        "points": "2",
-        "players": [
-          "Wonder",
-          "p1ke",
-          "macke",
-          "chucker",
-          "Tqezo"
-        ]
-      },
-      {
         "position": "#157",
-        "name": "VELQOR",
-        "id": "14174",
-        "link": "/team/14174/velqor",
-        "logo": "/dynamic-svg/teamplaceholder?letter=V",
-        "points": "2",
-        "players": [
-          "pavlysha666",
-          "notorious",
-          "halfjix",
-          "iRV1NG"
-        ]
-      },
-      {
-        "position": "#158",
-        "name": "Walczaki",
-        "id": "13808",
-        "link": "/team/13808/walczaki",
-        "logo": "https://img-cdn.hltv.org/teamlogo/7J1EJEnAG7-_sekQrIc_8E.png?ixlib=java-2.1.0&w=50&s=8984799e60101fff9a9c9edd76cc50df",
-        "points": "2",
-        "players": [
-          "reiko",
-          "bajmi",
-          "olimp",
-          "sNx"
-        ]
-      },
-      {
-        "position": "#159",
-        "name": "XI",
-        "id": "8947",
-        "link": "/team/8947/xi",
-        "logo": "https://img-cdn.hltv.org/teamlogo/qBc1ssvHVMVpq46K-Egv4R.png?ixlib=java-2.1.0&w=50&s=aa0dd768095adde747b3575a278e5ea3",
-        "points": "2",
-        "players": [
-          "Avou",
-          "Jiace",
-          "emili0",
-          "Egelund"
-        ]
-      },
-      {
-        "position": "#160",
-        "name": "ALKA",
-        "id": "13756",
-        "link": "/team/13756/alka",
-        "logo": "https://img-cdn.hltv.org/teamlogo/ZVjnHx9996Pt7TIeUzyD_9.png?ixlib=java-2.1.0&w=50&s=4f480a3245f489efeac12fd660d4e520",
-        "points": "2",
-        "players": [
-          "proSHOW",
-          "vinaabEAST",
-          "cerolzin"
-        ]
-      },
-      {
-        "position": "#161",
         "name": "GenOne",
         "id": "11609",
         "link": "/team/11609/genone",
@@ -2378,49 +2318,36 @@
         ]
       },
       {
-        "position": "#162",
-        "name": "KUUSAMO",
-        "id": "13745",
-        "link": "/team/13745/kuusamo",
-        "logo": "https://img-cdn.hltv.org/teamlogo/X0Pk9NTPK0ashhsvRFIfMN.png?ixlib=java-2.1.0&w=50&s=3e794e51d67cc7c19373350f6e5d7154",
+        "position": "#158",
+        "name": "HAVU",
+        "id": "7865",
+        "link": "/team/7865/havu",
+        "logo": "https://img-cdn.hltv.org/teamlogo/_bpWybCQhDRnPq8Z2ZYO5h.png?ixlib=java-2.1.0&w=50&s=2e3c9e1a0a833d4d92ce10ec8adddf00",
         "points": "2",
         "players": [
-          "rbm",
-          "osku",
-          "epik"
+          "Alxc",
+          "p3kko",
+          "ottob",
+          "8Juho8"
         ]
       },
       {
-        "position": "#163",
-        "name": "Prestige",
-        "id": "13159",
-        "link": "/team/13159/prestige",
-        "logo": "https://img-cdn.hltv.org/teamlogo/LsfU1sYlLVaPls3d21lLuU.png?ixlib=java-2.1.0&w=50&s=35fa313eac1111bbbb40a8d028124525",
+        "position": "#159",
+        "name": "Kaleido",
+        "id": "13331",
+        "link": "/team/13331/kaleido",
+        "logo": "https://img-cdn.hltv.org/teamlogo/7CqKzJ3jTU826IibHi_a5z.png?ixlib=java-2.1.0&w=50&s=e2ee54f65106fe1152c00c974c27505e",
         "points": "2",
         "players": [
-          "fejtZ",
-          "oopee",
-          "Jelo",
-          "N4XX1S"
+          "SPine",
+          "rage",
+          "chuzhongT",
+          "expSasiKi",
+          "suki"
         ]
       },
       {
-        "position": "#164",
-        "name": "Morningstar",
-        "id": "13602",
-        "link": "/team/13602/morningstar",
-        "logo": "https://img-cdn.hltv.org/teamlogo/fSc8yuspcMAlV0G-AYk6sH.png?ixlib=java-2.1.0&w=50&s=f074ee1af04d3c36a2b9af3a839a61fd",
-        "points": "2",
-        "players": [
-          "Freeman",
-          "buster",
-          "kenz1",
-          "fineshine52",
-          "Apraki"
-        ]
-      },
-      {
-        "position": "#165",
+        "position": "#160",
         "name": "Iowa Stormboar",
         "id": "13857",
         "link": "/team/13857/iowa-stormboar",
@@ -2435,7 +2362,106 @@
         ]
       },
       {
+        "position": "#161",
+        "name": "Ground Zero",
+        "id": "8536",
+        "link": "/team/8536/ground-zero",
+        "logo": "https://img-cdn.hltv.org/teamlogo/rGAB_PzwZbvmNy3V8Xrven.png?ixlib=java-2.1.0&w=50&s=09d53655350132af167d0b5471525cd0",
+        "points": "2",
+        "players": [
+          "apocdud",
+          "hazr",
+          "sliimey",
+          "Omichella",
+          "vision"
+        ]
+      },
+      {
+        "position": "#162",
+        "name": "Walczaki",
+        "id": "13808",
+        "link": "/team/13808/walczaki",
+        "logo": "https://img-cdn.hltv.org/teamlogo/7J1EJEnAG7-_sekQrIc_8E.png?ixlib=java-2.1.0&w=50&s=8984799e60101fff9a9c9edd76cc50df",
+        "points": "2",
+        "players": [
+          "reiko",
+          "bajmi",
+          "olimp",
+          "sNx"
+        ]
+      },
+      {
+        "position": "#163",
+        "name": "XI",
+        "id": "8947",
+        "link": "/team/8947/xi",
+        "logo": "https://img-cdn.hltv.org/teamlogo/qBc1ssvHVMVpq46K-Egv4R.png?ixlib=java-2.1.0&w=50&s=aa0dd768095adde747b3575a278e5ea3",
+        "points": "2",
+        "players": [
+          "Avou",
+          "Jiace",
+          "emili0",
+          "Egelund"
+        ]
+      },
+      {
+        "position": "#164",
+        "name": "ALKA",
+        "id": "13756",
+        "link": "/team/13756/alka",
+        "logo": "https://img-cdn.hltv.org/teamlogo/ZVjnHx9996Pt7TIeUzyD_9.png?ixlib=java-2.1.0&w=50&s=4f480a3245f489efeac12fd660d4e520",
+        "points": "2",
+        "players": [
+          "proSHOW",
+          "vinaabEAST",
+          "cerolzin"
+        ]
+      },
+      {
+        "position": "#165",
+        "name": "Without a Roof",
+        "id": "6914",
+        "link": "/team/6914/without-a-roof",
+        "logo": "https://img-cdn.hltv.org/teamlogo/hdZG8cLvx9zT18jobxu9Ga.svg?ixlib=java-2.1.0&s=224c98691ff7f19deb17625ede478be1",
+        "points": "2",
+        "players": [
+          "autimatic",
+          "Stewie2K",
+          "Brehze",
+          "oSee"
+        ]
+      },
+      {
         "position": "#166",
+        "name": "Prestige",
+        "id": "13159",
+        "link": "/team/13159/prestige",
+        "logo": "https://img-cdn.hltv.org/teamlogo/LsfU1sYlLVaPls3d21lLuU.png?ixlib=java-2.1.0&w=50&s=35fa313eac1111bbbb40a8d028124525",
+        "points": "2",
+        "players": [
+          "fejtZ",
+          "oopee",
+          "Jelo",
+          "N4XX1S"
+        ]
+      },
+      {
+        "position": "#167",
+        "name": "Morningstar",
+        "id": "13602",
+        "link": "/team/13602/morningstar",
+        "logo": "https://img-cdn.hltv.org/teamlogo/fSc8yuspcMAlV0G-AYk6sH.png?ixlib=java-2.1.0&w=50&s=f074ee1af04d3c36a2b9af3a839a61fd",
+        "points": "2",
+        "players": [
+          "Freeman",
+          "buster",
+          "kenz1",
+          "fineshine52",
+          "Apraki"
+        ]
+      },
+      {
+        "position": "#168",
         "name": "Vexar",
         "id": "13761",
         "link": "/team/13761/vexar",
@@ -2449,21 +2475,7 @@
         ]
       },
       {
-        "position": "#167",
-        "name": "MASONIC",
-        "id": "10867",
-        "link": "/team/10867/masonic",
-        "logo": "https://img-cdn.hltv.org/teamlogo/LXy16DLCLqmbZWSr4RxeQu.svg?ixlib=java-2.1.0&s=dcd79250b3b5e2e757a89b7c27c6770d",
-        "points": "2",
-        "players": [
-          "b0RUP",
-          "kralle",
-          "Bukhavez",
-          "Botman"
-        ]
-      },
-      {
-        "position": "#168",
+        "position": "#169",
         "name": "ARCRED",
         "id": "10459",
         "link": "/team/10459/arcred",
@@ -2478,7 +2490,7 @@
         ]
       },
       {
-        "position": "#169",
+        "position": "#170",
         "name": "Bushido Wildcats",
         "id": "13281",
         "link": "/team/13281/bushido-wildcats",
@@ -2492,7 +2504,7 @@
         ]
       },
       {
-        "position": "#170",
+        "position": "#171",
         "name": "Rune Eaters",
         "id": "12194",
         "link": "/team/12194/rune-eaters",
@@ -2507,7 +2519,7 @@
         ]
       },
       {
-        "position": "#171",
+        "position": "#172",
         "name": "Martians",
         "id": "13230",
         "link": "/team/13230/martians",
@@ -2519,21 +2531,6 @@
           "pazini",
           "ght",
           "fhz"
-        ]
-      },
-      {
-        "position": "#172",
-        "name": "Without a Roof",
-        "id": "6914",
-        "link": "/team/6914/without-a-roof",
-        "logo": "https://img-cdn.hltv.org/teamlogo/hdZG8cLvx9zT18jobxu9Ga.svg?ixlib=java-2.1.0&s=224c98691ff7f19deb17625ede478be1",
-        "points": "2",
-        "players": [
-          "autimatic",
-          "Stewie2K",
-          "Brehze",
-          "oSee",
-          "FaNg"
         ]
       },
       {
@@ -2582,6 +2579,36 @@
       },
       {
         "position": "#176",
+        "name": "KUUSAMO",
+        "id": "13745",
+        "link": "/team/13745/kuusamo",
+        "logo": "https://img-cdn.hltv.org/teamlogo/X0Pk9NTPK0ashhsvRFIfMN.png?ixlib=java-2.1.0&w=50&s=3e794e51d67cc7c19373350f6e5d7154",
+        "points": "2",
+        "players": [
+          "rbm",
+          "Lene",
+          "osku",
+          "epik",
+          "Kala666"
+        ]
+      },
+      {
+        "position": "#177",
+        "name": "Young TigeRES",
+        "id": "13796",
+        "link": "/team/13796/young-tigeres",
+        "logo": "https://img-cdn.hltv.org/teamlogo/t-6ilVXdfIZyTDY9v0Rdwt.png?ixlib=java-2.1.0&w=50&s=7a13de726f82b614be33d9a38c549738",
+        "points": "2",
+        "players": [
+          "solb",
+          "Gashhhi4",
+          "z3ndy",
+          "motya",
+          "c0ldzy"
+        ]
+      },
+      {
+        "position": "#178",
         "name": "Nas",
         "id": "13826",
         "link": "/team/13826/nas",
@@ -2596,7 +2623,7 @@
         ]
       },
       {
-        "position": "#177",
+        "position": "#179",
         "name": "NuTorious",
         "id": "12973",
         "link": "/team/12973/nutorious",
@@ -2610,7 +2637,7 @@
         ]
       },
       {
-        "position": "#178",
+        "position": "#180",
         "name": "benched gods",
         "id": "13599",
         "link": "/team/13599/benched-gods",
@@ -2625,7 +2652,7 @@
         ]
       },
       {
-        "position": "#179",
+        "position": "#181",
         "name": "QUINTESS\u00caNCIA",
         "id": "13811",
         "link": "/team/13811/quintessncia",
@@ -2640,21 +2667,7 @@
         ]
       },
       {
-        "position": "#180",
-        "name": "NAVI Junior",
-        "id": "10371",
-        "link": "/team/10371/navi-junior",
-        "logo": "https://img-cdn.hltv.org/teamlogo/v6HtbTihf7xoHF1YlAkJ87.svg?ixlib=java-2.1.0&s=42241b88f4ecffaba7cf57c937236809",
-        "points": "2",
-        "players": [
-          "MahaR",
-          "FAZERY",
-          "skizzyee",
-          "kodak"
-        ]
-      },
-      {
-        "position": "#181",
+        "position": "#182",
         "name": "MEIA NOITE",
         "id": "13938",
         "link": "/team/13938/meia-noite",
@@ -2669,7 +2682,7 @@
         ]
       },
       {
-        "position": "#182",
+        "position": "#183",
         "name": "your end",
         "id": "14008",
         "link": "/team/14008/your-end",
@@ -2684,7 +2697,7 @@
         ]
       },
       {
-        "position": "#183",
+        "position": "#184",
         "name": "BOJONG",
         "id": "13795",
         "link": "/team/13795/bojong",
@@ -2699,36 +2712,7 @@
         ]
       },
       {
-        "position": "#184",
-        "name": "HAVU",
-        "id": "7865",
-        "link": "/team/7865/havu",
-        "logo": "https://img-cdn.hltv.org/teamlogo/_bpWybCQhDRnPq8Z2ZYO5h.png?ixlib=java-2.1.0&w=50&s=2e3c9e1a0a833d4d92ce10ec8adddf00",
-        "points": "2",
-        "players": [
-          "Alxc",
-          "p3kko",
-          "ottob",
-          "8Juho8"
-        ]
-      },
-      {
         "position": "#185",
-        "name": "DNK",
-        "id": "13803",
-        "link": "/team/13803/dnk",
-        "logo": "/dynamic-svg/teamplaceholder?letter=D",
-        "points": "2",
-        "players": [
-          "tier0 s",
-          "dethera",
-          "syr1n",
-          "CoolezW",
-          "jtski557"
-        ]
-      },
-      {
-        "position": "#186",
         "name": "BORRACHEIROS",
         "id": "13902",
         "link": "/team/13902/borracheiros",
@@ -2743,22 +2727,7 @@
         ]
       },
       {
-        "position": "#187",
-        "name": "Fire Flux",
-        "id": "12960",
-        "link": "/team/12960/fire-flux",
-        "logo": "https://img-cdn.hltv.org/teamlogo/dEkPG3QFLGo6xl9DtGPsm2.png?ixlib=java-2.1.0&w=50&s=9a9c4eeb77fd921baa804a425d4e2825",
-        "points": "2",
-        "players": [
-          "Cizzx",
-          "Quality",
-          "zer0UKY",
-          "xEternaLxx",
-          "zemix"
-        ]
-      },
-      {
-        "position": "#188",
+        "position": "#186",
         "name": "LOS NINOS",
         "id": "14092",
         "link": "/team/14092/los-ninos",
@@ -2773,22 +2742,7 @@
         ]
       },
       {
-        "position": "#189",
-        "name": "EMPIRE",
-        "id": "13729",
-        "link": "/team/13729/empire",
-        "logo": "https://img-cdn.hltv.org/teamlogo/sfoAswoJQ1ZYrdrHn8L7pk.png?ixlib=java-2.1.0&w=50&s=0f5d5e21be7b7413bcee65a5d6622ab4",
-        "points": "2",
-        "players": [
-          "Walco",
-          "kmrn",
-          "C0C0",
-          "ayaneuu",
-          "BAGEL"
-        ]
-      },
-      {
-        "position": "#190",
+        "position": "#187",
         "name": "KZG",
         "id": "12152",
         "link": "/team/12152/kzg",
@@ -2803,21 +2757,35 @@
         ]
       },
       {
-        "position": "#191",
+        "position": "#188",
         "name": "Four Magic",
         "id": "13520",
         "link": "/team/13520/four-magic",
         "logo": "https://img-cdn.hltv.org/teamlogo/s48ySdUp5ztbflUVuGDth5.png?ixlib=java-2.1.0&w=50&s=05ab6291af72b9db0a8c521f1c5cb72d",
-        "points": "2",
+        "points": "1",
         "players": [
           "statikS",
           "LkS",
-          "GeGo",
           "sensey"
         ]
       },
       {
-        "position": "#192",
+        "position": "#189",
+        "name": "DNK",
+        "id": "13803",
+        "link": "/team/13803/dnk",
+        "logo": "/dynamic-svg/teamplaceholder?letter=D",
+        "points": "1",
+        "players": [
+          "tier0 s",
+          "dethera",
+          "syr1n",
+          "CoolezW",
+          "jtski557"
+        ]
+      },
+      {
+        "position": "#190",
         "name": "LPH",
         "id": "13279",
         "link": "/team/13279/lph",
@@ -2832,7 +2800,7 @@
         ]
       },
       {
-        "position": "#193",
+        "position": "#191",
         "name": "JUMBO",
         "id": "13238",
         "link": "/team/13238/jumbo",
@@ -2847,7 +2815,7 @@
         ]
       },
       {
-        "position": "#194",
+        "position": "#192",
         "name": "Azuolas",
         "id": "13991",
         "link": "/team/13991/azuolas",
@@ -2861,7 +2829,22 @@
         ]
       },
       {
-        "position": "#195",
+        "position": "#193",
+        "name": "SemperFi",
+        "id": "12901",
+        "link": "/team/12901/semperfi",
+        "logo": "https://img-cdn.hltv.org/teamlogo/AhNio82uoOBO6dVCMCgDx-.png?ixlib=java-2.1.0&w=50&s=6fccab37a1e276b984b9f63daa2df18e",
+        "points": "1",
+        "players": [
+          "SaVage",
+          "7Kick",
+          "74LOR",
+          "miwo",
+          "zune"
+        ]
+      },
+      {
+        "position": "#194",
         "name": "Spirit HU",
         "id": "12822",
         "link": "/team/12822/spirit-hu",
@@ -2875,7 +2858,7 @@
         ]
       },
       {
-        "position": "#196",
+        "position": "#195",
         "name": "Privateer",
         "id": "13914",
         "link": "/team/13914/privateer",
@@ -2890,7 +2873,7 @@
         ]
       },
       {
-        "position": "#197",
+        "position": "#196",
         "name": "Desi Boyz",
         "id": "13728",
         "link": "/team/13728/desi-boyz",
@@ -2905,7 +2888,7 @@
         ]
       },
       {
-        "position": "#198",
+        "position": "#197",
         "name": "KODEX",
         "id": "13994",
         "link": "/team/13994/kodex",
@@ -2920,7 +2903,7 @@
         ]
       },
       {
-        "position": "#199",
+        "position": "#198",
         "name": "NorthForge",
         "id": "14157",
         "link": "/team/14157/northforge",
@@ -2933,7 +2916,7 @@
         ]
       },
       {
-        "position": "#200",
+        "position": "#199",
         "name": "Nordic Partners",
         "id": "13937",
         "link": "/team/13937/nordic-partners",
@@ -2948,7 +2931,7 @@
         ]
       },
       {
-        "position": "#201",
+        "position": "#200",
         "name": "Misa",
         "id": "13528",
         "link": "/team/13528/misa",
@@ -2958,12 +2941,11 @@
           "cyber",
           "EMSTAR",
           "h0kz",
-          "Zuedsta",
-          "souv"
+          "Zuedsta"
         ]
       },
       {
-        "position": "#202",
+        "position": "#201",
         "name": "FlyQuest RED",
         "id": "12301",
         "link": "/team/12301/flyquest-red",
@@ -2978,7 +2960,7 @@
         ]
       },
       {
-        "position": "#203",
+        "position": "#202",
         "name": "Olympus",
         "id": "13884",
         "link": "/team/13884/olympus",
@@ -2993,7 +2975,7 @@
         ]
       },
       {
-        "position": "#204",
+        "position": "#203",
         "name": "Villainous",
         "id": "11795",
         "link": "/team/11795/villainous",
@@ -3004,6 +2986,21 @@
           "Sunk",
           "bright",
           "Burglar"
+        ]
+      },
+      {
+        "position": "#204",
+        "name": "FarmVille",
+        "id": "13665",
+        "link": "/team/13665/farmville",
+        "logo": "/dynamic-svg/teamplaceholder?letter=F",
+        "points": "1",
+        "players": [
+          "calamity",
+          "Alvin",
+          "BeaKie",
+          "s3rum",
+          "Signal"
         ]
       },
       {
@@ -3023,17 +3020,17 @@
       },
       {
         "position": "#206",
-        "name": "FarmVille",
-        "id": "13665",
-        "link": "/team/13665/farmville",
-        "logo": "/dynamic-svg/teamplaceholder?letter=F",
+        "name": "Chicken Coop",
+        "id": "13107",
+        "link": "/team/13107/chicken-coop",
+        "logo": "https://img-cdn.hltv.org/teamlogo/b4BdjAEO0sntamT0gjZFx1.png?ixlib=java-2.1.0&w=50&s=40c84b4545e75a1729296ea6fbbb23ea",
         "points": "1",
         "players": [
-          "calamity",
-          "Alvin",
-          "BeaKie",
-          "s3rum",
-          "Signal"
+          "Wolffe",
+          "Fruitcupx",
+          "Drop",
+          "jared",
+          "Crisp"
         ]
       },
       {
@@ -3053,21 +3050,6 @@
       },
       {
         "position": "#208",
-        "name": "Young TigeRES",
-        "id": "13796",
-        "link": "/team/13796/young-tigeres",
-        "logo": "https://img-cdn.hltv.org/teamlogo/t-6ilVXdfIZyTDY9v0Rdwt.png?ixlib=java-2.1.0&w=50&s=7a13de726f82b614be33d9a38c549738",
-        "points": "1",
-        "players": [
-          "solb",
-          "Gashhhi4",
-          "z3ndy",
-          "motya",
-          "c0ldzy"
-        ]
-      },
-      {
-        "position": "#209",
         "name": "Aurora Young Blud",
         "id": "12366",
         "link": "/team/12366/aurora-young-blud",
@@ -3082,7 +3064,7 @@
         ]
       },
       {
-        "position": "#210",
+        "position": "#209",
         "name": "Vitality Academy",
         "id": "13815",
         "link": "/team/13815/vitality-academy",
@@ -3097,7 +3079,7 @@
         ]
       },
       {
-        "position": "#211",
+        "position": "#210",
         "name": "5dads",
         "id": "14004",
         "link": "/team/14004/5dads",
@@ -3112,7 +3094,7 @@
         ]
       },
       {
-        "position": "#212",
+        "position": "#211",
         "name": "SINQU",
         "id": "13571",
         "link": "/team/13571/sinqu",
@@ -3127,7 +3109,7 @@
         ]
       },
       {
-        "position": "#213",
+        "position": "#212",
         "name": "Zetta",
         "id": "13833",
         "link": "/team/13833/zetta",
@@ -3142,7 +3124,7 @@
         ]
       },
       {
-        "position": "#214",
+        "position": "#213",
         "name": "BESTIA Academy",
         "id": "13026",
         "link": "/team/13026/bestia-academy",
@@ -3157,7 +3139,7 @@
         ]
       },
       {
-        "position": "#215",
+        "position": "#214",
         "name": "DAMAJUANA",
         "id": "13697",
         "link": "/team/13697/damajuana",
@@ -3172,7 +3154,7 @@
         ]
       },
       {
-        "position": "#216",
+        "position": "#215",
         "name": "Revenge",
         "id": "12953",
         "link": "/team/12953/revenge",
@@ -3186,7 +3168,7 @@
         ]
       },
       {
-        "position": "#217",
+        "position": "#216",
         "name": "Legion",
         "id": "10287",
         "link": "/team/10287/legion",
@@ -3199,7 +3181,7 @@
         ]
       },
       {
-        "position": "#218",
+        "position": "#217",
         "name": "Spirit Academy Green",
         "id": "14001",
         "link": "/team/14001/spirit-academy-green",
@@ -3214,7 +3196,7 @@
         ]
       },
       {
-        "position": "#219",
+        "position": "#218",
         "name": "NineFly",
         "id": "13864",
         "link": "/team/13864/ninefly",
@@ -3228,7 +3210,7 @@
         ]
       },
       {
-        "position": "#220",
+        "position": "#219",
         "name": "Club 333",
         "id": "13574",
         "link": "/team/13574/club-333",
@@ -3242,7 +3224,7 @@
         ]
       },
       {
-        "position": "#221",
+        "position": "#220",
         "name": "Wanted Goons",
         "id": "12971",
         "link": "/team/12971/wanted-goons",
@@ -3257,7 +3239,7 @@
         ]
       },
       {
-        "position": "#222",
+        "position": "#221",
         "name": "Addice",
         "id": "10772",
         "link": "/team/10772/addice",
@@ -3269,6 +3251,36 @@
           "KrakenS",
           "Panic",
           "P3nny"
+        ]
+      },
+      {
+        "position": "#222",
+        "name": "EMPIRE",
+        "id": "13729",
+        "link": "/team/13729/empire",
+        "logo": "https://img-cdn.hltv.org/teamlogo/sfoAswoJQ1ZYrdrHn8L7pk.png?ixlib=java-2.1.0&w=50&s=0f5d5e21be7b7413bcee65a5d6622ab4",
+        "points": "0",
+        "players": [
+          "motm",
+          "Walco",
+          "consti",
+          "kmrn",
+          "Peeping"
+        ]
+      },
+      {
+        "position": "#223",
+        "name": "EAC",
+        "id": "13838",
+        "link": "/team/13838/eac",
+        "logo": "https://img-cdn.hltv.org/teamlogo/V8KU6EhQyVGQatWSgmYj0V.png?ixlib=java-2.1.0&w=50&s=2c6d80d65e0de648c25217065446c2f9",
+        "points": "0",
+        "players": [
+          "Lethj",
+          "GA1De",
+          "ETYYY",
+          "Z1noz",
+          "Fallis"
         ]
       }
     ]
