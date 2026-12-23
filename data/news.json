@@ -1,44 +1,58 @@
 [
   {
+    "title": "Short news: Week 49 ",
+    "img": "/img/static/flags/30x20/WORLD.gif",
+    "date": "2026-12-23",
+    "comments": "28 comments",
+    "link": "/news/46302/short-news-week-49"
+  },
+  {
+    "title": "StarLadder announce StarSeries 21 in China ",
+    "img": "/img/static/flags/30x20/CN.gif",
+    "date": "2026-12-23",
+    "comments": "42 comments",
+    "link": "/news/46305/starladder-announce-starseries-21-in-china"
+  },
+  {
+    "title": "Top 20 Players of 2026: dem0n (20) ",
+    "img": "/img/static/flags/30x20/UA.gif",
+    "date": "2026-12-23",
+    "comments": "234 comments",
+    "link": "/news/46300/top-20-players-of-2026-dem0n-20"
+  },
+  {
     "title": "0SAMAS departs JiJieHao ",
     "img": "/img/static/flags/30x20/PS.gif",
     "date": "2026-12-23",
-    "comments": "46 comments",
+    "comments": "75 comments",
     "link": "/news/46303/0samas-departs-jijiehao"
-  },
-  {
-    "title": "Short news: Week 49 ",
-    "img": "/img/static/flags/30x20/WORLD.gif",
-    "date": "2026-12-22",
-    "comments": "13 comments",
-    "link": "/news/46302/short-news-week-49"
   },
   {
     "title": "Media: n1ssim set for paiN return ",
     "img": "/img/static/flags/30x20/BR.gif",
     "date": "2026-12-22",
-    "comments": "94 comments",
+    "comments": "97 comments",
     "link": "/news/46301/media-n1ssim-set-for-pain-return"
   },
   {
     "title": "Media: 9z to complete roster with ivz ",
     "img": "/img/static/flags/30x20/AR.gif",
     "date": "2026-12-22",
-    "comments": "68 comments",
+    "comments": "72 comments",
     "link": "/news/46299/media-9z-to-complete-roster-with-ivz"
   },
   {
     "title": "Staehr departs Astralis ",
     "img": "/img/static/flags/30x20/DK.gif",
     "date": "2026-12-22",
-    "comments": "167 comments",
+    "comments": "170 comments",
     "link": "/news/46298/staehr-departs-astralis"
   },
   {
     "title": "gAuLeS announces g3x return to Counter-Strike ",
     "img": "/img/static/flags/30x20/BR.gif",
     "date": "2026-12-22",
-    "comments": "103 comments",
+    "comments": "105 comments",
     "link": "/news/46297/gaules-announces-g3x-return-to-counter-strike"
   },
   {
@@ -52,7 +66,7 @@
     "title": "Short news: Week 48 ",
     "img": "/img/static/flags/30x20/WORLD.gif",
     "date": "2026-12-21",
-    "comments": "410 comments",
+    "comments": "411 comments",
     "link": "/news/46254/short-news-week-48"
   },
   {
@@ -94,7 +108,7 @@
     "title": "Top 20 players of 2026: Introduction ",
     "img": "/img/static/flags/30x20/WORLD.gif",
     "date": "2026-12-20",
-    "comments": "128 comments",
+    "comments": "141 comments",
     "link": "/news/46291/top-20-players-of-2026-introduction"
   },
   {
@@ -129,7 +143,7 @@
     "title": "HLTV Awards: 2026 panel vote nominees revealed ",
     "img": "/img/static/flags/30x20/RS.gif",
     "date": "2026-12-19",
-    "comments": "140 comments",
+    "comments": "141 comments",
     "link": "/news/46285/hltv-awards-2026-panel-vote-nominees-revealed"
   },
   {
@@ -164,7 +178,7 @@
     "title": "Sources: NAVI in talks over Twistzz transfer ",
     "img": "/img/static/flags/30x20/CA.gif",
     "date": "2026-12-18",
-    "comments": "450 comments",
+    "comments": "454 comments",
     "link": "/news/46283/sources-navi-in-talks-over-twistzz-transfer"
   },
   {
@@ -185,7 +199,7 @@
     "title": "Lekr0 retires and transitions to coaching ",
     "img": "/img/static/flags/30x20/SE.gif",
     "date": "2026-12-18",
-    "comments": "53 comments",
+    "comments": "54 comments",
     "link": "/news/46281/lekr0-retires-and-transitions-to-coaching"
   },
   {
