@@ -1,1 +1,212 @@
-[]
+[
+  {
+    "hour": "04:00",
+    "date": "2026-12-28",
+    "link": "/matches/2401269/5star-vs-morningstar-macemedia-void-masters-2026",
+    "meta": "bo3",
+    "event": "MaceMedia VOID Masters 2026",
+    "team1": {
+      "name": "5star",
+      "logo": "https://img-cdn.hltv.org/teamlogo/DxfB_DH6Hhb1l1okhNQxxu.png?ixlib=java-2.1.0&w=50&s=4b5d0620de51193343d84d5247bc3fa5"
+    },
+    "team2": {
+      "name": "Morningstar",
+      "logo": "https://img-cdn.hltv.org/teamlogo/fSc8yuspcMAlV0G-AYk6sH.png?ixlib=java-2.1.0&w=50&s=f074ee1af04d3c36a2b9af3a839a61fd"
+    }
+  },
+  {
+    "hour": "06:00",
+    "date": "2026-12-28",
+    "link": "/matches/2401270/lynn-vision-vs-wxm-macemedia-void-masters-2026",
+    "meta": "bo3",
+    "event": "MaceMedia VOID Masters 2026",
+    "team1": {
+      "name": "Lynn Vision",
+      "logo": "https://img-cdn.hltv.org/teamlogo/DPcHT21uWwK1hDD_3txlL9.png?ixlib=java-2.1.0&w=50&s=4b5d5a187f00caf9bbae2d0fcbca6ff6"
+    },
+    "team2": {
+      "name": "WXM",
+      "logo": "https://img-cdn.hltv.org/teamlogo/VI0OcS7JDuS-lWRk5n8568.png?ixlib=java-2.1.0&w=50&s=f2d0063f4248058a0df400b145e98ec5"
+    }
+  },
+  {
+    "hour": "06:00",
+    "date": "2027-01-02",
+    "link": "/matches/2401432/chinggis-warriors-vs-tbd-hero-esports-acl-challenger-2027-season-1-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "Hero Esports ACL Challenger 2027 Season 1: BLAST Premier Rising Event",
+    "team1": {
+      "name": "Chinggis Warriors",
+      "logo": "https://img-cdn.hltv.org/teamlogo/esvV905BqvAKUUPLq8e89T.png?ixlib=java-2.1.0&w=50&s=dd947742be3993f7b235cd1928ab078e"
+    },
+    "team2": {
+      "name": null,
+      "logo": null
+    }
+  },
+  {
+    "hour": "08:00",
+    "date": "2027-01-02",
+    "link": "/matches/2401433/5star-vs-tbd-hero-esports-acl-challenger-2027-season-1-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "Hero Esports ACL Challenger 2027 Season 1: BLAST Premier Rising Event",
+    "team1": {
+      "name": "5star",
+      "logo": "https://img-cdn.hltv.org/teamlogo/DxfB_DH6Hhb1l1okhNQxxu.png?ixlib=java-2.1.0&w=50&s=4b5d0620de51193343d84d5247bc3fa5"
+    },
+    "team2": {
+      "name": null,
+      "logo": null
+    }
+  },
+  {
+    "hour": "10:00",
+    "date": "2027-01-02",
+    "link": "/matches/2401434/tyloo-vs-tbd-hero-esports-acl-challenger-2027-season-1-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "Hero Esports ACL Challenger 2027 Season 1: BLAST Premier Rising Event",
+    "team1": {
+      "name": "TYLOO",
+      "logo": "https://img-cdn.hltv.org/teamlogo/hMPKtNMDxp07n3lrBEHCuq.svg?ixlib=java-2.1.0&s=6d22fc4af07d0cd9d31fcd7f3023af9a"
+    },
+    "team2": {
+      "name": null,
+      "logo": null
+    }
+  },
+  {
+    "hour": "11:00",
+    "date": "2027-01-02",
+    "link": "/matches/2401439/big-vs-1113-res-showdown-5-europe-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "RES Showdown 5 Europe: BLAST Premier Rising Event",
+    "team1": {
+      "name": "BIG",
+      "logo": "https://img-cdn.hltv.org/teamlogo/OgMRQA35hopXA8kDwMFHIY.svg?ixlib=java-2.1.0&s=ec7bc44165c7acf4224a22a1338ab7d7"
+    },
+    "team2": {
+      "name": "1113",
+      "logo": "/dynamic-svg/teamplaceholder?letter=1"
+    }
+  },
+  {
+    "hour": "12:00",
+    "date": "2027-01-02",
+    "link": "/matches/2401435/nexvoid-vs-tbd-hero-esports-acl-challenger-2027-season-1-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "Hero Esports ACL Challenger 2027 Season 1: BLAST Premier Rising Event",
+    "team1": {
+      "name": "NEXVOID",
+      "logo": "https://img-cdn.hltv.org/teamlogo/dtGHo6Ay84XO2R3eQTiwgA.png?ixlib=java-2.1.0&w=50&s=9d3b53b8688ae30a8c4557fa8d6dab61"
+    },
+    "team2": {
+      "name": null,
+      "logo": null
+    }
+  },
+  {
+    "hour": "14:00",
+    "date": "2027-01-02",
+    "link": "/matches/2401440/inner-circle-vs-koi-res-showdown-5-europe-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "RES Showdown 5 Europe: BLAST Premier Rising Event",
+    "team1": {
+      "name": "Inner Circle",
+      "logo": "https://img-cdn.hltv.org/teamlogo/nzJhoae6HI3i1UORM-DBFD.png?ixlib=java-2.1.0&w=50&s=35faf966127b13f4cc4b7250a5aed454"
+    },
+    "team2": {
+      "name": "KOI",
+      "logo": "https://img-cdn.hltv.org/teamlogo/lPfoQHMaORhkfTpcbR-lCQ.png?ixlib=java-2.1.0&w=50&s=88475920222f9d1c17f31ce45be5eb3b"
+    }
+  },
+  {
+    "hour": "16:00",
+    "date": "2027-01-02",
+    "link": "/matches/2401446/dendele-vs-fakedoi-res-showdown-5-south-america-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "RES Showdown 5 South America: BLAST Premier Rising Event",
+    "team1": {
+      "name": "DENDELE",
+      "logo": "https://img-cdn.hltv.org/teamlogo/xKB2zOMgkFKoD-MLU484IV.png?ixlib=java-2.1.0&w=50&s=ca11299f789fb7c48d83130b8396af9f"
+    },
+    "team2": {
+      "name": "FAKEDOI",
+      "logo": "/dynamic-svg/teamplaceholder?letter=F"
+    }
+  },
+  {
+    "hour": "17:00",
+    "date": "2027-01-02",
+    "link": "/matches/2401441/fnatic-vs-johnny-speeds-res-showdown-5-europe-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "RES Showdown 5 Europe: BLAST Premier Rising Event",
+    "team1": {
+      "name": "fnatic",
+      "logo": "https://img-cdn.hltv.org/teamlogo/dLtWEdSV58lIX1amAFggy0.svg?ixlib=java-2.1.0&s=f24d0a7b3ef24ed57184a51d35202b4e"
+    },
+    "team2": {
+      "name": "Johnny Speeds",
+      "logo": "https://img-cdn.hltv.org/teamlogo/Qmj_vOYob6-N4w0-MkiQhT.png?ixlib=java-2.1.0&w=50&s=1ac8b274e801c8c4b265b4fc3ea1900c"
+    }
+  },
+  {
+    "hour": "19:00",
+    "date": "2027-01-02",
+    "link": "/matches/2401447/shinden-vs-turma-do-pagode-res-showdown-5-south-america-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "RES Showdown 5 South America: BLAST Premier Rising Event",
+    "team1": {
+      "name": "ShindeN",
+      "logo": "https://img-cdn.hltv.org/teamlogo/5tfhYrPKeLDzFW8X-vFExJ.png?ixlib=java-2.1.0&w=50&s=cfc4c6391157f58820f5108485a4f2a6"
+    },
+    "team2": {
+      "name": "Turma do Pagode",
+      "logo": "https://img-cdn.hltv.org/teamlogo/pl_iLOTm1KzDRG3AAc2PZf.png?ixlib=java-2.1.0&w=50&s=03cce9ed68c407f5adcf04bdedcdc8ae"
+    }
+  },
+  {
+    "hour": "20:00",
+    "date": "2027-01-02",
+    "link": "/matches/2401442/virtuspro-vs-luntiki-res-showdown-5-europe-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "RES Showdown 5 Europe: BLAST Premier Rising Event",
+    "team1": {
+      "name": "Virtus.pro",
+      "logo": "https://img-cdn.hltv.org/teamlogo/yZ6Bpuui1rW3jocXQ68XgZ.svg?ixlib=java-2.1.0&s=f39be1d3e7baf30a4e7f0b1216720875"
+    },
+    "team2": {
+      "name": "LUNTIKI",
+      "logo": "https://img-cdn.hltv.org/teamlogo/aUp5QmDdi96K27zfJCeeCH.png?ixlib=java-2.1.0&w=50&s=35bc42a960260abef3c4768101e38cef"
+    }
+  },
+  {
+    "hour": "22:00",
+    "date": "2027-01-02",
+    "link": "/matches/2401448/imperial-vs-telas-res-showdown-5-south-america-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "RES Showdown 5 South America: BLAST Premier Rising Event",
+    "team1": {
+      "name": "Imperial",
+      "logo": "https://img-cdn.hltv.org/teamlogo/offXpEUnVMbg4c18JKyZ-v.png?ixlib=java-2.1.0&w=50&s=7fd70696fa7720a09e58d03c6b9cdc63"
+    },
+    "team2": {
+      "name": "Telas",
+      "logo": "/dynamic-svg/teamplaceholder?letter=T"
+    }
+  },
+  {
+    "hour": "01:00",
+    "date": "2027-01-03",
+    "link": "/matches/2401449/pain-vs-tao-toma-res-showdown-5-south-america-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "RES Showdown 5 South America: BLAST Premier Rising Event",
+    "team1": {
+      "name": "paiN",
+      "logo": "https://img-cdn.hltv.org/teamlogo/iUUCFwCOFmOrwhB8q8smMg.svg?ixlib=java-2.1.0&s=1446e1cf3d02deb8190fe6efd14e4ce4"
+    },
+    "team2": {
+      "name": "tao toma",
+      "logo": "/dynamic-svg/teamplaceholder?letter=t"
+    }
+  }
+]
