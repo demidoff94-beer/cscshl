@@ -1,1 +1,137 @@
-[]
+[
+  {
+    "hour": "21:00",
+    "date": "2027-01-02",
+    "link": "/matches/2401454/lag-vs-chicken-coop-challengermode-blast-rising-north-america-2027-season-1",
+    "meta": "bo3",
+    "event": "Challengermode BLAST Rising North America 2027 Season 1",
+    "team1": {
+      "name": "LAG",
+      "logo": "https://img-cdn.hltv.org/teamlogo/W30xfG1IVIUuOJnlsxtHMG.png?ixlib=java-2.1.0&w=50&s=7b86122252f70538d55be737b7e80c50"
+    },
+    "team2": {
+      "name": "Chicken Coop",
+      "logo": "https://img-cdn.hltv.org/teamlogo/b4BdjAEO0sntamT0gjZFx1.png?ixlib=java-2.1.0&w=50&s=40c84b4545e75a1729296ea6fbbb23ea"
+    }
+  },
+  {
+    "hour": "22:00",
+    "date": "2027-01-02",
+    "link": "/matches/2401448/imperial-vs-dkr-res-showdown-5-south-america-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "RES Showdown 5 South America: BLAST Premier Rising Event",
+    "team1": {
+      "name": "Imperial",
+      "logo": "https://img-cdn.hltv.org/teamlogo/offXpEUnVMbg4c18JKyZ-v.png?ixlib=java-2.1.0&w=50&s=7fd70696fa7720a09e58d03c6b9cdc63"
+    },
+    "team2": {
+      "name": "DKR",
+      "logo": "https://img-cdn.hltv.org/teamlogo/M8xP2k_TWQp6srP0sQM_7q.png?ixlib=java-2.1.0&w=50&s=4457984f69cce9ca9da89c4188d0461a"
+    }
+  },
+  {
+    "hour": "00:00",
+    "date": "2027-01-03",
+    "link": "/matches/2401455/wildcard-vs-n6-challengermode-blast-rising-north-america-2027-season-1",
+    "meta": "bo3",
+    "event": "Challengermode BLAST Rising North America 2027 Season 1",
+    "team1": {
+      "name": "Wildcard",
+      "logo": "https://img-cdn.hltv.org/teamlogo/-46lJ-DcmPL_j_5R2WvLiS.png?ixlib=java-2.1.0&w=50&s=3bf750ca209fefcb665134fd61f43ffb"
+    },
+    "team2": {
+      "name": "n6",
+      "logo": "/dynamic-svg/teamplaceholder?letter=n"
+    }
+  },
+  {
+    "hour": "01:00",
+    "date": "2027-01-03",
+    "link": "/matches/2401449/pain-vs-telas-res-showdown-5-south-america-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "RES Showdown 5 South America: BLAST Premier Rising Event",
+    "team1": {
+      "name": "paiN",
+      "logo": "https://img-cdn.hltv.org/teamlogo/iUUCFwCOFmOrwhB8q8smMg.svg?ixlib=java-2.1.0&s=1446e1cf3d02deb8190fe6efd14e4ce4"
+    },
+    "team2": {
+      "name": "Telas",
+      "logo": "/dynamic-svg/teamplaceholder?letter=T"
+    }
+  },
+  {
+    "hour": "03:00",
+    "date": "2027-01-03",
+    "link": "/matches/2401456/without-a-roof-vs-regain-challengermode-blast-rising-north-america-2027-season-1",
+    "meta": "bo3",
+    "event": "Challengermode BLAST Rising North America 2027 Season 1",
+    "team1": {
+      "name": "Without a Roof",
+      "logo": "https://img-cdn.hltv.org/teamlogo/hdZG8cLvx9zT18jobxu9Ga.svg?ixlib=java-2.1.0&s=224c98691ff7f19deb17625ede478be1"
+    },
+    "team2": {
+      "name": "regain",
+      "logo": "https://img-cdn.hltv.org/teamlogo/-bjzyIYz1cnZSmS-8FE2fJ.png?ixlib=java-2.1.0&w=50&s=88b7b4f31c4a03bbc2310bb4c6624f03"
+    }
+  },
+  {
+    "hour": "08:00",
+    "date": "2027-01-03",
+    "link": "/matches/2401436/avengers-vs-5star-hero-esports-acl-challenger-2027-season-1-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "Hero Esports ACL Challenger 2027 Season 1: BLAST Premier Rising Event",
+    "team1": {
+      "name": "Avengers",
+      "logo": "/dynamic-svg/teamplaceholder?letter=A"
+    },
+    "team2": {
+      "name": "5star",
+      "logo": "https://img-cdn.hltv.org/teamlogo/DxfB_DH6Hhb1l1okhNQxxu.png?ixlib=java-2.1.0&w=50&s=4b5d0620de51193343d84d5247bc3fa5"
+    }
+  },
+  {
+    "hour": "10:00",
+    "date": "2027-01-03",
+    "link": "/matches/2401437/tyloo-vs-morningstar-hero-esports-acl-challenger-2027-season-1-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "Hero Esports ACL Challenger 2027 Season 1: BLAST Premier Rising Event",
+    "team1": {
+      "name": "TYLOO",
+      "logo": "https://img-cdn.hltv.org/teamlogo/hMPKtNMDxp07n3lrBEHCuq.svg?ixlib=java-2.1.0&s=6d22fc4af07d0cd9d31fcd7f3023af9a"
+    },
+    "team2": {
+      "name": "Morningstar",
+      "logo": "https://img-cdn.hltv.org/teamlogo/fSc8yuspcMAlV0G-AYk6sH.png?ixlib=java-2.1.0&w=50&s=f074ee1af04d3c36a2b9af3a839a61fd"
+    }
+  },
+  {
+    "hour": "15:00",
+    "date": "2027-01-03",
+    "link": "/matches/2401443/big-vs-koi-res-showdown-5-europe-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "RES Showdown 5 Europe: BLAST Premier Rising Event",
+    "team1": {
+      "name": "BIG",
+      "logo": "https://img-cdn.hltv.org/teamlogo/OgMRQA35hopXA8kDwMFHIY.svg?ixlib=java-2.1.0&s=ec7bc44165c7acf4224a22a1338ab7d7"
+    },
+    "team2": {
+      "name": "KOI",
+      "logo": "https://img-cdn.hltv.org/teamlogo/lPfoQHMaORhkfTpcbR-lCQ.png?ixlib=java-2.1.0&w=50&s=88475920222f9d1c17f31ce45be5eb3b"
+    }
+  },
+  {
+    "hour": "18:00",
+    "date": "2027-01-03",
+    "link": "/matches/2401444/fnatic-vs-virtuspro-luntiki-winner-res-showdown-5-europe-blast-premier-rising-event",
+    "meta": "bo3",
+    "event": "RES Showdown 5 Europe: BLAST Premier Rising Event",
+    "team1": {
+      "name": "fnatic",
+      "logo": "https://img-cdn.hltv.org/teamlogo/dLtWEdSV58lIX1amAFggy0.svg?ixlib=java-2.1.0&s=f24d0a7b3ef24ed57184a51d35202b4e"
+    },
+    "team2": {
+      "name": null,
+      "logo": null
+    }
+  }
+]
